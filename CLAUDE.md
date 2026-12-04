@@ -53,15 +53,22 @@ Orden metodológico obligatorio: **problema de negocio → dataset → familia d
 
 ## Decisiones (completar a medida que se tomen)
 
-- Dataset: sintético (banco de tareas escrito por LLM + ensamblado por script) para train/val;
-  test con ~21 reportes reales anonimizados. JSONL instruction/input/output. v0.2 = 500 filas
+- Dataset: sintético (banco de tareas escrito por LLM + ensamblado por script) para train/val/test.
+  **Test sintético** (sin autorización para reportes reales): el split `val` se divide por `group_id`
+  en val y test. Los reportes reales quedan como trabajo futuro. JSONL instruction/input/output.
+- Entrada del modelo (v4): **un reporte diario + kit de marca** (el `input` del dataset tal cual),
+  no lotes de varios reportes. Salida: el esquema de `schema.py`, con `ideas_evaluadas` antes de
+  `decision` en el orden del JSON. Se mantienen los hiperparámetros y la selección de checkpoint de la v3. v0.2 = 500 filas
   (`data/synthetic/`, ficha en `docs/ficha-dataset.md`), con descartes repartidos por área para
   igualar la tasa de publicación (D1).
 - Arquitectura: **híbrida aprobada** (LLM autorregresivo + difusión + compositor HTML). Ver `docs/plan.md`.
-- Despliegue: Cloudflare Workers AI (CorAll no tiene GPU). Solo admite LoRA sobre Mistral-7B-Instruct-v0.2,
-  Gemma 2B/7B-it y Llama-2-7B-chat (beta); imagen con FLUX.1-schnell.
-- Modelo base: _pendiente_ matriz A–E; candidatos Mistral-7B-Instruct-v0.2 y Gemma-2B-it.
-- Estrategia: PEFT (QLoRA) en Colab T4 para el LLM; difusión sin ajuste fino (LoRA de estilo opcional).
+- Despliegue: **no es requisito** (indicación del ingeniero de CorAll). Solo demo local; Cloudflare
+  Workers AI queda como trabajo futuro y ya no restringe la elección del modelo base.
+- Entrenamiento: **local** en la RTX 4070 del compañero (recomendado por el ingeniero). Mantener y
+  documentar la viabilidad en Colab T4 (fp16 en vez de bf16), que exige el curso.
+- Modelo base: _pendiente_ matriz A–E; Mistral-7B-Instruct-v0.2 ya entrenado (QLoRA v3 del compañero,
+  ver Drive). Sin la restricción de Cloudflare se puede abrir la lista de candidatos.
+- Estrategia: PEFT (QLoRA) para el LLM; difusión sin ajuste fino (LoRA de estilo opcional).
 - Python 3.11; stack completo en `docs/plan.md`.
 - Marca como dato: `brand/brand.json` leído por el compositor; cada ejemplo del dataset lleva un kit
   corto de marca en la entrada. Nunca escribir colores, fuentes o eslóganes a mano en plantillas o código.
@@ -81,8 +88,8 @@ Orden metodológico obligatorio: **problema de negocio → dataset → familia d
     edita o rechaza.
   - **Consultar al docente** si "LLM principal + difusión complementaria" cumple el requisito de
     modelo alineado. _pendiente_
-  - No se adopta: caso ficticio con prompt libre, dataset genérico en inglés, Qwen3/Gemma 3 (no
-    desplegables con LoRA en Cloudflare), React + FastAPI.
+  - No se adopta: caso ficticio con prompt libre, dataset genérico en inglés, React + FastAPI.
+    (Qwen3/Gemma 3 se habían descartado solo por Cloudflare; vuelven a ser candidatos posibles.)
 - Entorno: `python -m venv .venv` y `.venv/Scripts/python.exe -m pip install -r requirements.txt`.
 - Dataset: `PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.build_synthetic --n 500 --seed 42`
   y luego `... -m marketing_model.generate.check_dataset data/synthetic/synthetic_v0.2.raw.jsonl`.

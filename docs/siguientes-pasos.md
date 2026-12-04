@@ -1,6 +1,6 @@
 # Siguientes pasos (guía para el equipo)
 
-Estado al 24 de noviembre de 2026. Sustentación: **8 de diciembre de 2026**.
+Estado al 4 de diciembre de 2026. Sustentación: **8 de diciembre de 2026**.
 
 Este documento dice qué está hecho, cómo arrancar y qué falta, en el orden metodológico del curso:
 **problema → dataset → familia → modelo base → estrategia → evaluación → ética**.
@@ -16,6 +16,10 @@ Este documento dice qué está hecho, cómo arrancar y qué falta, en el orden m
 | Validadores (fugas, cifras, exageraciones, hashtags, formato) | Hecho | `src/marketing_model/validators.py` |
 | Dataset sintético v0.2: 500 filas limpias, equilibradas por área | Hecho | `data/synthetic/synthetic_v0.2.jsonl`, ficha en `docs/ficha-dataset.md` |
 | Generador y banco de tareas | Hecho | `src/marketing_model/generate/` |
+| QLoRA v1–v3 de Mistral-7B en RTX 4070 (v3 recomendada) | Hecho, con otro esquema de salida (ver 3.5) | Drive del equipo: `runs/`, notebooks v1–v3 |
+
+**Despliegue:** según el ingeniero de CorAll no es requisito. Basta una demo local; Cloudflare queda
+como trabajo futuro y ya no limita la elección del modelo base.
 
 Cifras clave del dataset:
 - 360 propuestas publicables y 140 descartes.
@@ -56,17 +60,17 @@ equipo: conviene pedirlas ya, porque son las que más tardan.
 
 - [ ] Escribir `docs/familia-modelo.md` con los 4 criterios del curso:
   - eliminatorios: naturaleza de datos y salida (texto a JSON estructurado) y dataset (500 pares instruction/response);
-  - ponderados: requisitos operativos (Colab T4, Cloudflare Workers AI) y ecosistema (Hugging Face, `peft`, `trl`).
+  - ponderados: requisitos operativos (entrenamiento local en RTX 4070, viable en Colab T4) y ecosistema (Hugging Face, `peft`, `trl`).
 - Conclusión esperada: LLM autorregresivo decodificador alineado; la difusión solo genera el visual.
 
 ### 3.2 Modelo base (matriz A–E)
 
-- [ ] Escribir `docs/matriz-modelos.md` comparando **Mistral-7B-Instruct-v0.2** y **Gemma-2B-it**.
-  - A (licencia, eliminatoria): revisar la licencia de Gemma (términos de uso de Google) y Apache 2.0 de Mistral.
+- [ ] Escribir `docs/matriz-modelos.md` comparando **Mistral-7B-Instruct-v0.2** (ya entrenado, revisión
+  `f34bdf28`) con al menos un segundo candidato. Sin Cloudflare, la lista se abre: Gemma-2B-it,
+  Qwen3, Gemma 3 o Llama 3.x, siempre alineados, con pesos abiertos y viables en Colab T4.
+  - A (licencia, eliminatoria): Apache 2.0 de Mistral; revisar la del segundo candidato.
   - B (técnica), C (alineación y desempeño), D (operacional) y E (ética y riesgo): ponderadas.
   - Registrar el repo oficial de Hugging Face y el **commit exacto** de cada modelo.
-- [ ] **Prueba rápida en Cloudflare Workers AI**: subir un LoRA mínimo al modelo elegido y comprobar que
-  responde. Si falla, cambia la elección. Hacerla antes de entrenar en serio.
 - [ ] **(terceros)** Consultar al docente si "LLM principal + difusión complementaria" cumple el requisito
   de modelo alineado.
 - [ ] Al decidir, actualizar la sección "Decisiones" de `CLAUDE.md`.
@@ -92,9 +96,19 @@ equipo: conviene pedirlas ya, porque son las que más tardan.
   - tasa de contenido que necesita corrección.
 - [ ] Registrar los comandos exactos de evaluación en `CLAUDE.md`.
 
-### 3.5 Entrenamiento (QLoRA en Colab T4)
+### 3.5 Entrenamiento (QLoRA local, viable en Colab T4)
 
-- [ ] `notebooks/train_qlora.ipynb` con `transformers`, `peft`, `trl` y `bitsandbytes`.
+Ya hay tres corridas en la RTX 4070 (v3: acierto de decisión 0,93 en 15 lotes sintéticos). Pero
+agrupan los reportes de 3 en 3 y entrenan otro esquema (`estado / hechos / informe / descripcion /
+infografia`) con respuestas de plantilla, sin el copy por red, los hashtags, el guion de TikTok ni
+el brief. Falta acordar con el equipo:
+
+- [ ] El formato de salida: quedarse con la decisión de la v3 (`hechos` antes que `estado`) y añadir
+  los campos de marketing de nuestro esquema, con respuestas tomadas del dataset, no de plantilla.
+- [ ] La entrada: un reporte diario + kit de marca, o lotes de varios reportes.
+- [ ] Un chequeo de privacidad más estricto (en `test-0002` la v3 publicó un refactor interno y pasó).
+- [ ] Documentar la viabilidad en Colab T4 (fp16 en vez de bf16; ~6,3 GiB de VRAM).
+- [ ] Notebook de entrenamiento en el repo, con `transformers`, `peft`, `trl` y `bitsandbytes`.
 - [ ] Registrar, para la reproducibilidad:
   - el modelo y su commit;
   - la versión del dataset (v0.2);
@@ -102,14 +116,13 @@ equipo: conviene pedirlas ya, porque son las que más tardan.
   - la semilla;
   - las versiones en `requirements.txt`.
 - [ ] Generar **3 variantes de copy** por propuesta por muestreo en inferencia (el dataset no cambia).
-- [ ] Subir el LoRA a Workers AI.
 
 ### 3.6 Imagen y compositor
 
 Puede avanzar en paralelo con 3.1–3.5.
 
-- [ ] Cliente de FLUX.1-schnell en Workers AI, en `src/marketing_model/image/`. Usa el
-  `prompt_imagen` de la propuesta.
+- [ ] Difusión local con `diffusers` en `src/marketing_model/image/` (FLUX.1-schnell cuantizado u otro
+  modelo que entre en 12 GB). Usa el `prompt_imagen` de la propuesta.
 - [ ] Compositor HTML/CSS con Playwright en `src/marketing_model/compose/`:
   - pone el título, los bullets, el dato, el CTA, el eslogan y el logo exactos sobre la imagen;
   - lee colores, fuentes y eslóganes de `brand/brand.json`, nunca escritos a mano;

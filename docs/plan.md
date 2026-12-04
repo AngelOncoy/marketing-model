@@ -7,8 +7,7 @@ Contexto de negocio y marca: `docs/estudio-marketing.md`.
 
 CorAll ya genera propuestas con prompting a modelos externos ("Propuestas IA" en corall-app). Un
 modelo propio especializado aporta:
-- **Costo**: sin saldo ni cuotas por minuto de APIs comerciales; el despliegue en Cloudflare
-  Workers AI entra en la cuenta que CorAll ya usa (asignación gratuita diaria + pago por uso).
+- **Costo**: sin saldo ni cuotas por minuto de APIs comerciales; el modelo corre en hardware propio.
 - **Privacidad**: los reportes no se envían a proveedores de LLM de terceros (Ley 29733).
 - **Marca integrada**: el modelo aprende el formato, el tono y las reglas de marca sin un prompt enorme,
   y el compositor garantiza logo, colores y tipografías oficiales.
@@ -49,46 +48,34 @@ mismo; el formato queda listo para otras marcas sin rehacer el dataset. Se entre
 (no se comparan dos). Con un único kit, el modelo no aprende a seguir marcas distintas: eso es
 trabajo futuro (sección 8).
 
-## 3. Despliegue en Cloudflare (verificado el 14/11/2026, revisar antes de desplegar)
+## 3. Entrenamiento y demo (sin despliegue)
 
-Cloudflare Workers AI permite subir **adaptadores LoRA propios**, pero solo sobre una lista corta de
-modelos base, y la función está en **beta abierta** (gratis durante la beta):
+Según el ingeniero de CorAll, **el despliegue no es requisito**: basta una demo en vivo. Esto quita
+la restricción de modelos que imponía Cloudflare y abre la lista de candidatos de la matriz A–E.
 
-| Modelo base con LoRA en Workers AI | Notas |
-|---|---|
-| `mistral-7b-instruct-v0.2-lora` | Apache 2.0 |
-| `gemma-2b-it-lora`, `gemma-7b-it-lora` | Términos de uso de Gemma (revisar en la matriz A) |
-| `llama-2-7b-chat-hf-lora` | Licencia Llama 2; modelo antiguo |
+- **Entrenamiento local** en una RTX 4070 (12 GB), recomendado por el ingeniero. El curso exige que
+  el modelo sea **viable en Colab T4**: QLoRA de 7B usó ~6,3 GiB de VRAM en bf16, así que cabe en
+  una T4 cambiando bf16 por fp16 (la T4 no admite bf16). Se documenta y, si hay tiempo, se hace una
+  corrida corta en Colab como prueba.
+- **Demo local**: inferencia con `transformers` + `peft` (adaptador sin fusionar, ~7 tok/s en la
+  4070) o fusionado en bf16 para ir más rápido. Plan de contingencia: propuestas ya generadas y video.
+- **Imagen local**: FLUX.1-schnell completo probablemente no entra en 12 GB; hay que cuantizarlo o
+  elegir un modelo de difusión más ligero. Se decide en la matriz A–E de difusión.
+- **Compositor HTML → PNG**: corre en Python con Playwright.
 
-Restricciones: base sin cuantizar, rank <= 8 (hasta 32 según el modelo), archivo < 300 MB,
-archivos `adapter_config.json` y `adapter_model.safetensors`, `model_type` mistral/gemma/llama.
-Subida con `npx wrangler ai finetune create <modelo> <nombre> <carpeta>`; inferencia con el
-parámetro `lora`.
-
-Imagen: Workers AI ofrece `flux-1-schnell` (además de SDXL y FLUX.2 klein). Se cobra por tiles de
-512x512 y pasos; la cuenta tiene 10 000 neurons gratis al día. Una estimación de terceros da ~170
-imágenes de 1024x1024 al día dentro de lo gratuito.
-
-Consecuencias:
-- **El modelo base debe estar en esa lista** si queremos desplegar en Cloudflare. Esto entra como
-  criterio D (operacional) de la matriz A–E.
-- corall-app ya tiene a Cloudflare como proveedor de IA, así que la integración futura es añadir
-  el parámetro `lora` a la llamada existente.
-- Riesgo: es beta. Plan B: inferencia local con `transformers` (o GGUF con llama.cpp) para la demo.
-- Un adaptador entrenado con QLoRA (base en 4 bits) se aplica sobre la base en 16 bits en Cloudflare;
-  hay que medir que la calidad no cambie (evaluar con la base sin cuantizar antes de subir).
-- El compositor HTML → PNG: en la demo corre en Python con Playwright; en producción puede ir en el
-  navegador de la intranet o en Cloudflare Browser Rendering (costo no verificado).
-- Cloudflare no entrena: el entrenamiento se hace en Colab T4.
+**Trabajo futuro: Cloudflare Workers AI** (revisado el 14/11/2026). Permite subir adaptadores LoRA
+propios, en beta, solo sobre Mistral-7B-Instruct-v0.2, Gemma 2B/7B-it y Llama-2-7B-chat, con rank
+limitado y archivo < 300 MB. Ofrece FLUX.1-schnell para imagen. corall-app ya usa Cloudflare como
+proveedor de IA, así que integrarlo sería añadir el parámetro `lora` a la llamada existente.
 
 ## 4. Stack
 
 | Parte | Herramientas |
 |---|---|
 | Lenguaje | Python 3.11 |
-| LLM candidatos | Mistral-7B-Instruct-v0.2 y Gemma-2B-it (desplegables en Cloudflare); Qwen3-4B como referencia de calidad no desplegable |
-| Ajuste fino | `transformers`, `peft` (QLoRA, rank <= 8 o 32), `trl` (SFT), `bitsandbytes`; Colab T4 |
-| Difusión | FLUX.1-schnell (Apache 2.0) vía Workers AI; local con `diffusers` como respaldo |
+| LLM candidatos | Mistral-7B-Instruct-v0.2 (ya entrenado, QLoRA v3) y un segundo candidato a definir en la matriz A–E (p. ej. Qwen3, Gemma 3 o Llama 3.x) |
+| Ajuste fino | `transformers`, `peft` (QLoRA), `trl` (SFT), `bitsandbytes`; local en RTX 4070, viable en Colab T4 |
+| Difusión | Local con `diffusers`; FLUX.1-schnell cuantizado u otro modelo más ligero (a definir) |
 | Compositor | Plantillas HTML/CSS + Playwright → PNG / PDF |
 | Esquema y validación | Pydantic; validadores del ERP portados a Python |
 | Demo | Gradio; video de respaldo |
@@ -110,8 +97,8 @@ marketing-model/
     schema.py  anonymize.py  validators.py
     generate/  (herramientas del dataset)
     compose/   templates/ (familias de layout), render.py
-    image/     (cliente FLUX en Workers AI y local)
-    inference/ (local y Workers AI con LoRA)
+    image/     (difusión local)
+    inference/ (modelo base + LoRA en local)
   notebooks/   train_qlora.ipynb, eval.ipynb
   app/         gradio_app.py
   tests/
@@ -129,9 +116,9 @@ Las fases se gestionan por orden y entregable, sin fechas por fase.
 |---|---|
 | 0. Bases | Repo con estructura, `requirements.txt`, esquema JSON, taxonomía (área × pilar × tipo de proyecto), matriz A–E (LLM y difusión) |
 | 1. Dataset | ~21 reportes reales anonimizados con propuestas de referencia (test); 500 sintéticos por lotes de ~25, validados, sin duplicados, balanceados por área; splits sin fugas (variantes de un reporte en el mismo split); ficha del dataset con filas eliminadas por motivo; métrica de sesgo "antes" |
-| 2. Compositor e imagen | 6 familias de layout, integración FLUX, carruseles |
-| 3. Entrenamiento | QLoRA en Colab; evaluación de líneas base (modelo sin ajustar y Propuestas IA actual) |
-| 4. Evaluación, ética y despliegue | Métricas, sesgo "después", Matriz EICE, análisis de fallos, LoRA subido a Workers AI |
+| 2. Compositor e imagen | 6 familias de layout, difusión local, carruseles |
+| 3. Entrenamiento | QLoRA local (RTX 4070), viable en Colab T4; evaluación de líneas base (modelo sin ajustar y Propuestas IA actual) |
+| 4. Evaluación y ética | Métricas, sesgo "después", Matriz EICE, análisis de fallos |
 | 5. Cierre | Demo Gradio, informe IEEE, diapositivas, video de contingencia, ensayo con el equipo |
 
 Las fases 1 y 2 pueden avanzar en paralelo si otro integrante toma el compositor.
@@ -147,7 +134,7 @@ Las fases 1 y 2 pueden avanzar en paralelo si otro integrante toma el compositor
 - Diversidad de diseño: variedad de combinaciones de layout entre propuestas.
 - Sesgo (D1): paridad de selección entre áreas (software, hardware, IA, innovación) y entre proyectos
   internos y de clientes, antes y después de balancear.
-- Latencia y costo por propuesta (local y Workers AI).
+- Latencia por propuesta en local.
 
 ## 8. Trabajo futuro
 
@@ -158,3 +145,4 @@ Las fases 1 y 2 pueden avanzar en paralelo si otro integrante toma el compositor
 - Entradas genéricas además de reportes: PDF, Markdown y prompt libre.
 - LoRA de estilo visual por marca sobre el modelo de difusión.
 - Motion graphics y video renderizado.
+- Despliegue en Cloudflare Workers AI (ver sección 3) e integración en corall-app.
