@@ -32,7 +32,8 @@ INSTRUCTION = (
     "Evalúa cada tarea y decide si hay algo publicable. Si lo hay, elige la mejor idea y devuelve la "
     "propuesta en JSON con el copy por red, hashtags, guion de TikTok y brief de la pieza. Si no hay "
     "nada publicable, descarta y explica el motivo. Nunca incluyas información interna: rutas, issues, "
-    "PR, nombres de clientes o personas, riesgos, bloqueos ni horas."
+    "PR, nombres de clientes o personas, riesgos, bloqueos ni horas. Usa solo hechos y cifras que "
+    "estén en el reporte. En la pieza, el título lleva máximo 6 palabras y cada bullet máximo 4."
 )
 
 DONE = ["Terminado (desplegado)", "Terminado (en producción)", "Desplegado"]
