@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CorAll · Marketing Studio</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div><span class="mark">C</span> <strong>CorAll</strong> <span class="studio">/ Marketing Studio</span></div>
+    <span id="connection" class="badge" role="status">Conectando…</span>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">ASISTENTE DE MARKETING · QLoRA v5</div>
+      <h1>Del reporte a la propuesta</h1>
+      <p>Pega un reporte de desarrollo. CorAll evalúa qué se puede compartir y propone contenido para redes.</p>
+      <div id="examples" class="actions" aria-label="Ejemplos de reportes"></div>
+    </section>
+    <section id="conversation" role="log" aria-label="Conversación"></section>
+    <form id="composer">
+      <label for="key" id="access" hidden>Clave de acceso
+        <input id="key" type="password" autocomplete="off" disabled>
+      </label>
+      <label for="report">Reporte diario</label>
+      <textarea id="report" rows="4" maxlength="8000" required placeholder="Pega tu reporte aquí…"></textarea>
+      <div class="compose-footer">
+        <small>Usa reportes sintéticos o anonimizados. Revisa toda propuesta antes de publicarla.</small>
+        <button id="send" type="submit" disabled>Analizar ↑</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
