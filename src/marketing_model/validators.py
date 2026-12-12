@@ -96,12 +96,17 @@ def tags(p: dict, brand_tag: str) -> list[str]:
     return errors
 
 
+def word_count(text: str) -> int:
+    """Words as a reader counts them: Spanish style writes «15 %» with a space, but it is one word."""
+    return len(re.sub(r"(\d)\s+%", r"\1%", text).split())
+
+
 def piece(p: dict) -> list[str]:
     errors = []
     t = p["pieza"]["textos"]
     if len(t["titulo"].split()) > 6:
         errors.append(f"title > 6 words: {t['titulo']}")
-    errors += [f"bullet > 4 words: {b}" for b in t["bullets"] if len(b.split()) > 4]
+    errors += [f"bullet > 4 words: {b}" for b in t["bullets"] if word_count(b) > 4]
     if NO_TEXT_CLAUSE not in p["pieza"]["prompt_imagen"]:
         errors.append("image prompt lacks the no-text clause")
     hooks = {"linkedin": 150, "instagram": 125}
