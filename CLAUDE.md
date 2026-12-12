@@ -54,11 +54,11 @@ Orden metodológico obligatorio: **problema de negocio → dataset → familia d
 ## Decisiones (completar a medida que se tomen)
 
 - Dataset: sintético (banco de tareas escrito por LLM + ensamblado por script) para train/val/test.
-  **Test sintético** (sin autorización para reportes reales): el split `val` se divide por `group_id`
-  en val y test. Los reportes reales quedan como trabajo futuro. JSONL instruction/input/output.
+  **Test sintético** (sin autorización para reportes reales): desde la v0.3 el generador fija los
+  splits train/val/test (80/10/10, estratificados por área, con distractores reservados para val/test). Los reportes reales quedan como trabajo futuro. JSONL instruction/input/output.
 - Entrada del modelo (v4): **un reporte diario + kit de marca** (el `input` del dataset tal cual),
   no lotes de varios reportes. Salida: el esquema de `schema.py`, con `ideas_evaluadas` antes de
-  `decision` en el orden del JSON. Se mantienen los hiperparámetros y la selección de checkpoint de la v3. v0.2 = 500 filas
+  `decision` en el orden del JSON. Se mantienen los hiperparámetros y la selección de checkpoint de la v3. v0.3 = 500 filas
   (`data/synthetic/`, ficha en `docs/ficha-dataset.md`), con descartes repartidos por área para
   igualar la tasa de publicación (D1).
 - Arquitectura: **híbrida aprobada** (LLM autorregresivo + difusión + compositor HTML). Ver `docs/plan.md`.
@@ -92,8 +92,10 @@ Orden metodológico obligatorio: **problema de negocio → dataset → familia d
     (Qwen3/Gemma 3 se habían descartado solo por Cloudflare; vuelven a ser candidatos posibles.)
 - Entorno: `python -m venv .venv` y `.venv/Scripts/python.exe -m pip install -r requirements.txt`.
 - Dataset: `PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.build_synthetic --n 500 --seed 42`
-  y luego `... -m marketing_model.generate.check_dataset data/synthetic/synthetic_v0.2.raw.jsonl`.
-- Comandos de test / lint: _pendiente_
+  y luego `... -m marketing_model.generate.check_dataset data/synthetic/synthetic_v0.3.raw.jsonl`.
+  Auditoría de fidelidad del banco: `... -m marketing_model.faithfulness`.
+- Tests: `PYTHONPATH=src .venv/Scripts/python.exe -m unittest discover -s tests` (unittest de la
+  biblioteca estándar, sin dependencias nuevas). Lint: _pendiente_
 
 ## Reglas de trabajo
 

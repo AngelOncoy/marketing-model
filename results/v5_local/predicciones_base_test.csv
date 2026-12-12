@@ -1,0 +1,1503 @@
+id,stage,raw,seconds,tokens,hit_token_limit,expected,prediction,json_ok,schema_ok,decision_ok,validators_ok,privacy_ok,all_checks,issues,leaks,schema_error,sin_respaldo,palabras_sin_respaldo
+syn-0329,base_test,"{
+""proposal"": {
+""title"": ""Innovación en IA y visión de uva en CorAll D&R"",
+""content"": [
+""Transformamos el proceso de trazabilidad con IA en CorAll D&R 📊\n"",
+""Configuramos el bucket ml-datasets-privado con seguridad y movimos pesos de modelos a producción 🚀\n"",
+""Avanzamos en el entrenamiento de detectores de racimos de uva con éxito en 1 de 3 variedades 🍇\n"",
+""Mencionamos el logro de una integrante en un congreso universitario regional sobre visión artificial aplicada al agro 🌾""
+],
+""hashtags"": [""#CorAll"", ""#IA"", ""#Tecnologia"", ""#Agroindustria""],
+""tiktok_caption"": ""🌟 Transformando el proceso de trazabilidad con IA en CorAll D&R 📊\n\nConfiguramos el bucket ml-datasets-privado con seguridad y movimos pesos de modelos a producción 🚀\n\nAvanzamos en el entrenamiento de detectores de racimos de uva con éxito en 1 de 3 variedades 🍇\n\nMencionamos el logro de una integrante en un congreso universitario regional sobre visión artificial aplicada al agro 🌾 #CorAll #IA #Tecnologia #Agroindustria""
+}
+}",9.931761387500046,372,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ologia #Agroindustria'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ologia #Agroindustria'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ologia #Agroindustria'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ologia #Agroindustria'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en...nologia #Agroindustria'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0175,base_test,"{
+""title"": ""CorAll D&R: Innovación en acción"",
+""bullets"": [
+""Realizamos la coordinación de agenda con el instituto para renovar el convenio."",
+""Revisamos 3 de 6 plataformas de trazabilidad en el benchmark."",
+""Cerramos el año del equipo, reflexionando sobre los principales aprendizajes del año: probar en campo antes, documentar mejor y pedir ayuda a tiempo."",
+""Preparamos la documentación del procedimiento de despliegue.""
+],
+""copy"": ""CorAll D&R sigue impulsando la innovación en el sector. Hoy hemos avanzado en la renovación de un convenio con un instituto, revisamos plataformas de trazabilidad y reflexionamos sobre nuestros principales aprendizajes del año. Estamos trabajando en la documentación del procedimiento de despliegue para seguir mejorando nuestros procesos. #CorAll #Innovacion #Tecnologia"",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Tecnologia""],
+""tiktok_caption"": ""🌟 Diario de CorAll D&R: Renovamos convenios, revisamos plataformas y reflexionamos sobre nuestros aprendizajes del año. 💻 #CorAll #Innovacion #Tecnologia""
+}",8.039471475000028,339,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...Innovacion #Tecnologia'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...Innovacion #Tecnologia'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...Innovacion #Tecnologia'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...Innovacion #Tecnologia'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Innovación en acción', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+bullets
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Realizamos la coordinac...imiento de despliegue.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R sigue impulsa...#Innovacion #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion', '#Tecnologia'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌟 Diario de CorAll D&...#Innovacion #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0347,base_test,"{
+""title"": ""CorAll D&R: Innovación en el Laboratorio de IA"",
+""content"": [
+""Realizamos la estimación de horas para la propuesta comercial de Cliente 1: 180 h de desarrollo y 40 h de pruebas."",
+""Una integrante de nuestro equipo de IA presentó una ponencia sobre visión artificial aplicada al agro en un congreso universitario regional. Se autorizó la mención de este logro sin publicar su foto."",
+""Pendiente: Ordenar el tablero del sprint.""
+],
+""hashtags"": [""#CorAll"", ""#IA"", ""#Innovacion"", ""#AgroIndustria""],
+""TikTokCaption"": ""Transformando el agro con la visión artificial 🌾🔬 #CorAll #IA #Innovacion"",
+""brief"": ""En CorAll D&R, continuamos trabajando en nuestro Laboratorio de IA, realizando estimaciones de horas para proyectos comerciales y presentando ponencias en eventos universitarios. #CorAll #IA #Innovacion""
+}",5.144200374999855,274,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...CorAll #IA #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...CorAll #IA #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...CorAll #IA #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...CorAll #IA #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Innovación en el Laboratorio de IA', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Realizamos la estimaci...el tablero del sprint.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#IA', '#Inno...cion', '#AgroIndustria'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTokCaption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Transformando el agro co...#CorAll #IA #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='En CorAll D&R, continuam...#CorAll #IA #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0355,base_test,"{
+""title"": ""CorAll D&R: Innovación en hardware y logística"",
+""content"": [
+""📅 Día de la Mujer en la Ingeniería: Conversación interna sobre proyectos en hardware e IA.\n"",
+""🚚 Instalación de 8 equipos de telemetría en camiones de Logística Pacasmayo SAC.\n"",
+""🛠️ Pendientes:\n- Cotizar componentes para próximos prototipos.\n- Afinar umbrales de alerta del tablero.\n"",
+""💻 Desarrollo:\n- Módulo infra/backups: Respaldo nocturno configurado.\n- Módulo prediccion-demanda: Modelo de predicción de demanda en revisión.\n""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Hardware"", ""#Logistica"", ""#Telemetria""],
+""tiktok_caption"": ""🚚 Transformando la logística con CorAll D&R 💻 #CorAll #Innovacion #Hardware #Logistica"",
+""brief"": ""CorAll D&R continúa impulsando la innovación en hardware y logística. Recientemente, se celebró el Día de la Mujer en la Ingeniería con una interesante conversación sobre proyectos en hardware e IA. Además, se instalaron 8 equipos de telemetría en los camiones de Logística Pacasmayo SAC. En desarrollo, se configuró el respaldo nocturno de la base de datos y el modelo de predicción de demanda está en revisión.""
+}",14.735973750000085,415,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...da está en revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...da está en revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...da está en revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...da está en revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Innovación en hardware y logística', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['📅 Día de la Mujer e...emanda en revisión.\n'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion'...gistica', '#Telemetria'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🚚 Transformando la lo...on #Hardware #Logistica', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R continúa imp...nda está en revisión.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0479,base_test,"{
+""title"": ""Innovación en acción: Desayuno con empresarios y renovación de convenios"",
+""content"": [
+""Fotografías publicadas de la reunión de innovación con empresarios locales."",
+""Convenio renovado con el instituto, esperando firma del director."",
+""Sin cambios de código en el proyecto principal."",
+""Pendiente: migración de scripts de prueba al nuevo repositorio.""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Empresas"", ""#Digitalizacion""],
+""tiktok_caption"": ""🌟 Innovación en acción: Desayuno con empresarios y renovación de convenios 🤝 #CorAll #Innovacion"",
+""proposal"": ""Innovación en acción: Desayuno con empresarios y renovación de convenios\n\n📸 Fotografías publicadas de la reunión de innovación con empresarios locales.\n\n🤝 Convenio renovado con el instituto, esperando firma del director.\n\n💻 Sin cambios de código en el proyecto principal.\n\n🔧 Pendiente: migración de scripts de prueba al nuevo repositorio.""
+}",8.039471475000028,312,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Innovación en... al nuevo repositorio.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Innovación en... al nuevo repositorio.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Innovación en... al nuevo repositorio.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Innovación en... al nuevo repositorio.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación en acción: ...enovación de convenios', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Fotografías publicadas... al nuevo repositorio.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion'...sas', '#Digitalizacion'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌟 Innovación en acci... #CorAll #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación en acción: ...a al nuevo repositorio.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0098,base_test,"{
+""proposal"": {
+""title"": ""Innovación en la agroindustria: Registro de cosechas y respaldo de datos"",
+""content"": [
+""🌾 Registro de cosechas: 8 cuadrillas de Fundo Las Palmeras de Chao SAC utilizan la app móvil CorAll para registrar jabas por lote.\n"",
+""💻 Respaldo de datos: Se configura el respaldo nocturno de la base de datos en R2 con retención de 14 días."",
+""#InnovacionAgroIndustria #TecnologiaAgricola #RegistroCosechas #RespaldoDatos""
+],
+""copy"": [
+""Innovación en la agroindustria: Registro de cosechas y respaldo de datos\n"",
+""8 cuadrillas de Fundo Las Palmeras de Chao SAC utilizan la app móvil CorAll para registrar jabas por lote.\n"",
+""Se configura el respaldo nocturno de la base de datos en R2 con retención de 14 días."",
+""#InnovacionAgroIndustria #TecnologiaAgricola #RegistroCosechas #RespaldoDatos""
+],
+""hashtags"": [""#InnovacionAgroIndustria"", ""#TecnologiaAgricola"", ""#RegistroCosechas"", ""#RespaldoDatos""],
+""tiktok_caption"": ""🌾 Registro de cosechas y respaldo de datos con CorAll D&R 💻 #InnovacionAgroIndustria #TecnologiaAgricola"",
+""brief"": ""CorAll D&R presenta soluciones tecnológicas para la agroindustria, como la app móvil de registro de cosechas y el respaldo nocturno de datos.""
+}
+}",9.931761387500046,472,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...do nocturno de datos.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...do nocturno de datos.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...do nocturno de datos.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...do nocturno de datos.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en...ldo nocturno de datos.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0187,base_test,"{
+""title"": ""CorAll D&R: 5 Nuevos Equipos Hardware Listos para Pilotos"",
+""copy"": ""📸 CorAll D&R ha documentado y fotografiado 5 nuevos equipos de hardware listos para pilotos: sensor de pulpa, estación de clima, tracker GPS, contador óptico y gateway LoRa. \n\n#InnovacionTechnologica #CorAll"",
+""hashtags"": [""#InnovacionTechnologica"", ""#CorAll""],
+""tiktok_caption"": ""🔧 5 nuevos equipos de hardware listos para pilotos con CorAll D&R! 🌟 #InnovacionTechnologica #CorAll #TecnologiaAplicada"",
+""pieces"": [
+{""title"": ""Nuevos equipos de hardware listos para pilotos"",
+""content"": ""CorAll D&R ha documentado y fotografiado 5 nuevos equipos de hardware listos para pilotos: sensor de pulpa, estación de clima, tracker GPS, contador óptico y gateway LoRa.""},
+{""title"": ""Innovación tecnológica"",
+""content"": ""Con CorAll D&R, la innovación tecnológica está a tu alcance.""}
+]
+}",5.144200374999855,314,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 5 ... está a tu alcance.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 5 ... está a tu alcance.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 5 ... está a tu alcance.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 5 ... está a tu alcance.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: 5 Nuevos Equ...are Listos para Pilotos', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📸 CorAll D&R ha docum...ionTechnologica #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#InnovacionTechnologica', '#CorAll'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🔧 5 nuevos equipos de...All #TecnologiaAplicada', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+pieces
+  Extra inputs are not permitted [type=extra_forbidden, input_value=[{'title': 'Nuevos equipo...a está a tu alcance.'}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0234,base_test,"{
+""proposal"": {
+""title"": ""Transformando la minería con CorAll: Nuevo módulo desplegado"",
+""content"": [
+""📈 Nuevo módulo para la minería digitalizada terminado:\n"",
+""🔒 Configuración segura de ml-datasets-privado:\n"",
+""📥 Movimiento de pesos de modelo a la ruta /modelos/v3/\n"",
+""📄 Documentación de variables HF\_TOKEN y GPU\_HOST\n"",
+""🔝 Colaboración con 12 supervisores de [CLIENTE\_1] en identificación de oportunidades digitales\n"",
+""🌟 Innovación que transforma: CorAll en la minería""
+],
+""hashtags"": [""#CorAll"", ""#MineriaDigitalizada"", ""#Innovacion"", ""#Transformacion""],
+""caption"": ""Transformando la minería con CorAll: Nuevo módulo desplegado\n\n📈 Nuevo módulo para la minería digitalizada terminado.\n\n🔒 Configuración segura de ml-datasets-privado.\n\n📥 Movimiento de pesos de modelo a la ruta /modelos/v3/\n\n📄 Documentación de variables HF\_TOKEN y GPU\_HOST.\n\n🌟 Colaboración con 12 supervisores de [CLIENTE\_1] en identificación de oportunidades digitales.\n\n#CorAll #MineriaDigitalizada #Innovacion #Transformacion""
+}
+}
+
+// No hay ninguna idea publicable adicional en el reporte.",7.08929897500002,406,False,publicar,invalido,False,False,False,False,False,False,[],[],Invalid \escape: line 8 column 33 (char 306),,[]
+syn-0338,base_test,"{
+""propuesta"": {
+""titulo"": ""CorAll: Innovación en la Agroindustria - Nuevo récord de 1200 tickets atendidos y 300 oportunidades comerciales"",
+""copy"": ""🌱📈 CorAll D&R ha superado un hito importante: 1200 tickets atendidos y 300 oportunidades comerciales registradas en el ERP CorAll-App en los últimos 6 meses. 📊\n\nEste logro es fruto de nuestra innovación que genera valor y transforma el sector agroindustrial. 🌱\n\n#CorAll #Innovacion #Agroindustria"",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Agroindustria""],
+""TikTok_guion"": ""🌱📈 CorAll D&R: 1200 tickets atendidos y 300 oportunidades comerciales en 6 meses 📊\n#InnovacionQueTransforma #Agroindustria"",
+""brief"": ""CorAll D&R ha superado un hito importante en el ERP CorAll-App: 1200 tickets atendidos y 300 oportunidades comerciales registradas en los últimos 6 meses. Este logro es fruto de nuestra innovación que genera valor y transforma el sector agroindustrial.""
+}
+}
+
+// No hay nada publicable sobre el agotamiento de la cuota del proveedor de IA, ya que no se debe revelar información interna.",9.931761387500046,392,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 11 column 1 (char 924),,[]
+syn-0486,base_test,"{
+""title"": ""Actualización del proyecto de IA para agroindustria"",
+""content"": [
+""Revisión de modelo de recomendación de riego para [CLIENTE_1] (4 horas)\n"",
+""Reunión exitosa con [CLIENTE_2] para revisar el alcance del piloto de visión artificial\n"",
+""Espera por entrega de componentes del proveedor (2 semanas)\n"",
+""Pendiente: Cotización de componentes para el próximo lote de prototipos""
+],
+""hashtags"": [""#CorAll"", ""#IAagroindustria"", ""#TecnologiaAgricola""],
+""copy"": ""Actualizamos el progreso del proyecto de soluciones de IA para la agroindustria. Revisamos el modelo de recomendación de riego para [CLIENTE_1], y tuve una reunión exitosa con [CLIENTE_2] para revisar el alcance del piloto de visión artificial. Sin embargo, esperamos la entrega de componentes del proveedor, lo que retrasa el proceso. Estamos pendientes de cotizar componentes para el próximo lote de prototipos."",
+""tiktok_caption"": ""🌾 Actualizamos el progreso de nuestro proyecto de IA para la agroindustria! Revisamos el modelo de riego para [CLIENTE_1] y tuve una reunión con [CLIENTE_2] 🤝 Pero esperamos la entrega de componentes del proveedor 🛍️ Estamos pendientes de cotizarlos para el próximo lote de prototipos. #CorAll #IAagroindustria #TecnologiaAgricola""
+}",7.994340937500056,431,False,descartar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Actualización...ia #TecnologiaAgricola'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Actualización...ia #TecnologiaAgricola'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Actualización...ia #TecnologiaAgricola'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Actualización...ia #TecnologiaAgricola'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualización del proye...e IA para agroindustria', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Revisión de modelo de ...imo lote de prototipos'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#IAagroindus..., '#TecnologiaAgricola'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualizamos el progreso...imo lote de prototipos.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌾 Actualizamos el pro...ria #TecnologiaAgricola', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0145,base_test,"{
+""proposal"": {
+""title"": ""Innovación Transformadora en Logística y Educación"",
+""bullets"": [
+""Corrección de error en recordatorios de pago en portal-pensiones."",
+""Configuración exitosa de respaldo nocturno de infra/backups."",
+""Reunión exitosa con [PERSONA_2] para definir indicadores de innovación.""
+]
+},
+""copy"": ""📣 #CorAll: Innovación Transformadora en Logística y Educación\n\n🔧 Corregimos un error que enviaba recordatorios de pago duplicados a algunos padres.\n🔒 Configuramos el respaldo nocturno de nuestra base de datos con éxito.\n🤝 Reunimos con [PERSONA_2] para definir los indicadores de nuestro programa de innovación para el año siguiente.\n\n#Innovacion #Logistica #Educacion #Tecnologia #CorAll"",
+""hashtags"": [""#Innovacion"", ""#Logistica"", ""#Educacion"", ""#Tecnologia"", ""#CorAll""],
+""TikTok_script"": ""📣 CorAll D&R: Innovación Transformadora\n🔧 Corregimos un error que enviaba recordatorios de pago duplicados a algunos padres.\n🔒 Configuramos el respaldo nocturno de nuestra base de datos con éxito.\n🤝 Reunimos con [PERSONA_2] para definir los indicadores de nuestro programa de innovación para el año siguiente.\n\n#CorAllInnovacion #LogisticaTransformadora #EducacionInnovadora #TecnologiaAplicada #CorAll"",
+""brief"": ""CorAll D&R resolvió un error en el envío de recordatorios de pago en el portal de pensiones y configuró el respaldo nocturno de la base de datos. Además, reunimos con [PERSONA_2] para definir los indicadores de nuestro programa de innovación para el año siguiente.""
+}",14.735973750000085,516,False,descartar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ara el año siguiente.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ara el año siguiente.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ara el año siguiente.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...ara el año siguiente.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación Tr...dores de innovación.']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📣 #CorAll: Innovació...ion #Tecnologia #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#Innovacion', '#Logisti...#Tecnologia', '#CorAll'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTok_script
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📣 CorAll D&R: Innovac...nologiaAplicada #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R resolvió un ...para el año siguiente.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0188,base_test,"{
+""proposal"": {
+""title"": ""Celebrating Women in Engineering and Co-Design with [CLIENTE_1]"",
+""content"": ""Today, we celebrated the International Day of Women in Engineering by hosting an internal conversation with our female hardware and AI engineers. They shared their inspiring projects and experiences. We also had a co-design session with [CLIENTE_1]'s commercial team, brainstorming innovative solutions for their business. Stay tuned for the results! #CorAll #WomenInEngineering #CoDesign #Innovation"",
+""hashtags"": [""#WomenInEngineering"", ""#CoDesign"", ""#Innovation""],
+""tiktok_caption"": ""Celebrating women in engineering 💻👩‍💻 and co-designing with [CLIENTE_1] 🤝 #CorAll #WomenInEngineering #CoDesign"",
+""brief"": ""Highlighting the achievements of our female engineers and their projects in hardware and AI, as well as our collaborative co-design session with [CLIENTE_1]'s commercial team.""
+}
+}",8.039471475000028,254,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'C...1]'s commercial team.""}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'C...1]'s commercial team.""}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'C...1]'s commercial team.""}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'C...1]'s commercial team.""}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Celebrating Wo..._1]'s commercial team.""}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0042,base_test,"{
+""proposal"": {
+""title"": ""Innovación en la agroindustria: 4 éxitos recientes de CorAll D&R"",
+""copy"": ""🍇🍊🍌 Transformamos el proceso de uva, fruta y frutas secas con soluciones tecnológicas de CorAll D&R.\n\n📊 #1: Detector de racimos de uva: 1 de 3 variedades entrenadas con éxito.\n\n💻 #2: Módulo ml-ops: Configuración segura y rápida de bucket privado.\n\n���uurfishembed: #3: Placa PCB de la cámara de frutas: Mejora de sujeción de antena.\n\n📦 #4: Modelo de conteo de fruta por cámara: Cuenta paltas a 25 cuadros por segundo con un error de validación de 2%.\n\n¡Sigue con nosotros y experimenta más innovación que genera valor!"",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Agroindustria"", ""#Tecnologia"", ""#Soluciones""],
+""tiktok_caption"": ""🍇🍊🍌 ¡Transformamos el proceso de uva, fruta y frutas secas con soluciones tecnológicas de CorAll D&R! 📊 #1: Detector de racimos de uva\n#2: Módulo ml-ops\n#3: Placa PCB de la cámara de frutas\n#4: Modelo de conteo de fruta por cámara\n#SigueConNosotros 💻"",
+""brief"": ""CorAll D&R presenta 4 éxitos recientes en la innovación para la agroindustria: un detector de racimos de uva, una configuración segura y rápida de bucket ml-ops, una mejora de sujeción de antena en la placa PCB de la cámara de frutas y un modelo de conteo de fruta por cámara.""
+}
+}",9.931761387500046,535,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...de fruta por cámara.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...de fruta por cámara.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...de fruta por cámara.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...de fruta por cámara.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en... de fruta por cámara.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0357,base_test,"{
+""proposal"": {
+""title"": ""Innovación en el Laboratorio de IA de CorAll D&R"",
+""content"": [
+""Modelo de predicción de demanda actualizado: baseline listo, validación pendiente con el último trimestre."",
+""Configuración segura de ml-ops: bucket ml-datasets-privado configurado con cifrado y pesos del modelo desplegados."",
+""Colaboración interna: revisión de correos y coordinación del equipo en curso.""
+],
+""hashtags"": [""#CorAll"", ""#IA"", ""#Innovacion"", ""#Tecnologia""],
+""caption"": ""Transformando el futuro con soluciones tecnológicas a medida. 💡 #CorAll"",
+""TikTok_script"": ""🤯 Transformando el futuro con soluciones tecnológicas a medida! 💡\n\n🔬 Modelo de predicción de demanda actualizado.\n💻 Configuración segura de ml-ops.\n🤝 Colaboración interna en curso.\n\n#CorAll #IA #Innovacion #Tecnologia""
+}
+}
+
+// El siguiente módulo pendiente de revisión no se menciona en el reporte, por lo que no se incluye en la propuesta.
+// ""Revisar con [PERSONA_2] los criterios de aceptación del siguiente módulo.""
+
+// Los siguientes puntos no se consideran publicables debido a que no están relacionados con la marca o el desarrollo:
+// ""Actualizar dependencias del proyecto.""
+// ""Cotizar componentes para el próximo lote de prototipos.""
+
+// No se menciona ningún bloqueo o riesgo en el reporte.",7.08929897500002,449,False,descartar,invalido,False,False,False,False,False,False,[],[],Extra data: line 15 column 1 (char 797),,[]
+syn-0282,base_test,"{
+""title"": ""CorAll D&R: Documentación y Reuniones"",
+""content"": [
+""Documentó diferencia entre web informativa, tienda online y sistema a medida para equipo comercial."",
+""Realizó reunión con [PERSONA_2] para definir indicadores de innovación program.""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Tecnologia""],
+""tiktok_caption"": ""📈 Documentando y reunidos: avanzamos en nuestra misión de innovación 💡 #CorAll #Tecnologia"",
+""pieces"": [
+{
+""title"": ""Documentando la diferencia"",
+""content"": ""Explicamos a nuestro equipo comercial la diferencia entre una web informativa, una tienda en línea y un sistema a medida, para orientar a los clientes según sus necesidades."",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Clientes""],
+""emoji"": ""📚""
+},
+{
+""title"": ""Reunión de innovación"",
+""content"": ""Realizamos una reunión con [PERSONA_2] para definir los indicadores del programa de innovación del próximo año."",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Planificacion""],
+""emoji"": ""🗺️""
+}
+]
+}
+
+// No se publicará la información sobre el bloqueo de la app en Meta, ya que no es información pública.",7.994340937500056,364,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 25 column 1 (char 971),,[]
+syn-0293,base_test,"{
+""proposal"": {
+""title"": ""15% Water Savings with CorAll's AI-Powered Irrigation Solution"",
+""bullets"": [
+""Reduce water consumption by 15% in agroindustry with our AI-powered irrigation solution."",
+""Combines soil moisture and weather forecast to suggest optimal irrigation."",
+""Improves agricultural productivity without wasting resources."",
+""Join [CLIENTE_1], the pioneering agroindustrial client, in adopting our technology.""
+],
+""copy"": ""Transform your agroindustrial business with CorAll's innovative irrigation solution. By combining soil moisture and weather forecast, our AI-powered system suggests the optimal irrigation for each sector, reducing water consumption by 15% without affecting productivity. Join [CLIENTE_1] in making a difference for the environment and your bottom line. #CorAll #InnovationThatSaves #AgroIndustry #WaterSavings"",
+""hashtags"": [""#InnovationThatSaves"", ""#AgroIndustry"", ""#WaterSavings""],
+""TikTok_guide"": ""1. Start with a shot of a farm or agroindustrial field.\n2. Introduce the problem: too much water usage.\n3. Show the CorAll logo and the tagline: 'Transform your agroindustrial business with CorAll's innovative irrigation solution.'\n4. Demonstrate the AI-powered system in action.\n5. Highlight the 15% water savings.\n6. End with a call to action: 'Join [CLIENTE_1] in making a difference for the environment and your bottom line.' #CorAll #InnovationThatSaves""
+}
+}
+
+This proposal is based on the completed issue #442 in the prediccion-riego repository, which resulted in a 15% reduction in water consumption for [CLIENTE_1]'s agroindustrial business. The proposal highlights the benefits of the AI-powered irrigation solution and encourages other agroindustrial businesses to adopt the technology. The hashtags and TikTok guide are included to help promote the content on social media platforms.",14.735973750000085,487,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 16 column 1 (char 1408),,[]
+syn-0041,base_test,"{
+""proposal"": {
+""title"": ""Innovación en la agroindustria: Registro de cosechas y corrección de recordatorios de pensiones"",
+""copy"": ""🌾 Transformamos la gestión de cosechas en la agroindustria con nuestra app móvil de registro de cosechas. 📊 El ingeniero puede ver el avance de cada cuadrilla en un tablero en tiempo real. \n\n📅 Corregimos un error en el envío de recordatorios de pensiones, evitando duplicados y garantizando una mejor experiencia para los padres. #CorAll #InnovacionAgro"",
+""hashtags"": [""#InnovacionAgro"", ""#TecnologiaAgro"", ""#RegistroCosechas"", ""#ExperienciaUsuario""],
+""TikTok_script"": ""🌾 Transformamos la gestión de cosechas en la agroindustria con nuestra app móvil de registro de cosechas. 📊 #CorAll #InnovacionAgro"",
+""brief"": ""Compartimos dos recientes logros en la innovación tecnológica aplicada a la agroindustria: la app de registro de cosechas y la corrección de recordatorios de pensiones.""
+}
+}
+
+// El siguiente bloqueo no es publicable debido a que no hay información suficiente para compartirlo sin revelar detalles internos.
+// ""bloqueos"": [
+//   {
+//     ""descripcion"": ""La revisión de la app en Meta sigue pendiente; no podemos activar la plantilla de mensajes.""
+//   }
+// ]",9.931761387500046,416,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 11 column 1 (char 924),,[]
+syn-0044,base_test,"{
+""title"": ""Nueva función de validación de propuestas en Laboratorio de IA"",
+""copy"": ""CorAll D&R presenta una nueva función de validación automática de propuestas de marketing en nuestro Laboratorio de IA. Con esta innovación, se garantiza que cada cifra del texto se compare con el reporte de origen y se bloqueen frases exageradas antes de que la propuesta llegue a revisión. #CorAll #InnovacionTecnologica"",
+""hashtags"": [""#CorAll"", ""#InnovacionTecnologica""],
+""tiktok_script"": ""💻🔧 Nueva función de validación de propuestas en Laboratorio de IA de CorAll D&R. 📊 Comparamos cada cifra del texto con el reporte de origen y bloqueamos frases exageradas. 📈 #InnovacionTecnologica #CorAll"",
+""brief"": ""CorAll D&R presenta una nueva función de validación automática de propuestas de marketing en nuestro Laboratorio de IA. Con esta innovación, se garantiza que cada cifra del texto se compare con el reporte de origen y se bloqueen frases exageradas antes de que la propuesta llegue a revisión.""
+}",7.994340937500056,332,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Nueva función...ta llegue a revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Nueva función...ta llegue a revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Nueva función...ta llegue a revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Nueva función...ta llegue a revisión.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Nueva función de valida...as en Laboratorio de IA', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R presenta una ... #InnovacionTecnologica', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#InnovacionTecnologica'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_script
+  Extra inputs are not permitted [type=extra_forbidden, input_value='💻🔧 Nueva función ...cionTecnologica #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R presenta una ...sta llegue a revisión.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0102,base_test,"{
+""title"": ""CorAll D&R: Innovación en Hardware - Reporte Diario"",
+""copy"": ""📊 [CorAll D&R] Diario de innovación en hardware: \n\n🔧 Se desplegó el tracker GPS con una duración de 21 días a 5 minutos y 6 días a 1 minuto.\n\n🛠️ Se actualizó el diagrama de pines en la wiki interna de docs-hardware.\n\n💻 Se cambió el conector de antena en el diseño de pcb-tracker.\n\n🚚 Se instalaron 8 equipos de telemetría en los camiones de [CLIENTE_1]."",
+""hashtags"": [""#CorAll"", ""#HardwareInnovation"", ""#TechSolutions""],
+""tiktok_script"": ""🔧🛠️ Diario de innovación en hardware de @CorAllDnR 🌟\n\n🔧 Se desplegó el tracker GPS con una duración de 21 días a 5 minutos y 6 días a 1 minuto.\n\n🛠️ Se actualizó el diagrama de pines en la wiki interna de docs-hardware.\n\n💻 Se cambió el conector de antena en el diseño de pcb-tracker.\n\n🚚 Se instalaron 8 equipos de telemetría en los camiones de [CLIENTE_1]. #CorAll #HardwareInnovation #TechSolutions"",
+""piece_brief"": {
+""title"": ""CorAll D&R: Diario de Innovación en Hardware"",
+""content"": ""Las últimas innovaciones en hardware de CorAll D&R: despliegue exitoso de tracker GPS, actualización del diagrama de pines en docs-hardware y cambio de conector de antena en pcb-tracker. Además, se instalaron 8 equipos de telemetría en los camiones de [CLIENTE_1]. #CorAll #HardwareInnovation""
+}
+}
+
+This proposal includes a title, copy for social media, hashtags, a TikTok script, and a brief for a piece of content. The copy and hashtags focus on the successful deployment of the tracker GPS, the update of the pin diagram in docs-hardware, and the change of antenna connector in pcb-tracker, as well as the installation of 8 telemetry equipment in the trucks of CLIENTE_1. The TikTok script is a short and catchy version of the copy, and the piece brief is a more detailed and formal version of the same information.",9.931761387500046,649,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 12 column 1 (char 1316),,[]
+syn-0244,base_test,"{
+""title"": ""CorAll D&R: Participación en Feria Minera de Trujillo"",
+""copy"": ""📅 Mark your calendars! CorAll D&R will be showcasing our innovative hardware solutions at the Regional Mining Providers Fair in Trujillo on December 4-5. Visit us at stand 18 and discover our game-changing detector of gases and GPS tracker in action. #CorAll #Innovation #Mining"",
+""hashtags"": [""#CorAll"", ""#Innovation"", ""#Mining""],
+""TikTok_caption"": ""🔧 Join us at the Mining Fair in Trujillo and witness CorAll D&R's cutting-edge hardware solutions! 🌟 #CorAll #Innovation #Mining #TikTok"",
+""brief"": ""CorAll D&R is excited to announce our participation in the Regional Mining Providers Fair in Trujillo on December 4-5. Visit our stand 18 to see our innovative detector of gases and GPS tracker in action. #CorAll #Innovation #Mining""
+}",5.144200374999855,256,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pa...ll #Innovation #Mining'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pa...ll #Innovation #Mining'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pa...ll #Innovation #Mining'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pa...ll #Innovation #Mining'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Participaci...eria Minera de Trujillo', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📅 Mark your calendars...All #Innovation #Mining', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovation', '#Mining'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value=""🔧 Join us at the Mini...ovation #Mining #TikTok"", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R is excited to...All #Innovation #Mining', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0037,base_test,"{
+""proposal"": {
+""title"": ""CorAll: Transformando la Logística con Nuestras Soluciones"",
+""content"": [
+""🚚 Innovación en logística: CorAll optimiza rutas y transporte."",
+""📚 Educa a tu equipo con nuestros softwares."",
+""🌱 Agroindustria: Mejora la calidad de tu cosecha con CorAll."",
+""🏗 Minería: Maximiza la productividad de tus operaciones."",
+""👠 Calzado y cuero: Fabrica con precisión y eficiencia."",
+""📈 Genera valor con CorAll: Innovación tecnológica aplicada a tu sector.""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Logistica"", ""#Transporte"", ""#Agroindustria"", ""#Mineria"", ""#CueroCalzado""],
+""caption"": ""Transforma tu negocio con la innovación tecnológica de CorAll. 💡 #CorAll #Innovacion""
+}
+}
+
+// No hay información publicable sobre el bloqueo/riesgo, por lo que no se incluye en la propuesta.",7.994340937500056,294,False,descartar,invalido,False,False,False,False,False,False,[],[],Extra data: line 17 column 1 (char 691),,[]
+syn-0432,base_test,"{
+""title"": ""Actualizaciones en innovación y certificados de dominio"",
+""copy"": ""📅 Hoy, terminamos la configuración de respaldo nocturno de la base de datos en R2 con retención de 14 días.\n🔓 Además, reunimos con [CLIENTE_1] para revisar el alcance del piloto de visión artificial.\n🔧 Sin embargo, tenemos un bloqueo: el certificado de dominio de CorAll va a vencer pronto y nadie tiene acceso al registrador."",
+""hashtags"": [""#CorAll"", ""#InnovacionTecnologica"", ""#CertificadosDominio""],
+""tiktok_caption"": ""📢 Últimas noticias de CorAll D&R:\n🔧 Terminamos la configuración de respaldo nocturno de la base de datos.\n🤝 Reunimos con [CLIENTE_1] para revisar el piloto de visión artificial.\n🚧 Pero tenemos un bloqueo: el certificado de dominio va a vencer pronto."",
+""pieces"": [
+{
+""title"": ""Configuración de respaldo nocturno"",
+""copy"": ""Terminamos la configuración de respaldo nocturno de la base de datos en R2 con retención de 14 días.""
+},
+{
+""title"": ""Reunión con [CLIENTE_1]"",
+""copy"": ""Reunimos con [CLIENTE_1] para revisar el alcance del piloto de visión artificial.""
+},
+{
+""title"": ""Certificado de dominio vencido"",
+""copy"": ""El certificado de dominio de CorAll va a vencer pronto y nadie tiene acceso al registrador.""
+}
+]
+}",7.08929897500002,447,False,descartar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Actualizacione...ceso al registrador.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Actualizacione...ceso al registrador.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Actualizacione...ceso al registrador.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Actualizacione...ceso al registrador.'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualizaciones en innov...certificados de dominio', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📅 Hoy, terminamos la ... acceso al registrador.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#InnovacionT... '#CertificadosDominio'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📢 Últimas noticias d...nio va a vencer pronto.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+pieces
+  Extra inputs are not permitted [type=extra_forbidden, input_value=[{'title': 'Configuració...cceso al registrador.'}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0485,base_test,"{
+""title"": ""Nuevo récord de proyectos entregados por CorAll D&R"",
+""copy"": ""Hoy, CorAll D&R ha registrado el proyecto número 20 entregado a clientes desde su fundación. 🏆 #CorAll #InnovacionQueTransforma"",
+""hashtags"": [""#CorAll"", ""#InnovacionQueTransforma""],
+""TikTok_caption"": ""📈 Nuevo récord de proyectos entregados por CorAll D&R! 🏆 #CorAll #InnovacionQueTransforma"",
+""pieces"": [
+{
+""title"": ""Nuevo récord de proyectos entregados"",
+""copy"": ""CorAll D&R ha alcanzado un nuevo hito al entregar el proyecto número 20 a clientes desde su fundación. 🏆""
+},
+{
+""title"": ""Innovación que transforma"",
+""copy"": ""Transformando la industria con soluciones tecnológicas a medida. 💡 #CorAll""
+}
+]
+}",5.144200374999855,267,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Nuevo récord ...medida. 💡 #CorAll'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Nuevo récord ...medida. 💡 #CorAll'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Nuevo récord ...medida. 💡 #CorAll'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Nuevo récord ...medida. 💡 #CorAll'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Nuevo récord de proyect...tregados por CorAll D&R', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Hoy, CorAll D&R ha regis...InnovacionQueTransforma', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#InnovacionQueTransforma'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📈 Nuevo récord de pr...InnovacionQueTransforma', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+pieces
+  Extra inputs are not permitted [type=extra_forbidden, input_value=[{'title': 'Nuevo récord... medida. 💡 #CorAll'}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0224,base_test,"{
+""proposal"": {
+""title"": ""Innovación en el campo: Reubicación de sensores de humedad en el agroindustria"",
+""copy"": ""🌱 Visita al campo de [CLIENTE_1] para optimizar el riego de sus cultivos con nuestra tecnología de hardware y IoT.\n💧 Reubicamos 12 sensores de humedad de suelo según el nuevo trazado de riego.\n🌱 Transforma tu campo en un huerto de éxito con CorAll D&R.\n#CorAll #Innovacion #Agroindustria"",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Agroindustria""],
+""tiktok_caption"": ""🌱 Visita a un campo peruano y reubicamos sensores de humedad para optimizar el riego\n💧 Transforma tu campo en un huerto de éxito con CorAll D&R\n#CorAll #Innovacion #Agroindustria"",
+""brief"": ""Visit to a Peruvian farm to reposition 12 soil moisture sensors according to the new irrigation layout. Transform your farm into a successful orchard with CorAll D&R.""
+}
+}",5.144200374999855,300,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...hard with CorAll D&R.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...hard with CorAll D&R.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...hard with CorAll D&R.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...hard with CorAll D&R.'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en...chard with CorAll D&R.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0325,base_test,"{
+""title"": ""CorAll D&R: Innovación en ERP y Agroindustria"",
+""content"": [
+""📈 Terminamos el respaldo nocturno de la base de datos en R2 con retención de 14 días.\n"",
+""📫 Corregimos el error que enviaba recordatorios de pago duplicados a algunos padres.\n"",
+""💡 Realizamos un taller de co-diseño con el equipo comercial de [CLIENTE_1], resultados pendientes de aprobación.\n"",
+""📚 Documentamos la diferencia entre una web informativa, una tienda en línea y un sistema a medida.\n"",
+""🎓 Agendamos capacitación interna sobre buenas prácticas de Git.\n""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#ERP"", ""#Agroindustria""],
+""caption"": ""Innovación que transforma. 🌱💻\n"",
+""tiktok_script"": ""🌱💻 #CorAll #Innovacion\nTransformamos el mundo agroindustrial con soluciones tecnológicas a medida.\n🌱💻 #ERP\nRevolucionamos el manejo de nuestros recursos con nuestra ERP interna.\n🌱💻 #Agroindustria\nCrecemos juntos con la tecnología aplicada a nuestra industria.""
+}",14.735973750000085,372,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...a a nuestra industria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...a a nuestra industria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...a a nuestra industria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...a a nuestra industria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Innovación en ERP y Agroindustria', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['📈 Terminamos el resp...s prácticas de Git.\n'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion'...#ERP', '#Agroindustria'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación que transforma. 🌱💻\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_script
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌱💻 #CorAll #Innova...da a nuestra industria.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0414,base_test,"{
+""title"": ""Actualizaciones en hardware y seguridad de datos"",
+""content"": [
+""CorAll D&R actualizó el diagrama de pines de sus productos en la wiki interna.\n"",
+""El tracker GPS de CorAll D&R completó pruebas de autonomía con un promedio de 21 días con reportes cada 5 minutos y 6 días con reportes cada minuto.\n"",
+""Se configuró el respaldo nocturno de la base de datos de CorAll D&R con retención de 14 días.\n"",
+""Advertencia: el certificado del dominio de CorAll D&R va a vencer pronto y ningún miembro del equipo tiene acceso al registrador.\n""
+],
+""hashtags"": [""#CorAll"", ""#Hardware"", ""#Seguridad"", ""#Tecnología""],
+""TikTok_caption"": ""🔧💻 CorAll D&R actualiza sus productos de hardware y fortalece la seguridad de sus datos 📈 #InnovacionTecnologica"",
+""proposal"": ""Innovación tecnológica en hardware y seguridad de datos\n\nCorAll D&R ha actualizado el diagrama de pines de sus productos internos, mejorando la experiencia de instalación y uso.\n\nEl tracker GPS de CorAll D&R ha completado exitosas pruebas de autonomía, con un promedio de 21 días con reportes cada 5 minutos y 6 días con reportes cada minuto.\n\nSe ha configurado el respaldo nocturno de la base de datos de CorAll D&R, garantizando la seguridad de sus datos.\n\nAdvertencia: el certificado del dominio de CorAll D&R va a vencer pronto y ningún miembro del equipo tiene acceso al registrador.\n\n#CorAll #Hardware #Seguridad #Tecnología""
+}",9.931761387500046,494,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Actualizacione...Seguridad #Tecnología'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Actualizacione...Seguridad #Tecnología'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Actualizacione...Seguridad #Tecnología'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Actualizacione...Seguridad #Tecnología'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualizaciones en hardware y seguridad de datos', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['CorAll D&R actualizó e...ceso al registrador.\n'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Hardware', ...uridad', '#Tecnología'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🔧💻 CorAll D&R actu... #InnovacionTecnologica', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación tecnológica...#Seguridad #Tecnología', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0292,base_test,"{
+""title"": ""Actualización de la app CorAll en Meta: Solución en sight"",
+""copy"": ""🌱📈 CorAll D&R continúa innovando en la agroindustria. \n\n🔧 Actualizamos nuestra app en Meta para ofrecerte una experiencia más rica. \n\n🔎 Revisión pendiente: Esperamos la aprobación de Meta para activar la plantilla de mensajes. \n\n🌟 Estamos trabajando para que la actualización sea disponible lo antes posible. \n\n#CorAll #Innovacion #Agroindustria"",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Agroindustria""],
+""tiktok_caption"": ""🌱🌟 Actualizando nuestra app CorAll en Meta para ofrecerte una experiencia más rica. \n\n🔎 Esperamos la aprobación de Meta para activar la plantilla de mensajes. \n\n🌟 Estamos trabajando para que la actualización sea disponible lo antes posible. \n\n#CorAll #Innovacion #Agroindustria #Tecnologia"",
+""brief"": ""Actualización de la app CorAll en Meta: Esperamos la aprobación de Meta para activar la plantilla de mensajes y ofrecerte una experiencia más rica en la agroindustria.""
+}",5.144200374999855,350,False,descartar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Actualización...a en la agroindustria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Actualización...a en la agroindustria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Actualización...a en la agroindustria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Actualización...a en la agroindustria.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualización de la app...eta: Solución en sight', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌱📈 CorAll D&R cont...novacion #Agroindustria', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion', '#Agroindustria'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌱🌟 Actualizando nu...roindustria #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualización de la app...ca en la agroindustria.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0381,base_test,"{
+""title"": ""Actualizaciones semanales de CorAll D&R"",
+""content"": [
+""El equipo de desarrollo de CorAll resolvió un problema en el asistente ERP que causaba la respuesta de datos de otra empresa.\n"",
+""Se confirmó la jornada de puertas abiertas del laboratorio de CorAll para estudiantes universitarios el 12 de diciembre.\n"",
+""Se está coordinando con el instituto para renovar el convenio, pendiente la firma del director.\n"",
+""Se revisará el consumo de la cuenta de nube.\n"",
+""Se solicitarán las fotos de la última visita a Luis Gamboa.\n"",
+""Se preparará la demo de avance para Distribuidora La Esperanza SRL.\n"",
+""Se espera la replanificación debido a los nuevos requisitos de Minera Andes del Norte SA.""
+],
+""hashtags"": [""#CorAll"", ""#Tecnologia"", ""#Innovacion"", ""#DesarrolloSoftware""],
+""tiktok_caption"": ""🌟 Semana en CorAll D&R: Solucionamos un problema en el asistente ERP y preparamos una demo para Distribuidora La Esperanza SRL. 💻 #CorAll #Tecnologia"",
+""pieces"": [
+{
+""title"": ""Solucionamos un problema en el asistente ERP"",
+""content"": ""El equipo de desarrollo de CorAll resolvió un problema en el asistente ERP que causaba la respuesta de datos de otra empresa. Esto garantiza la precisión y seguridad de nuestros sistemas.""
+},
+{
+""title"": ""Confirmamos jornada de puertas abiertas para estudiantes"",
+""content"": ""Se confirmó la jornada de puertas abiertas del laboratorio de CorAll para estudiantes universitarios el 12 de diciembre. ¡Inscríbete y aprende sobre la innovación que transforma! 🎓""
+},
+{
+""title"": ""Coordinamos renovación del convenio"",
+""content"": ""Se está coordinando con el instituto para renovar el convenio, pendiente la firma del director. ¡Continuamos creando valiosas alianzas! 🤝""
+},
+{
+""title"": ""Revisamos consumo de la cuenta de nube"",
+""content"": ""Se revisará el consumo de la cuenta de nube para optimizar el uso de nuestros recursos y garantizar la eficiencia de nuestros sistemas.""
+},
+{
+""title"": ""Solicitamos fotos de la última visita a Luis Gamboa"",
+""content"": ""Se solicitarán las fotos de la última visita a Luis Gamboa para actualizar nuestros registros y mantener un registro preciso de nuestros proyectos.""
+},
+{
+""title"": ""Preparamos demo de avance para Distribuidora La Esperanza SRL"",
+""content"": ""Se preparará una demo de avance para Distribuidora La Esperanza SRL, mostrando las últimas innovaciones en software y tecnología aplicada a la logística y transporte.""
+},
+{
+""title"": ""Replanificamos debido a nuevos requisitos de Minera Andes del Norte SA"",
+""content"": ""Se espera la replanificación debido a los nuevos requisitos de Minera Andes del Norte SA. ¡Sigamos innovando juntos! 🌱""
+}
+]
+}
+
+No hubo contenido publicable en el reporte que no estuviera relacionado con las actividades regulares de CorAll D&R. Por lo tanto, no se eliminó ninguna tarea y se incluyó todo el contenido en la propuesta JSON.",14.735973750000085,955,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 46 column 1 (char 2622),,[]
+syn-0139,base_test,"{
+""title"": ""CorAll D&R: Validación de Propuestas de Marketing con IA"",
+""content"": [
+""Andrea Zavaleta ha finalizado el trabajo en el Laboratorio de IA de CorAll D&R."",
+""Se ha implementado una validación automática de propuestas de marketing, comparando cada cifra del texto con el reporte de origen y bloqueando frases exageradas."",
+""El siguiente paso es definir la estructura del informe mensual y actualizar las dependencias del proyecto."",
+""Cotización pendiente de componentes para el próximo lote de prototipos."",
+""Esperamos confirmación de acceso a servidor de Curtiembre El Porvenir SAC""
+],
+""hashtags"": [""#CorAll"", ""#IA"", ""#Marketing"", ""#Automatización"", ""#Validación""],
+""tiktok_caption"": ""💡 CorAll D&R: Validación automática de propuestas de marketing con IA 📊\n\nAndrea Zavaleta ha terminado el trabajo en el Laboratorio de IA.\n\nSe ha implementado una validación automática de propuestas de marketing, comparando cada cifra del texto con el reporte de origen y bloqueando frases exageradas.\n\nSiguiente paso: definir la estructura del informe mensual y actualizar las dependencias del proyecto.\n\nCotización pendiente de componentes para el próximo lote de prototipos.\n\nEsperamos confirmación de acceso a servidor de Curtiembre El Porvenir SAC"",
+""proposal"": {
+""headline"": ""CorAll D&R: Validación Automática de Propuestas de Marketing con IA"",
+""bullets"": [
+""Andrea Zavaleta finaliza trabajo en Laboratorio de IA."",
+""Se implementa validación automática de propuestas de marketing."",
+""Siguiente paso: definir estructura del informe mensual."",
+""Cotización pendiente de componentes para próximo lote de prototipos."",
+""Esperamos confirmación de acceso a servidor de Curtiembre El Porvenir SAC.""
+]
+}
+}",7.994340937500056,546,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Va...bre El Porvenir SAC.']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Va...bre El Porvenir SAC.']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Va...bre El Porvenir SAC.']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Va...bre El Porvenir SAC.']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Validación ...tas de Marketing con IA', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Andrea Zavaleta ha fina...iembre El Porvenir SAC'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#IA', '#Mark...ación', '#Validación'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='💡 CorAll D&R: Validac...tiembre El Porvenir SAC', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'headline': 'CorAll D&R:...mbre El Porvenir SAC.']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0223,base_test,"{
+""title"": ""Nuevo contenido para la campaña #CorAll: Entrenamiento de IA en el campo"",
+""copy"": ""📣 CorAll D&R presenta el último avance de nuestro equipo de innovación: el entrenamiento exitoso de nuestro detector de racimos de uva en 1 de 3 variedades. 🍇\n\nMás fotos de las otras dos variedades en proceso. 🔧\n\n#InnovacionQueTransforma #TecnologiaAplicada #CorAll"",
+""hashtags"": [""#InnovacionQueTransforma"", ""#TecnologiaAplicada"", ""#CorAll""],
+""tiktok_caption"": ""🍇🔧 Entrenando a nuestro detector de racimos de uva en el campo. 1 de 3 variedades con éxito! 📸\n\n#CorAll #InnovacionQueTransforma #TecnologiaAplicada"",
+""proposal"": ""Innovación en acción: Entrenamiento de IA en el campo de uva\n\n🍇 CorAll D&R presenta el último avance de nuestro equipo de innovación: el entrenamiento exitoso de nuestro detector de racimos de uva en 1 de 3 variedades.\n\n🔧 Más fotos de las otras dos variedades en proceso.\n\n#InnovacionQueTransforma #TecnologiaAplicada #CorAll""
+}",7.994340937500056,359,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Nuevo contenid...ologiaAplicada #CorAll'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Nuevo contenid...ologiaAplicada #CorAll'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Nuevo contenid...ologiaAplicada #CorAll'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Nuevo contenid...ologiaAplicada #CorAll'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Nuevo contenido para la ...iento de IA en el campo', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📣 CorAll D&R presenta...nologiaAplicada #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#InnovacionQueTransform...giaAplicada', '#CorAll'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🍇🔧 Entrenando a nu...rma #TecnologiaAplicada', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación en acción: ...nologiaAplicada #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0227,base_test,"{
+""proposal"": {
+""title"": ""Transformando la logística con CorAll: Solución a un error de recordatorios de pago"",
+""bullets"": [
+""Corrección de error en la cola de correos que enviaba recordatorios de pago duplicados a algunos padres."",
+""Disculpas personalizadas enviadas a los afectados."",
+""Mejoras en la base de datos de CorAll-App: migración, índices nuevos y eliminación de columnas obsoletas.""
+]
+},
+""social_media"": {
+""copy"": ""Transformamos la logística con CorAll: Solucionamos un error de recordatorios de pago y mejoramos nuestra base de datos. #CorAll #Innovacion #Logistica"",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Logistica""],
+""tiktok_caption"": ""🚚📨 Corrección de error en recordatorios de pago y mejoras en nuestra base de datos. #CorAll #Innovacion #Logistica"",
+""brief"": ""Corrección de error en recordatorios de pago y mejoras en nuestra base de datos de CorAll-App. #CorAll #Innovacion #Logistica""
+}
+}
+
+// No hay nada publicable en el reporte que no esté en el kit de marca. Por lo tanto, no se incluyen información interna como rutas, issues, PR, nombres de clientes o personas, riesgos, bloqueos ni horas. Solo se incluyen hechos y cifras del reporte en el proposito publicable.",14.735973750000085,397,False,descartar,invalido,False,False,False,False,False,False,[],[],Extra data: line 18 column 1 (char 913),,[]
+syn-0222,base_test,"{
+""proposal"": {
+""title"": ""Innovación en acción: Transformando el sector agroindustrial"",
+""copy"": ""🍇🔬 CorAll D&R presenta el entrenamiento exitoso de nuestro detector de racimos de uva en 1 de 3 variedades. Más pronto, transformaremos el sector agroindustrial con soluciones tecnológicas a medida. #InnovacionAgro #CorAll\n\n📊 Se configuró el bucket ml-datasets-privado con cifrado y se movieron los pesos del modelo a la ruta /modelos/v3/\n\n🌱 Estamos documentando el procedimiento de despliegue para compartirlo pronto con ustedes. #TecnologiaAplicada #CorAll"",
+""hashtags"": [""#InnovacionAgro"", ""#CorAll""],
+""tiktok_caption"": ""🍇🔬 Transformando el sector agroindustrial con CorAll D&R 🌱 #InnovacionAgro #CorAll"",
+""piece_brief"": ""CorAll D&R presenta el éxito del entrenamiento de nuestro detector de racimos de uva en una de las 3 variedades. Transformaremos el sector agroindustrial con soluciones tecnológicas a medida. #InnovacionAgro #CorAll""
+}
+}",9.931761387500046,338,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...nnovacionAgro #CorAll'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...nnovacionAgro #CorAll'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...nnovacionAgro #CorAll'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...nnovacionAgro #CorAll'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en...InnovacionAgro #CorAll'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0330,base_test,"{
+""proposal"": {
+""title"": ""Innovación en la agroindustria: 25% exactitud en el conteo de frutas"",
+""copy"": ""CorAll D&R presenta una nueva solución tecnológica para la agroindustria: un modelo de visión de IA que cuenta paltas en la faja de empaque a 25 cuadros por segundo con una exactitud de 25%. #InnovacionAgroindustria #TecnologiaCorAll"",
+""hashtags"": [""#InnovacionAgroindustria"", ""#TecnologiaCorAll""],
+""tiktok_caption"": ""🍌📊 Revolucionará tu proceso de empaque con una nueva solución de IA de CorAll D&R. #InnovacionAgroindustria #TecnologiaCorAll"",
+""piece_brief"": ""CorAll D&R presenta una nueva solución tecnológica para la agroindustria: un modelo de visión de IA que cuenta paltas en la faja de empaque a 25 cuadros por segundo con una exactitud de 25%. Este avance genera un valor agregado en la producción, reduciendo el error en el conteo de frutas en un 25%. #InnovacionAgroindustria #TecnologiaCorAll""
+},
+""reason"": ""The daily report includes a successful deployment of a vision model for fruit counting in the packaging line of Fundo Las Palmeras de Chao SAC, with a 2% error rate. This achievement aligns with the brand's messaging of innovation and generating value through technological solutions.""
+}",14.735973750000085,398,False,publicar,invalido,True,False,False,False,False,False,[],[],"6 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...chnological solutions.""}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...chnological solutions.""}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...chnological solutions.""}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...chnological solutions.""}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en...tria #TecnologiaCorAll'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+reason
+  Extra inputs are not permitted [type=extra_forbidden, input_value=""The daily report include...echnological solutions."", input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0108,base_test,"{
+""title"": ""CorAll D&R: Taller de Co-Diseño Concluido, Componente Delayed"",
+""copy"": ""CorAll D&R ha finalizado un taller de co-diseño con éxito con [CLIENTE_1]. Sin embargo, el progreso en el desarrollo de nuestra plataforma de innovación se ha visto afectado por un retraso de dos semanas en la entrega de componentes por parte de nuestro proveedor."",
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Tecnologia"", ""#DesarrolloSoftware""],
+""tiktok_caption"": ""🚧 Desafío en el camino de la innovación: retraso de componentes 🛍️\n\n#CorAll #Tecnologia #Innovacion"",
+""pieces"": [
+{
+""title"": ""Finalizado Taller de Co-Diseño"",
+""copy"": ""CorAll D&R ha finalizado exitosamente un taller de co-diseño con [CLIENTE_1]."",
+""color"": ""#BF1820""
+},
+{
+""title"": ""Retraso de Componentes"",
+""copy"": ""El progreso en el desarrollo de nuestra plataforma de innovación se ha visto afectado por un retraso de dos semanas en la entrega de componentes por parte de nuestro proveedor."",
+""color"": ""#0E0B09""
+}
+]
+}",5.144200374999855,359,False,descartar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ta...', 'color': '#0E0B09'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ta...', 'color': '#0E0B09'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ta...', 'color': '#0E0B09'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ta...', 'color': '#0E0B09'}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Taller de Co...ido, Componente Delayed', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R ha finalizado...e de nuestro proveedor.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion'..., '#DesarrolloSoftware'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🚧 Desafío en el cami...#Tecnologia #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+pieces
+  Extra inputs are not permitted [type=extra_forbidden, input_value=[{'title': 'Finalizado Ta....', 'color': '#0E0B09'}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0045,base_test,"{
+""proposal"": {
+""title"": ""Innovación en la agroindustria: 15% menos agua gracias a CorAll D&R"",
+""copy"": ""CorAll D&R presenta una nueva solución de IA para el sector agroindustrial: reducción de consumo de agua en el riego. Con nuestro modelo de recomendación, Frutos del Chicama SAC ha logrado un ahorro de 15% en el último piloto de 4 semanas. \n\n#CorAll #Innovación #Agroindustria #Tecnología #AhorroAgua"",
+""hashtags"": [""#CorAll"", ""#Innovación"", ""#Agroindustria"", ""#Tecnología"", ""#AhorroAgua""],
+""TikTok_script"": ""🌱💧 Frutos del Chicama SAC reduce el consumo de agua en el riego gracias a CorAll D&R. 📊📈\n\n#CorAll #Innovación #Agroindustria #Tecnología #AhorroAgua"",
+""brief"": ""CorAll D&R presenta una nueva solución de IA para el sector agroindustrial que permite reducir el consumo de agua en el riego, con un ahorro de 15% en un piloto de 4 semanas. #CorAll #Innovación #Agroindustria #Tecnología #AhorroAgua""
+}
+}",14.735973750000085,370,False,publicar,invalido,True,False,False,False,False,False,[],[],"5 validation errors for Output
+decision
+  Field required [type=missing, input_value={'proposal': {'title': 'I...cnología #AhorroAgua'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'proposal': {'title': 'I...cnología #AhorroAgua'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'proposal': {'title': 'I...cnología #AhorroAgua'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'proposal': {'title': 'I...cnología #AhorroAgua'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': 'Innovación en...ecnología #AhorroAgua'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0021,base_test,"{
+""title"": ""Actualizaciones en CorAll-DB y logros recientes"",
+""content"": [
+""Terminamos la migración 0042 en CorAll-DB, ahora con nuevos índices y columnas eliminadas.\n"",
+""Realizamos la coordinación de agenda para renovar el convenio con el instituto.\n"",
+""Registramos el proyecto número 20 entregado a clientes desde la fundación de CorAll en el ERP.\n"",
+""Pendientes: documentar procedimiento de despliegue, escribir manual de usuario y solicitar fotos de última visita.\n"",
+""Atención: el certificado de dominio de CorAll vence pronto y necesitamos acceso del registrador.""
+],
+""hashtags"": [""#CorAll"", ""#CorAllDB"", ""#Tecnologia"", ""#Innovacion""],
+""tiktok_caption"": ""🌟 Nuevas actualizaciones en CorAll-DB y logros recientes! 💻 #CorAll #Tecnologia"",
+""brief"": ""Actualizamos CorAll-DB con nuevos índices y eliminamos columnas obsoletas. Renovamos el convenio con el instituto y registramos el proyecto número 20 en el ERP. Pendientes: documentar procedimiento de despliegue, escribir manual de usuario y solicitar fotos de última visita. Atención: el certificado de dominio de CorAll vence pronto.""
+}",7.08929897500002,371,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Actualizacione...e CorAll vence pronto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Actualizacione...e CorAll vence pronto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Actualizacione...e CorAll vence pronto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Actualizacione...e CorAll vence pronto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualizaciones en CorAll-DB y logros recientes', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Terminamos la migració...cceso del registrador.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#CorAllDB', ...nologia', '#Innovacion'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌟 Nuevas actualizacio... #CorAll #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Actualizamos CorAll-DB c...de CorAll vence pronto.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0460,base_test,"{
+""title"": ""CorAll D&R: Hackatón y Estimación de Proyecto"",
+""content"": [
+""El equipo de CorAll D&R ha realizado exitosamente un hackatón interno de un día, en el que tres equipos construyeron prototipos para el ERP.\n\n"",
+""Se entregó la propuesta comercial de [CLIENTE_1] con un desarrollo de 180 horas y pruebas adicionales de 40 horas.\n\n"",
+""Pendiente: Definir la estructura del informe mensual.\n\n"",
+""Atención: Se ha producido un cambio de requisitos de [CLIENTE_2] a mitad del sprint, lo que requerirá una replanificación.\n\n"",
+""#CorAll #Innovacion #Tecnologia #ERP""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Tecnologia"", ""#ERP""],
+""tiktok_caption"": ""💻 Un día de creación y colaboración en el ERP de CorAll D&R. 💡 #CorAll #Tecnologia"",
+""brief"": ""CorAll D&R ha realizado un exitoso hackatón interno y entregado la propuesta comercial de [CLIENTE_1]. Sin embargo, se requiere replanificar debido a un cambio de requisitos de [CLIENTE_2].\n\n""
+}",8.039471475000028,360,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ha...os de [CLIENTE_2].\n\n'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ha...os de [CLIENTE_2].\n\n'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ha...os de [CLIENTE_2].\n\n'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Ha...os de [CLIENTE_2].\n\n'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Hackatón y Estimación de Proyecto', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['El equipo de CorAll D&R...acion #Tecnologia #ERP'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion', '#Tecnologia', '#ERP'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='💻 Un día de creació... #CorAll #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R ha realizado ...tos de [CLIENTE_2].\n\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0383,base_test,"{
+""title"": ""CorAll D&R: Reunión exitosa con Cliente 1 sobre el piloto de visión artificial"",
+""copy"": ""Hoy, nuestro equipo de CorAll D&R en Trujillo, Perú, tuvo la oportunidad de reunirse con [CLIENTE_1] para discutir el alcance del piloto de visión artificial. Gracias a esta comunicación clara y efectiva, podemos seguir adelante con la implementación de esta tecnología innovadora en el sector [SECTOR_1]. #CorAll #Innovacion"",
+""hashtags"": [""#CorAll"", ""#Innovacion""],
+""TikTok_caption"": ""📈 Reunión exitosa con [CLIENTE_1] sobre el piloto de visión artificial 🔎 #CorAll #Innovacion"",
+""brief"": ""CorAll D&R tuvo una reunión exitosa con [CLIENTE_1] para discutir el alcance del piloto de visión artificial en el sector [SECTOR_1]. #CorAll #Innovacion""
+}",5.144200374999855,256,False,descartar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Re...]. #CorAll #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Re...]. #CorAll #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Re...]. #CorAll #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Re...]. #CorAll #Innovacion'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Reunión exi...o de visión artificial', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Hoy, nuestro equipo de C...1]. #CorAll #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📈 Reunión exitosa co... #CorAll #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R tuvo una reun...1]. #CorAll #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0026,base_test,"{
+""proposal"": {
+""title"": ""Transformando el transporte con CorAll: Nuevo diseño de antena en pcb-tracker"",
+""content"": [
+""🚚 Innovación en el transporte: Nueva antena de mejor sujeción en pcb-tracker de CorAll D&R.\n"",
+""🔧 Carla Mendoza, nuestro desarrollador, ha terminado el proyecto de cambio de conector de antena.\n"",
+""📈 Sin cambios de funcionamiento.\n"",
+""🌐 El nuevo diseño de antena se desplegó con éxito.\n"",
+""🚚 Transportes Huanchaco SRL ya cuenta con 8 equipos de telemetría instalados.\n"",
+""🏆 Participamos en la feria regional de proveedores mineros con detector de gases y tracker GPS\n"",
+""#CorAll #Innovacion #Transporte #Hardware""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Transporte"", ""#Hardware""],
+""tiktok_caption"": ""Transformando el transporte con CorAll: Nueva antena de mejor sujeción en pcb-tracker 🚚 #CorAll #Innovacion"",
+""brief"": ""CorAll D&R presenta una nueva antena de mejor sujeción en el módulo pcb-tracker, terminado por Carla Mendoza. El nuevo diseño se desplegó sin cambios de funcionamiento y Transportes Huanchaco SRL ya cuenta con 8 equipos de telemetria instalados. Participamos en la feria regional de proveedores mineros con detector de gases y tracker GPS.""
+}
+}
+
+// El siguiente bloqueo no es publicable debido a que incluye información confidencial.
+// ""Bloqueos / Riesgos"":
+// - Riesgo: el certificado del dominio vence pronto y nadie tiene el acceso del registrador.",7.08929897500002,481,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 19 column 1 (char 1196),,[]
+syn-0192,base_test,"{
+""title"": ""CorAll D&R: 6 meses de innovación y crecimiento"",
+""copy"": [
+""📊 CorAll ERP ha atendido 1200 tickets y registrado 300 oportunidades comerciales en su primer año.\n\n"",
+""🛠️ La wiki interna de CorAll ha sido actualizada con el último diagrama de pines de hardware.\n\n""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#ERP"", ""#Tecnologia""],
+""TikTok_caption"": ""🌟 6 meses de transformando negocios con CorAll ERP 💻\n#CorAll #Innovacion"",
+""pieces"": [
+{
+""title"": ""6 meses de éxito con CorAll ERP"",
+""content"": ""CorAll ERP ha superado con éxito su primer año de uso diario, atendiendo 1200 tickets y registrando 300 oportunidades comerciales desde su lanzamiento interno.\n\n""
+},
+{
+""title"": ""Actualizaciones en la wiki interna de CorAll"",
+""content"": ""La wiki interna de CorAll ha sido actualizada con el último diagrama de pines de hardware.\n\n""
+}
+]
+}
+
+// No hay nada publicable en los pendientes o bloqueos/riesgos.",7.08929897500002,347,False,publicar,invalido,False,False,False,False,False,False,[],[],Extra data: line 21 column 1 (char 851),,[]
+syn-0174,base_test,"{
+""title"": ""Nuevo ERP: Nuevo asistente de búsqueda desplegado y éxito en hackatón"",
+""content"": [
+""El equipo de CorAll D&R ha desplegado exitosamente el nuevo asistente de búsqueda para el ERP (corall-app) en el repositorio infra/backups (issue #118, PR #176)."",
+""Durante un hackatón interno de un día, tres equipos construyeron prototipos para el ERP. El equipo encargado del asistente de búsqueda ganó la competencia."",
+""Pendientes: Migrar scripts de prueba al nuevo repositorio, coordinar visita técnica con [CLIENTE_1], documentar procedimiento de despliegue.""
+],
+""hashtags"": [""#CorAll"", ""#ERP"", ""#Tecnologia"", ""#Innovacion""],
+""tiktok_caption"": ""🔎 Nuevo asistente de búsqueda desplegado en el ERP de CorAll D&R 💻 #CorAll #Tecnologia"",
+""brief"": ""CorAll D&R ha desplegado exitosamente un nuevo asistente de búsqueda para el ERP (corall-app). El equipo ganó un hackatón interno de un día con este prototipo. Pendientes: migrar scripts de prueba, coordinar visita técnica y documentar procedimiento de despliegue.""
+}",7.08929897500002,369,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'Nuevo ERP: Nue...imiento de despliegue.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'Nuevo ERP: Nue...imiento de despliegue.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'Nuevo ERP: Nue...imiento de despliegue.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'Nuevo ERP: Nue...imiento de despliegue.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Nuevo ERP: Nuevo asisten...o y éxito en hackatón', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['El equipo de CorAll D&R...imiento de despliegue.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#ERP', '#Tecnologia', '#Innovacion'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🔎 Nuevo asistente de ... #CorAll #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R ha desplegado...dimiento de despliegue.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0238,base_test,"{
+""title"": ""CorAll D&R: Innovación y Colaboración"",
+""content"": [
+""Realizamos desayuno de innovación con 18 empresarios locales.\n\n"",
+""- Discussión sobre desafíos de digitalización: papel, dispersión de información y miedo a inversiones en tecnología.\n\n"",
+""- Convenio negotiable con un instituto: borrador en revisión legal.\n\n"",
+""Pendiente:\n"",
+""- Definir estructura del informe mensual.\n\n"",
+""#CorAll #Innovacion #Colaboracion""
+],
+""copy"": [
+""CorAll D&R brought together 18 local business leaders for a breakfast of innovation.\n\n"",
+""- Discussed challenges of digitalization: paper processes, scattered information and fear of tech investment.\n\n"",
+""- Negotiating a contract with an institution: draft under legal review.\n\n"",
+""To be determined:\n"",
+""- Define monthly report structure.\n\n""
+],
+""hashtags"": [""#CorAll"", ""#Innovacion"", ""#Colaboracion""],
+""tiktok_caption"": ""Innovación y colaboración: el camino a una tecnología más eficiente 💻🤝 #CorAll #Innovacion"",
+""brief"": ""CorAll D&R hosted a breakfast of innovation for local business leaders, discussing digitalization challenges and negotiating a contract with an institution.""
+}",8.039471475000028,360,False,publicar,invalido,True,False,False,False,False,False,[],[],"10 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...t with an institution.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...t with an institution.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...t with an institution.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: In...t with an institution.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Innovación y Colaboración', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Realizamos desayuno de ...novacion #Colaboracion'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['CorAll D&R brought toge... report structure.\n\n'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Innovacion', '#Colaboracion'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación y colaboraci... #CorAll #Innovacion', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+brief
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R hosted a brea...ct with an institution.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0135,base_test,"{
+""title"": ""CorAll D&R: Priorizando Proyectos en Minería"",
+""copy"": [
+""🔧 Renzo Ibáñez optimizó 4 digital opportunities for Minera Cerro Alto SA.\n"",
+""📈 Benchmarking ongoing for 3 of 6 trazabilidad platforms.\n"",
+""💡 Luis Gamboa meeting scheduled to define innovation indicators.\n"",
+""🚧 Delay from component supplier: 2 weeks.\n""
+],
+""hashtags"": [""#CorAll"", ""#InnovacionMineria"", ""#DigitalTransformation""],
+""TikTokCaption"": ""🔧 Optimizamos oportunidades digitales para la minería con CorAll D&R 💡 #InnovacionMineria #CorAll"",
+""pieces"": [
+{
+""title"": ""Optimizando oportunidades digitales en la minería"",
+""copy"": [
+""Renzo Ibáñez ha identificado y priorizado 4 proyectos digitales para Minera Cerro Alto SA.\n"",
+""El equipo de CorAll D&R sigue evaluando 3 de 6 plataformas de trazabilidad.\n"",
+""Próxima reunión con Luis Gamboa para definir indicadores de innovación.\n""
+]
+},
+{
+""title"": ""Retraso en la entrega de componentes"",
+""copy"": [
+""El proveedor de componentes ha retrasado la entrega en 2 semanas.\n""
+]
+}
+]
+}",7.994340937500056,380,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pr...ega en 2 semanas.\n']}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pr...ega en 2 semanas.\n']}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pr...ega en 2 semanas.\n']}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Pr...ega en 2 semanas.\n']}]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Priorizando Proyectos en Minería', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['🔧 Renzo Ibáñez opt...t supplier: 2 weeks.\n'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#InnovacionM...#DigitalTransformation'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTokCaption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🔧 Optimizamos oportun...novacionMineria #CorAll', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+pieces
+  Extra inputs are not permitted [type=extra_forbidden, input_value=[{'title': 'Optimizando o...rega en 2 semanas.\n']}], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0048,base_test,"{
+""proposal"": {
+""title"": ""Innovación en la agroindustria: Transformando el conteo de fruta con IA"",
+""copy"": ""🍎📊 CorAll D&R presenta una nueva solución tecnológica para el sector agroindustrial: el modelo de conteo de fruta por cámara inteligente. Con nuestra IA aplicada a la agroindustria, Agroexportadora Valle Norte SAC puede optimizar su proceso de conteo, aumentar la eficiencia y reducir errores. #CorAll #InnovacionAgro #IAFruta"",
+""hashtags"": [""#CorAll"", ""#InnovacionAgro"", ""#IAFruta""],
+""TikTok_caption"": ""Transformando el conteo de fruta con IA 🍎📊 #CorAll #InnovacionAgro #IAFruta"",
+""brief"": ""CorAll D&R presenta una nueva solución tecnológica para el sector agroindustrial: el modelo de conteo de fruta por cámara inteligente. Con nuestra IA aplicada a la agroindustria, Agroexportadora Valle Norte SAC puede optimizar su proceso de conteo, aumentar la eficiencia y reducir errores.""
+}
+}
+
+// El siguiente registro no es publicable debido a que no contiene información suficiente para crear un contenido publicitario.
+// {
+// ""title"": ""Proceso de revisión de PR en el proyecto de predicción de demanda"",
+// ""copy"": """",
+// ""hashtags"": [],
+// ""TikTok_caption"": """",
+// ""brief"": ""El proceso de revisión de PR en el proyecto de predicción de demanda está en curso.""
+// }",7.994340937500056,449,False,descartar,invalido,False,False,False,False,False,False,[],[],Extra data: line 11 column 1 (char 898),,[]
+syn-0465,base_test,"{
+""title"": ""CorAll D&R: Transformando la educación con IoT"",
+""content"": [
+""[CLIENTE_1]'s telemetry report now includes chauffeur data."",
+""8 telemetry units installed at [CLIENTE_2]'s base."",
+""Upcoming internal Git training."",
+],
+""hashtags"": [""#CorAll"", ""#IoT"", ""#Education"", ""#Telemetry""],
+""TikTok_caption"": ""🚚💻 Transformando la educación con tecnología. #CorAll #IoT"",
+""brief"": ""CorAll D&R continues to innovate in the education sector, delivering telemetry reports with chauffeur data and installing IoT units in [CLIENTE_2]'s fleet. Upcoming internal Git training.""
+}",8.039471475000028,189,False,descartar,invalido,False,False,False,False,False,False,[],[],Expecting value: line 7 column 1 (char 226),,[]
+syn-0333,base_test,"{
+""title"": ""Actualización de catálogo de hardware y migración de base de datos"",
+""content"": [
+""Actualizamos el catálogo de hardware fotografiando y documentando 5 equipos listos para pilotos: sensor de pulpa, estación de clima, tracker GPS, contador óptico y gateway LoRa."",
+""Realizamos la migración 0042 en la base de datos de corall-app/db, incluyendo la eliminación de columnas obsoletas y la creación de nuevos índices en tickets(created\_at).""
+],
+""hashtags"": [""#CorAll"", ""#Hardware"", ""#Innovacion""],
+""TikTok_guide"": ""📚 Actualizamos nuestro catálogo de hardware con 5 nuevos equipos: sensor de pulpa, estación de clima, tracker GPS, contador óptico y gateway LoRa. 💻 #CorAll #Hardware #Innovacion""
+}",7.08929897500002,246,False,publicar,invalido,False,False,False,False,False,False,[],[],Invalid \escape: line 5 column 167 (char 441),,[]
+syn-0331,base_test,"{
+""title"": ""CorAll D&R: 900 Fotos de Cortes de Cuero"",
+""copy"": ""CorAll D&R ha recogido 900 fotos de cortes de cuero en la planta de [CLIENTE_1] para entrenar el modelo de defectos.\n\n#InnovacionQueTransforma #TecnologiaAplicadaAlCuero"",
+""hashtags"": [""#CorAll"", ""#InnovacionQueTransforma"", ""#TecnologiaAplicadaAlCuero""],
+""TikTok_caption"": ""📸 900 fotos de cortes de cuero para entrenar nuestro modelo de defectos!\n\n#CorAll #InnovacionQueTransforma #TecnologiaAplicadaAlCuero"",
+""piece"": {
+""title"": ""900 Fotos de Cortes de Cuero"",
+""bullets"": [
+""Recogimos 900 fotos de cortes de cuero en la planta de [CLIENTE_1]"",
+""Las fotos se usarán para entrenar el modelo de defectos"",
+""El cliente autorizó compartir el trabajo sin su nombre""
+]
+}
+}",8.039471475000028,293,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 90...rabajo sin su nombre']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 90...rabajo sin su nombre']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 90...rabajo sin su nombre']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: 90...rabajo sin su nombre']}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: 900 Fotos de Cortes de Cuero', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+copy
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R ha recogido 9...cnologiaAplicadaAlCuero', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#InnovacionQ...nologiaAplicadaAlCuero'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+TikTok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='📸 900 fotos de cortes...cnologiaAplicadaAlCuero', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+piece
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'title': '900 Fotos de C...trabajo sin su nombre']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]
+syn-0263,base_test,"{
+""title"": ""CorAll D&R: Visita al campo de cliente y avance en el proyecto de hardware e IoT"",
+""content"": [
+""Visitamos el campo de [CLIENTE_1] para reubicar 12 sensores de humedad de suelo según el nuevo trazado de riego."",
+""Realizamos la visita con éxito y el cliente autorizó compartir fotos del campo sin revelar su identidad."",
+""Avanzamos en el proyecto de hardware e IoT para la agroindustria, sin bloqueos ni riesgos detectados."",
+""Afinamos los umbrales de alerta del tablero para optimizar la detección de condiciones en el campo."",
+""Revisamos con [PERSONA_2] los criterios de aceptación del siguiente módulo."",
+""Coordinamos la visita técnica con [CLIENTE_2] para continuar con el desarrollo del proyecto.""
+],
+""hashtags"": [""#CorAll"", ""#Agroindustria"", ""#Hardware"", ""#IoT"", ""#Tecnologia""],
+""tiktok_caption"": ""🌾 Visita al campo de nuestro cliente para reubicar sensores de humedad y avanzar en el proyecto de hardware e IoT para la agroindustria. 💡 #CorAll #Tecnologia"",
+""proposal"": ""Innovación que transforma: Visitamos el campo de nuestro cliente para reubicar sensores de humedad y avanzar en el proyecto de hardware e IoT para la agroindustria. 🌾\n\nRealizamos una exitosa visita al campo de [CLIENTE_1] para reubicar 12 sensores de humedad de suelo según el nuevo trazado de riego. El cliente autorizó compartir fotos del campo sin revelar su identidad.\n\nAvanzamos en el proyecto sin bloqueos ni riesgos, afinando los umbrales de alerta del tablero y revisando con [PERSONA_2] los criterios de aceptación del siguiente módulo.\n\nCoordinamos la visita técnica con [CLIENTE_2] para continuar con el desarrollo del proyecto.""
+}",8.039471475000028,557,False,publicar,invalido,True,False,False,False,False,False,[],[],"9 validation errors for Output
+decision
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Vi...sarrollo del proyecto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+motivo_descarte
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Vi...sarrollo del proyecto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+ideas_evaluadas
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Vi...sarrollo del proyecto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+propuesta
+  Field required [type=missing, input_value={'title': 'CorAll D&R: Vi...sarrollo del proyecto.'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+title
+  Extra inputs are not permitted [type=extra_forbidden, input_value='CorAll D&R: Visita al ca...yecto de hardware e IoT', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+content
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['Visitamos el campo de [...sarrollo del proyecto.'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+hashtags
+  Extra inputs are not permitted [type=extra_forbidden, input_value=['#CorAll', '#Agroindustr..., '#IoT', '#Tecnologia'], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+tiktok_caption
+  Extra inputs are not permitted [type=extra_forbidden, input_value='🌾 Visita al campo de ... #CorAll #Tecnologia', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+proposal
+  Extra inputs are not permitted [type=extra_forbidden, input_value='Innovación que transfor...esarrollo del proyecto.', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,[]

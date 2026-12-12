@@ -1,0 +1,22 @@
+# Entorno local RTX 4070 (Ada, sm_89) - Windows, Python 3.11
+# Crear e instalar (rápido, con uv):
+#   uv venv .venv --python 3.11
+#   uv pip install --python .venv/Scripts/python.exe --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cu128 -r requirements-rtx4070.txt
+#   .venv/Scripts/python.exe -m ipykernel install --user --name genai-rtx4070 --display-name "Python 3.11 (.venv RTX4070)"
+torch==2.7.1+cu128          # incluye CUDA 12.8 runtime, cuDNN 9, cuBLAS (tensor cores bf16/TF32)
+transformers==4.53.3
+accelerate==1.9.0
+bitsandbytes==0.49.0        # NF4 / paged AdamW 8-bit, wheel oficial con CUDA para Windows
+peft==0.16.0
+huggingface_hub[hf_xet]==0.36.2
+pydantic>=2.8,<3
+sentencepiece
+protobuf
+numpy
+pandas
+scikit-learn
+matplotlib
+ipykernel
+ipywidgets
+psutil                     # monitor de RAM del notebook v4
+papermill                  # ejecución monitoreada del notebook guardando salidas en celdas

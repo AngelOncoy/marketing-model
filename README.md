@@ -15,7 +15,7 @@ Arquitectura híbrida:
 
 ## Estado
 
-- Dataset sintético v0.2 listo: 500 filas limpias y validadas, equilibradas por área.
+- Dataset sintético v0.3 listo: 500 filas limpias y validadas, equilibradas por área, con splits train/val/test fijos.
 - Lo que falta y cómo continuar está en **[docs/siguientes-pasos.md](docs/siguientes-pasos.md)**.
 
 ## Inicio rápido
@@ -24,7 +24,7 @@ Arquitectura híbrida:
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r requirements.txt
 PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.build_synthetic --n 500 --seed 42
-PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.check_dataset data/synthetic/synthetic_v0.2.raw.jsonl
+PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.check_dataset data/synthetic/synthetic_v0.3.raw.jsonl
 ```
 
 ## Documentos

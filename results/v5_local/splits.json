@@ -1,0 +1,2508 @@
+{
+  "train": [
+    {
+      "id": "syn-0186",
+      "group_id": "mx24",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0155",
+      "group_id": "hw09",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0092",
+      "group_id": "hw32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0056",
+      "group_id": "mx09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0324",
+      "group_id": "sw02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0082",
+      "group_id": "ia13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0459",
+      "group_id": "in39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0353",
+      "group_id": "hw25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0218",
+      "group_id": "d218",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0289",
+      "group_id": "sw30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0004",
+      "group_id": "hw26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0265",
+      "group_id": "mx03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0150",
+      "group_id": "ia02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0151",
+      "group_id": "sw18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0118",
+      "group_id": "mx02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0207",
+      "group_id": "sw24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0239",
+      "group_id": "d239",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0313",
+      "group_id": "in23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0453",
+      "group_id": "hw17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0470",
+      "group_id": "d470",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0428",
+      "group_id": "ia10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0132",
+      "group_id": "d132",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0450",
+      "group_id": "d450",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0051",
+      "group_id": "d051",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0309",
+      "group_id": "in12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0418",
+      "group_id": "sw13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0013",
+      "group_id": "in36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0481",
+      "group_id": "in22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0462",
+      "group_id": "d462",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0033",
+      "group_id": "hw29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0283",
+      "group_id": "d283",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0080",
+      "group_id": "ia18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0209",
+      "group_id": "in36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0299",
+      "group_id": "in18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0306",
+      "group_id": "in35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0177",
+      "group_id": "d177",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0435",
+      "group_id": "ia14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0068",
+      "group_id": "in27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0250",
+      "group_id": "sw32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0457",
+      "group_id": "hw09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0114",
+      "group_id": "d114",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0046",
+      "group_id": "ia34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0129",
+      "group_id": "sw32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0366",
+      "group_id": "mx02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0489",
+      "group_id": "d489",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0308",
+      "group_id": "d308",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0358",
+      "group_id": "sw11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0205",
+      "group_id": "hw31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0291",
+      "group_id": "in31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0417",
+      "group_id": "d417",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0072",
+      "group_id": "in35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0036",
+      "group_id": "hw27",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0421",
+      "group_id": "d421",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0304",
+      "group_id": "in03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0346",
+      "group_id": "in33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0087",
+      "group_id": "ia10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0339",
+      "group_id": "ia26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0399",
+      "group_id": "ia04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0398",
+      "group_id": "sw34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0285",
+      "group_id": "mx14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0058",
+      "group_id": "d058",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0273",
+      "group_id": "hw03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0315",
+      "group_id": "sw39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0184",
+      "group_id": "ia37",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0103",
+      "group_id": "sw35",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0066",
+      "group_id": "hw04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0090",
+      "group_id": "sw40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0439",
+      "group_id": "sw24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0039",
+      "group_id": "in08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0279",
+      "group_id": "hw28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0473",
+      "group_id": "d473",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0196",
+      "group_id": "in33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0370",
+      "group_id": "sw17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0364",
+      "group_id": "ia32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0419",
+      "group_id": "in11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0014",
+      "group_id": "ia03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0079",
+      "group_id": "d079",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0148",
+      "group_id": "in36",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0316",
+      "group_id": "in17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0258",
+      "group_id": "in06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0078",
+      "group_id": "hw26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0312",
+      "group_id": "sw08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0106",
+      "group_id": "in14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0010",
+      "group_id": "mx04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0176",
+      "group_id": "sw04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0416",
+      "group_id": "hw34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0121",
+      "group_id": "d121",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0422",
+      "group_id": "hw09",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0089",
+      "group_id": "hw33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0237",
+      "group_id": "d237",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0311",
+      "group_id": "hw38",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0050",
+      "group_id": "ia16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0301",
+      "group_id": "d301",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0158",
+      "group_id": "in31",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0404",
+      "group_id": "sw02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0319",
+      "group_id": "sw01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0210",
+      "group_id": "hw23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0162",
+      "group_id": "sw30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0113",
+      "group_id": "sw28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0107",
+      "group_id": "mx11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0204",
+      "group_id": "sw33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0400",
+      "group_id": "ia07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0213",
+      "group_id": "ia36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0195",
+      "group_id": "d195",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0123",
+      "group_id": "ia28",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0202",
+      "group_id": "in02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0260",
+      "group_id": "d260",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0298",
+      "group_id": "in25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0169",
+      "group_id": "ia17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0387",
+      "group_id": "hw12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0011",
+      "group_id": "sw26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0248",
+      "group_id": "sw10",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0190",
+      "group_id": "in17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0411",
+      "group_id": "in02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0288",
+      "group_id": "in30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0197",
+      "group_id": "hw29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0443",
+      "group_id": "ia18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0277",
+      "group_id": "d277",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0232",
+      "group_id": "ia05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0286",
+      "group_id": "hw21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0117",
+      "group_id": "hw32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0236",
+      "group_id": "d236",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0015",
+      "group_id": "d015",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0217",
+      "group_id": "ia25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0402",
+      "group_id": "d402",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0083",
+      "group_id": "sw36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0395",
+      "group_id": "hw14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0496",
+      "group_id": "sw38",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0215",
+      "group_id": "in03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0138",
+      "group_id": "hw09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0025",
+      "group_id": "hw06",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0403",
+      "group_id": "sw02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0146",
+      "group_id": "sw28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0252",
+      "group_id": "sw09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0352",
+      "group_id": "ia20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0219",
+      "group_id": "hw07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0420",
+      "group_id": "ia03",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0492",
+      "group_id": "hw20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0380",
+      "group_id": "d380",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0384",
+      "group_id": "d384",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0440",
+      "group_id": "ia25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0276",
+      "group_id": "ia37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0034",
+      "group_id": "hw25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0228",
+      "group_id": "in32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0126",
+      "group_id": "d126",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0334",
+      "group_id": "hw11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0032",
+      "group_id": "sw23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0483",
+      "group_id": "ia35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0463",
+      "group_id": "ia31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0128",
+      "group_id": "ia22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0361",
+      "group_id": "hw10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0109",
+      "group_id": "d109",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0445",
+      "group_id": "ia19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0193",
+      "group_id": "sw27",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0461",
+      "group_id": "ia02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0061",
+      "group_id": "in27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0127",
+      "group_id": "hw10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0199",
+      "group_id": "sw27",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0076",
+      "group_id": "ia28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0264",
+      "group_id": "ia15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0182",
+      "group_id": "d182",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0181",
+      "group_id": "in31",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0478",
+      "group_id": "in05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0372",
+      "group_id": "mx06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0254",
+      "group_id": "in34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0377",
+      "group_id": "hw06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0367",
+      "group_id": "d367",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0073",
+      "group_id": "ia27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0159",
+      "group_id": "mx05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0302",
+      "group_id": "sw22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0101",
+      "group_id": "hw38",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0012",
+      "group_id": "in10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0272",
+      "group_id": "ia16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0220",
+      "group_id": "in06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0475",
+      "group_id": "sw12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0376",
+      "group_id": "d376",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0024",
+      "group_id": "in10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0322",
+      "group_id": "ia20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0349",
+      "group_id": "mx20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0397",
+      "group_id": "d397",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0336",
+      "group_id": "sw11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0172",
+      "group_id": "ia03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0327",
+      "group_id": "mx10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0337",
+      "group_id": "d337",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0104",
+      "group_id": "hw09",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0386",
+      "group_id": "mx04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0328",
+      "group_id": "in36",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0431",
+      "group_id": "mx08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0038",
+      "group_id": "hw31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0141",
+      "group_id": "d141",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0161",
+      "group_id": "ia31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0359",
+      "group_id": "d359",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0307",
+      "group_id": "mx11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0437",
+      "group_id": "d437",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0211",
+      "group_id": "mx19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0125",
+      "group_id": "sw38",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0446",
+      "group_id": "hw27",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0225",
+      "group_id": "in25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0413",
+      "group_id": "mx14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0438",
+      "group_id": "hw22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0406",
+      "group_id": "d406",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0487",
+      "group_id": "d487",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0303",
+      "group_id": "ia30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0373",
+      "group_id": "sw37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0375",
+      "group_id": "ia14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0310",
+      "group_id": "mx15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0341",
+      "group_id": "ia08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0081",
+      "group_id": "ia21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0055",
+      "group_id": "in28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0494",
+      "group_id": "sw22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0149",
+      "group_id": "mx25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0208",
+      "group_id": "hw40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0268",
+      "group_id": "hw33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0433",
+      "group_id": "d433",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0246",
+      "group_id": "d246",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0335",
+      "group_id": "hw26",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0393",
+      "group_id": "hw18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0023",
+      "group_id": "hw14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0259",
+      "group_id": "sw19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0152",
+      "group_id": "mx05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0231",
+      "group_id": "hw36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0028",
+      "group_id": "sw12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0027",
+      "group_id": "ia28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0178",
+      "group_id": "in07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0284",
+      "group_id": "in08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0018",
+      "group_id": "hw21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0074",
+      "group_id": "in15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0348",
+      "group_id": "d348",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0257",
+      "group_id": "in02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0267",
+      "group_id": "in38",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0281",
+      "group_id": "ia17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0112",
+      "group_id": "sw05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0469",
+      "group_id": "mx24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0006",
+      "group_id": "in04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0424",
+      "group_id": "in18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0097",
+      "group_id": "hw16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0191",
+      "group_id": "hw39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0001",
+      "group_id": "ia19",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0434",
+      "group_id": "sw37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0368",
+      "group_id": "ia08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0394",
+      "group_id": "ia38",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0249",
+      "group_id": "ia15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0392",
+      "group_id": "ia05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0054",
+      "group_id": "ia27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0342",
+      "group_id": "hw06",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0116",
+      "group_id": "hw22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0052",
+      "group_id": "in12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0063",
+      "group_id": "ia21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0194",
+      "group_id": "d194",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0157",
+      "group_id": "ia13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0203",
+      "group_id": "mx09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0270",
+      "group_id": "ia19",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0091",
+      "group_id": "in16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0200",
+      "group_id": "d200",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0326",
+      "group_id": "sw27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0067",
+      "group_id": "mx13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0111",
+      "group_id": "sw05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0318",
+      "group_id": "hw11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0363",
+      "group_id": "mx10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0003",
+      "group_id": "sw04",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0410",
+      "group_id": "d410",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0095",
+      "group_id": "d095",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0278",
+      "group_id": "in15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0427",
+      "group_id": "ia29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0499",
+      "group_id": "d499",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0448",
+      "group_id": "sw08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0426",
+      "group_id": "in07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0071",
+      "group_id": "ia36",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0008",
+      "group_id": "hw01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0156",
+      "group_id": "in04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0340",
+      "group_id": "ia26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0300",
+      "group_id": "ia35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0242",
+      "group_id": "ia30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0247",
+      "group_id": "sw01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0040",
+      "group_id": "in32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0449",
+      "group_id": "d449",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0464",
+      "group_id": "d464",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0093",
+      "group_id": "hw04",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0069",
+      "group_id": "sw17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0031",
+      "group_id": "sw39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0059",
+      "group_id": "d059",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0314",
+      "group_id": "mx16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0323",
+      "group_id": "sw23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0084",
+      "group_id": "in39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0390",
+      "group_id": "in36",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0423",
+      "group_id": "ia04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0255",
+      "group_id": "mx19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0274",
+      "group_id": "ia19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0163",
+      "group_id": "hw04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0345",
+      "group_id": "d345",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0467",
+      "group_id": "d467",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0154",
+      "group_id": "hw20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0491",
+      "group_id": "mx16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0436",
+      "group_id": "sw15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0088",
+      "group_id": "sw40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0295",
+      "group_id": "hw06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0253",
+      "group_id": "in09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0317",
+      "group_id": "in05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0456",
+      "group_id": "hw13",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0385",
+      "group_id": "sw02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0365",
+      "group_id": "ia07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0131",
+      "group_id": "ia32",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0043",
+      "group_id": "in02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0167",
+      "group_id": "ia36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0256",
+      "group_id": "d256",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0201",
+      "group_id": "sw13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0476",
+      "group_id": "hw32",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0143",
+      "group_id": "sw10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0035",
+      "group_id": "hw23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0206",
+      "group_id": "hw01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0458",
+      "group_id": "d458",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0360",
+      "group_id": "d360",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0168",
+      "group_id": "hw02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0412",
+      "group_id": "sw35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0297",
+      "group_id": "hw27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0500",
+      "group_id": "ia37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0493",
+      "group_id": "sw29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0343",
+      "group_id": "sw26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0105",
+      "group_id": "ia02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0391",
+      "group_id": "sw10",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0049",
+      "group_id": "hw40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0165",
+      "group_id": "d165",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0130",
+      "group_id": "mx25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0221",
+      "group_id": "ia38",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0233",
+      "group_id": "ia33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0100",
+      "group_id": "d100",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0230",
+      "group_id": "in02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0405",
+      "group_id": "ia29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0290",
+      "group_id": "in14",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0447",
+      "group_id": "sw04",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0441",
+      "group_id": "mx25",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0064",
+      "group_id": "mx24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0471",
+      "group_id": "mx06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0429",
+      "group_id": "d429",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0183",
+      "group_id": "sw29",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0142",
+      "group_id": "sw34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0030",
+      "group_id": "ia02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0047",
+      "group_id": "in30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0120",
+      "group_id": "d120",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0371",
+      "group_id": "d371",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0229",
+      "group_id": "sw29",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0396",
+      "group_id": "ia34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0401",
+      "group_id": "in31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0185",
+      "group_id": "in09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0354",
+      "group_id": "sw18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0053",
+      "group_id": "sw29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0240",
+      "group_id": "hw28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0077",
+      "group_id": "sw35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0344",
+      "group_id": "d344",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0296",
+      "group_id": "d296",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0029",
+      "group_id": "mx15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0164",
+      "group_id": "sw15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0389",
+      "group_id": "hw03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0216",
+      "group_id": "sw33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0226",
+      "group_id": "hw39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0062",
+      "group_id": "sw10",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0241",
+      "group_id": "mx03",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0474",
+      "group_id": "d474",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0488",
+      "group_id": "d488",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0212",
+      "group_id": "hw16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0134",
+      "group_id": "in37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0094",
+      "group_id": "ia22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0454",
+      "group_id": "d454",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0214",
+      "group_id": "mx13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0477",
+      "group_id": "hw07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0442",
+      "group_id": "in37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0096",
+      "group_id": "d096",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0005",
+      "group_id": "hw13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0173",
+      "group_id": "sw36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0378",
+      "group_id": "d378",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0287",
+      "group_id": "in34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0137",
+      "group_id": "hw34",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0269",
+      "group_id": "hw12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0482",
+      "group_id": "in29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0444",
+      "group_id": "hw27",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0415",
+      "group_id": "ia33",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0452",
+      "group_id": "in14",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0124",
+      "group_id": "d124",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0362",
+      "group_id": "in14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0017",
+      "group_id": "in28",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0388",
+      "group_id": "in16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0320",
+      "group_id": "d320",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0147",
+      "group_id": "sw07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0136",
+      "group_id": "sw02",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0060",
+      "group_id": "d060",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0020",
+      "group_id": "d020",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0022",
+      "group_id": "d022",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0271",
+      "group_id": "sw07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0379",
+      "group_id": "d379",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0057",
+      "group_id": "hw17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0351",
+      "group_id": "hw02",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0495",
+      "group_id": "mx20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0430",
+      "group_id": "hw36",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0065",
+      "group_id": "in11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0466",
+      "group_id": "in22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0086",
+      "group_id": "mx07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0140",
+      "group_id": "in29",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0153",
+      "group_id": "d153",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0171",
+      "group_id": "mx07",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0468",
+      "group_id": "hw13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0016",
+      "group_id": "d016",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0070",
+      "group_id": "mx08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0408",
+      "group_id": "in23",
+      "decision": "publicar"
+    }
+  ],
+  "val": [
+    {
+      "id": "syn-0160",
+      "group_id": "hw37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0356",
+      "group_id": "in19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0235",
+      "group_id": "hw15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0198",
+      "group_id": "in24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0180",
+      "group_id": "mx01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0166",
+      "group_id": "in24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0110",
+      "group_id": "sw16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0409",
+      "group_id": "ia39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0122",
+      "group_id": "d122",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0498",
+      "group_id": "in01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0497",
+      "group_id": "sw20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0484",
+      "group_id": "d484",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0002",
+      "group_id": "ia24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0305",
+      "group_id": "mx23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0451",
+      "group_id": "d451",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0245",
+      "group_id": "sw16",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0115",
+      "group_id": "sw06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0243",
+      "group_id": "ia09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0374",
+      "group_id": "d374",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0261",
+      "group_id": "in21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0170",
+      "group_id": "ia11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0179",
+      "group_id": "hw24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0085",
+      "group_id": "hw37",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0425",
+      "group_id": "hw24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0075",
+      "group_id": "d075",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0144",
+      "group_id": "mx22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0280",
+      "group_id": "in19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0266",
+      "group_id": "hw35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0019",
+      "group_id": "mx22",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0350",
+      "group_id": "hw15",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0382",
+      "group_id": "ia09",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0133",
+      "group_id": "sw06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0262",
+      "group_id": "ia11",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0369",
+      "group_id": "hw35",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0472",
+      "group_id": "mx01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0275",
+      "group_id": "mx12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0332",
+      "group_id": "mx21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0007",
+      "group_id": "d007",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0321",
+      "group_id": "d321",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0407",
+      "group_id": "d407",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0490",
+      "group_id": "ia24",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0099",
+      "group_id": "ia39",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0455",
+      "group_id": "mx21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0251",
+      "group_id": "d251",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0294",
+      "group_id": "mx12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0119",
+      "group_id": "in21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0480",
+      "group_id": "in01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0189",
+      "group_id": "d189",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0009",
+      "group_id": "sw20",
+      "decision": "publicar"
+    }
+  ],
+  "test": [
+    {
+      "id": "syn-0329",
+      "group_id": "ia23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0175",
+      "group_id": "mx18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0347",
+      "group_id": "ia23",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0355",
+      "group_id": "mx17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0479",
+      "group_id": "in13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0098",
+      "group_id": "sw21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0187",
+      "group_id": "hw05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0234",
+      "group_id": "in26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0338",
+      "group_id": "sw31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0486",
+      "group_id": "ia06",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0145",
+      "group_id": "d145",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0188",
+      "group_id": "mx17",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0042",
+      "group_id": "ia01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0357",
+      "group_id": "d357",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0282",
+      "group_id": "sw25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0293",
+      "group_id": "ia06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0041",
+      "group_id": "sw21",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0044",
+      "group_id": "ia12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0102",
+      "group_id": "hw08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0244",
+      "group_id": "hw19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0037",
+      "group_id": "d037",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0432",
+      "group_id": "d432",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0485",
+      "group_id": "in40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0224",
+      "group_id": "hw30",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0325",
+      "group_id": "sw25",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0414",
+      "group_id": "hw08",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0292",
+      "group_id": "d292",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0381",
+      "group_id": "in20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0139",
+      "group_id": "ia12",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0223",
+      "group_id": "mx18",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0227",
+      "group_id": "d227",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0222",
+      "group_id": "in20",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0330",
+      "group_id": "ia01",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0108",
+      "group_id": "d108",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0045",
+      "group_id": "ia06",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0021",
+      "group_id": "in40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0460",
+      "group_id": "sw14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0383",
+      "group_id": "d383",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0026",
+      "group_id": "hw19",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0192",
+      "group_id": "sw31",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0174",
+      "group_id": "sw14",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0238",
+      "group_id": "in13",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0135",
+      "group_id": "in26",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0048",
+      "group_id": "ia01",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0465",
+      "group_id": "d465",
+      "decision": "descartar"
+    },
+    {
+      "id": "syn-0333",
+      "group_id": "hw05",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0331",
+      "group_id": "ia40",
+      "decision": "publicar"
+    },
+    {
+      "id": "syn-0263",
+      "group_id": "hw30",
+      "decision": "publicar"
+    }
+  ]
+}

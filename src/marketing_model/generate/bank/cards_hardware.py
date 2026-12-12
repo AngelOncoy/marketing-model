@@ -20,8 +20,8 @@ Nuestro sensor de pulpa reconoce 3 rangos de madurez y lee cada 2 segundos. En p
         tt=[("Primer plano de pulpa de mango en la línea", "¿Cómo sabes si la pulpa está en su punto?"),
             ("El sensor leyendo sobre la faja", "Nuestro sensor lo mide cada 2 segundos y reconoce 3 niveles de madurez."),
             ("Comparación con el resultado de laboratorio", "En planta, 112 de 120 muestras coincidieron con el laboratorio.")],
-        tit="Madurez medida en tiempo real", bul=[("3 rangos de madurez", "Clasifica la pulpa según su punto de madurez."),
-                                                  ("Lectura cada 2 segundos", "Información continua para el operario."),
+        tit="Madurez medida en tiempo real", bul=[("Clasifica la madurez", "Clasifica la pulpa según su punto de madurez."),
+                                                  ("Cada 2 segundos", "Información continua para el operario."),
                                                   ("Validado en planta", "Comparado contra resultados de laboratorio.")],
         dato="112 de 120 muestras coincidieron con el laboratorio", cta="Cuéntanos tu caso",
         tags=["#Agroindustria", "#IoT", "#SensoresInteligentes", "#ControlDeCalidad"],
@@ -30,7 +30,7 @@ Nuestro sensor de pulpa reconoce 3 rangos de madurez y lee cada 2 segundos. En p
     dict(
         id="hw02", area="hardware", sector="logística y transporte", tipo="cliente", pilar="producto",
         sec="matriz", mod="telemetria-flota",
-        det="Despliegue del tablero de telemetría para la flota de {cliente}: 24 unidades reportando posición, velocidad y temperatura del motor cada 30 segundos, con alertas por exceso de velocidad.",
+        det="Despliegue del tablero de telemetría para la flota de {cliente+}: 24 unidades reportando posición, velocidad y temperatura del motor cada 30 segundos, con alertas por exceso de velocidad.",
         fuente="Tablero de telemetría de flota", valor=5,
         razon="Solución desplegada con alcance concreto; se describe la capacidad sin identificar a la empresa.",
         li="""24 camiones, un solo tablero y alertas antes de que el problema llegue al taller.
@@ -75,7 +75,7 @@ Instalamos 6 estaciones de monitoreo de polvo en una unidad minera. Ya transmite
             ("Lecturas llegando a la plataforma", "Y los datos llegan directo a la plataforma del equipo de seguridad.")],
         tit="Monitoreo a 3800 metros", bul=[("6 estaciones instaladas", "Monitoreo continuo de polvo en la operación."),
                                                 ("Transmisión en altura", "Diseñadas para frío y viento."),
-                                                ("Datos en la plataforma", "Disponibles para seguridad y medio ambiente.")],
+                                                ("Datos en plataforma", "Disponibles para seguridad y medio ambiente.")],
         dato="6 estaciones transmitiendo a 3800 m s. n. m.", cta="Cuéntanos tu reto",
         tags=["#Minería", "#MonitoreoAmbiental", "#IoT", "#Seguridad"],
         vis="Rugged environmental monitoring station on a tripod in a high-altitude Andean mining landscape",
@@ -84,7 +84,7 @@ Instalamos 6 estaciones de monitoreo de polvo en una unidad minera. Ya transmite
     dict(
         id="hw04", area="hardware", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="contador-pares",
-        det="Entrega del contador de pares para la línea de aparado de {cliente}: lector óptico en la salida de la faja y pantalla en el puesto del supervisor. En 2 turnos de prueba contó 1460 pares con 4 diferencias frente al conteo manual.",
+        det="Entrega del contador de pares para la línea de aparado de {cliente+}: lector óptico en la salida de la faja y pantalla en el puesto del supervisor. En 2 turnos de prueba contó 1460 pares con 4 diferencias frente al conteo manual.",
         fuente="Contador de pares para calzado", valor=4,
         razon="Equipo entregado con resultado de prueba verificable; útil para el sector calzado.",
         li="""¿Cuántos pares salieron hoy de la línea? Ya no hay que esperar al cierre del turno para saberlo.
@@ -141,7 +141,7 @@ Sensor de pulpa, estación de clima, tracker GPS, contador óptico y gateway LoR
     dict(
         id="hw06", area="hardware", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="estacion-clima",
-        det="Estación de clima instalada en el fundo de {cliente}: mide temperatura, humedad, radiación y lluvia y envía datos cada 10 minutos por LoRa a 2 km del gateway. Funcionó 7 días sin interrupciones.",
+        det="Estación de clima instalada en el fundo de {cliente+}: mide temperatura, humedad, radiación y lluvia y envía datos cada 10 minutos por LoRa a 2 km del gateway. Funcionó 7 días sin interrupciones.", cdesc="empresa agrícola",
         fuente="Estación de clima en un fundo", valor=4,
         razon="Equipo terminado y probado en campo; resultado concreto sin datos sensibles.",
         li="""¿Riegas por calendario o por lo que realmente pasa en tu campo?
@@ -158,7 +158,7 @@ Temperatura, humedad, radiación y lluvia enviadas por LoRa a 2 km del gateway. 
             ("Sensores de la estación en detalle", "Esta estación mide temperatura, humedad, radiación y lluvia."),
             ("Gráfico de datos en el celular", "Y envía todo cada 10 minutos, aunque esté a 2 km del gateway.")],
         tit="El clima de tu fundo, medido", bul=[("Cuatro variables clave", "Temperatura, humedad, radiación y lluvia."),
-                                                 ("Datos cada 10 minutos", "Información fresca para decidir."),
+                                                 ("Cada 10 minutos", "Información fresca para decidir."),
                                                  ("Alcance LoRa", "Hasta 2 km del gateway.")],
         dato="7 días sin interrupciones", cta="Conversemos",
         tags=["#AgriculturaDePrecisión", "#Agroindustria", "#IoT", "#LoRa"],
@@ -186,7 +186,7 @@ Sábado 28 de noviembre, 9:00 a 13:00, sede de CorAll en Trujillo. Solo 20 cupos
         tt=[("Mesa con placas, sensores y cables", "¿Quieres armar tu primer dispositivo IoT?"),
             ("Manos conectando un sensor a una placa", "En nuestro taller trabajarás con sensores reales."),
             ("Pantalla con los datos del prototipo", "Sábado 28 de noviembre, de 9:00 a 13:00. Solo 20 cupos.")],
-        tit="Tu primer prototipo IoT", bul=[("Sábado 28 de noviembre", "Un taller práctico de medio día."),
+        tit="Tu primer prototipo IoT", bul=[("28 de noviembre", "Un taller práctico de medio día."),
                                             ("9:00 a 13:00", "Con sensores y placas reales."),
                                             ("Solo 20 cupos", "Inscripción por formulario.")],
         dato="Sábado 28 de noviembre, 9:00 a 13:00", cta="Inscríbete",
@@ -226,7 +226,7 @@ Nuestro tracker GPS: reporte cada 5 minutos = 21 días de batería. Cada minuto 
     dict(
         id="hw09", area="hardware", sector="agroindustria", tipo="cliente", pilar="hito",
         sec="matriz", mod="gateway-lora",
-        det="Se completó la red LoRa del fundo de {cliente}: 3 gateways cubren 180 hectáreas y ya conectan 40 sensores de humedad de suelo.",
+        det="Se completó la red LoRa del fundo de {cliente+}: 3 gateways cubren 180 hectáreas y ya conectan 40 sensores de humedad de suelo.", cdesc="empresa agrícola",
         fuente="Red LoRa para sensores de suelo", valor=5,
         razon="Hito de proyecto terminado con cifras de alcance; se cuenta sin nombrar al cliente.",
         li="""180 hectáreas conectadas con solo 3 gateways.
@@ -243,7 +243,7 @@ Con 3 gateways LoRa ya transmiten 40 sensores de humedad de suelo. El riego ahor
             ("Gateway en un poste con panel solar", "Con 3 gateways LoRa como este."),
             ("Mapa con 40 puntos encendidos", "Hoy transmiten 40 sensores de humedad de suelo.")],
         tit="180 hectáreas conectadas", bul=[("3 gateways LoRa", "Cobertura para todo el fundo."),
-                                             ("40 sensores de suelo", "Humedad medida por sector."),
+                                             ("40 sensores", "Humedad medida por sector."),
                                              ("Riego con datos", "Decisiones basadas en el suelo.")],
         dato="3 gateways, 180 hectáreas, 40 sensores", cta="Conversemos",
         tags=["#LoRa", "#AgriculturaDePrecisión", "#Agroindustria", "#IoT"],
@@ -295,7 +295,7 @@ Sensores en 10 contenedores registran cada 5 minutos y alertan si la carga sale 
         tt=[("Contenedor refrigerado en carretera", "¿Cómo sabes si tu carga se mantiene fría en ruta?"),
             ("Sensor dentro del contenedor", "Estos sensores registran la temperatura cada 5 minutos."),
             ("Alerta en el celular", "Si sale del rango de 2 a 8 °C, avisan al momento.")],
-        tit="Cadena de frío con datos", bul=[("Registro cada 5 minutos", "Historial completo del viaje."),
+        tit="Cadena de frío con datos", bul=[("Cada 5 minutos", "Historial completo del viaje."),
                                              ("Rango configurable", "De 2 a 8 °C, según la carga."),
                                              ("Alertas en ruta", "Reaccionar antes de la entrega.")],
         dato="10 contenedores monitoreados", cta="Escríbenos",
@@ -307,7 +307,7 @@ Sensores en 10 contenedores registran cada 5 minutos y alertan si la carga sale 
         sec="matriz", mod="docs-hardware",
         det="Se redactó la guía interna de instalación de sensores en campo tras las últimas visitas: protección IP65, altura de montaje, orientación del panel solar y prueba de señal antes de retirarse.",
         fuente="Guía de instalación de sensores en campo", valor=3,
-        razon="Lección práctica convertible en consejo general, sin datos internos ni de clientes.",
+        razon="Aunque la guía es interna, sus lecciones son consejos generales de instalación, sin datos internos ni de clientes.",
         li="""Un sensor bien elegido puede fallar por una mala instalación.
 
 Después de varias visitas a campo, ordenamos lo que siempre revisamos antes de dar por terminada una instalación:
@@ -334,7 +334,7 @@ IP65, altura correcta, panel solar orientado y prueba de señal antes de retirar
     dict(
         id="hw13", area="hardware", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="detector-gases",
-        det="Entrega del detector portátil de gases para {cliente}: mide CO y H2S, vibra y suena al superar el umbral configurado y guarda el historial del turno. Se entregaron 15 unidades.",
+        det="Entrega del detector portátil de gases para {cliente+}: mide CO y H2S, vibra y suena al superar el umbral configurado y guarda el historial del turno. Se entregaron 15 unidades.",
         fuente="Detector portátil de gases", valor=4,
         razon="Producto entregado con funciones claras; aporta valor de seguridad sin datos del cliente.",
         li="""En interior mina, una alerta a tiempo es la diferencia.
@@ -350,7 +350,7 @@ Hardware diseñado para condiciones reales de operación. ¿Necesitas equipos de
         tt=[("Detector colgado en el chaleco de un trabajador (sin rostro)", "En interior mina, una alerta a tiempo lo cambia todo."),
             ("Pantalla del detector marcando el umbral", "Este equipo mide CO y H2S y avisa con vibración y sonido."),
             ("Supervisor revisando el historial en una tablet", "Y guarda el historial de todo el turno.")],
-        tit="Alertas de gases a tiempo", bul=[("Mide CO y H2S", "Los gases más críticos en interior mina."),
+        tit="Alertas de gases a tiempo", bul=[("Detecta CO, H2S", "Los gases más críticos en interior mina."),
                                               ("Vibra y suena", "Alerta imposible de ignorar."),
                                               ("Historial del turno", "Revisión al cerrar la jornada.")],
         dato="15 detectores entregados", cta="Conversemos",
@@ -388,7 +388,7 @@ Mide humedad y temperatura, evita la luz solar directa y deja circular el aire e
     dict(
         id="hw15", area="hardware", sector="logística y transporte", tipo="cliente", pilar="hito",
         sec="matriz", mod="telemetria-flota",
-        det="La plataforma de telemetría de {cliente} alcanzó 50 unidades conectadas; desde el inicio del piloto con 8 unidades se mantuvieron los reportes en línea.",
+        det="La plataforma de telemetría de {cliente+} alcanzó 50 unidades conectadas; desde el inicio del piloto con 8 unidades se mantuvieron los reportes en línea.",
         fuente="Telemetría: de piloto a 50 unidades", valor=5,
         razon="Hito de crecimiento real que respalda el enfoque de piloto antes de escalar.",
         li="""Empezamos con 8 unidades. Hoy son 50.
@@ -404,7 +404,7 @@ Un piloto de telemetría que empezó pequeño y hoy opera a escala. Primero prob
         tt=[("Un camión solo en el patio", "Empezamos con 8 unidades."),
             ("Muchos camiones en fila", "Hoy son 50 conectadas a la plataforma."),
             ("Tablero con todas las unidades", "Primero un piloto, después escalar. Así trabajamos.")],
-        tit="De 8 a 50 unidades", bul=[("Piloto de 8 unidades", "Para validar el dato en campo."),
+        tit="De 8 a 50 unidades", bul=[("8 unidades piloto", "Para validar el dato en campo."),
                                        ("Hoy 50 unidades", "Reportando en línea."),
                                        ("Escala con confianza", "Decisiones basadas en resultados.")],
         dato="De 8 a 50 unidades conectadas", cta="Empieza tu piloto",
@@ -433,7 +433,7 @@ Balanza conectada para acopio: jabas de hasta 60 kg, peso enviado a la plataform
             ("La pesada apareciendo en la plataforma", "Y envía el peso directo a la plataforma.")],
         tit="Cada pesada, registrada", bul=[("Hasta 60 kg", "Para jabas de campo."),
                                             ("Código QR", "Cada pesada asociada al productor."),
-                                            ("Directo a la plataforma", "Sin digitar a mano.")],
+                                            ("Envío directo", "Sin digitar a mano.")],
         dato="200 pesadas de prueba", cta="Pruébala",
         tags=["#Agroindustria", "#IoT", "#Trazabilidad", "#Acopio"],
         vis="Industrial platform scale with a crate of fruit and a small QR reader, clean agricultural warehouse",
@@ -569,7 +569,7 @@ Seguridad para conductores y tranquilidad para la central. ¿Quieres conocerlo? 
             ("Mano presionando el botón", "Con 3 segundos, la central recibe tu ubicación."),
             ("Mensaje SMS llegando a la central", "Y si no hay datos móviles, la alerta sale por SMS.")],
         tit="Ayuda con un solo botón", bul=[("3 segundos", "Para activar la alerta."),
-                                            ("Ubicación a la central", "Respuesta más rápida."),
+                                            ("Ubicación a central", "Respuesta más rápida."),
                                             ("Respaldo por SMS", "Funciona sin datos móviles.")],
         dato="Probado en 30 activaciones", cta="Escríbenos",
         tags=["#SeguridadVial", "#Logística", "#Hardware", "#Transporte"],
@@ -604,7 +604,7 @@ Creemos en el talento de la región y en abrir espacios para que crezca cerca de
     dict(
         id="hw23", area="hardware", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="nivel-tanques",
-        det="Sensores ultrasónicos de nivel instalados en 6 tanques de agua de proceso de {cliente}; la plataforma muestra el nivel en tiempo real y avisa al bajar del 20 %.",
+        det="Sensores ultrasónicos de nivel instalados en 6 tanques de agua de proceso de {cliente+}; la plataforma muestra el nivel en tiempo real y avisa al bajar del 20 %.",
         fuente="Monitoreo de nivel de tanques", valor=4,
         razon="Solución instalada con beneficio claro; no se identifica al cliente.",
         li="""Que un tanque se quede vacío no debería ser una sorpresa.
@@ -648,7 +648,7 @@ Primer lote de producción del sensor de pulpa: 30 unidades ensambladas en Truji
             ("Check en la prueba de calibración", "Y todos pasaron la calibración.")],
         tit="Primer lote: 30 sensores", bul=[("30 unidades", "Ensambladas en Trujillo."),
                                              ("Todas calibradas", "Sin excepciones."),
-                                             ("Del prototipo al lote", "Un gran salto.")],
+                                             ("Prototipo a lote", "Un gran salto.")],
         dato="30 de 30 sensores pasaron la calibración", cta="Conoce el sensor",
         tags=["#HechoEnTrujillo", "#Hardware", "#Agroindustria", "#Producción"],
         vis="Neat rows of identical small industrial sensors on an assembly table, top-down shot",

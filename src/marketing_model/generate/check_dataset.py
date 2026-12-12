@@ -13,6 +13,7 @@ from pathlib import Path
 
 from pydantic import ValidationError
 
+from marketing_model.faithfulness import unsupported_in_proposal
 from marketing_model.schema import Output
 from marketing_model.validators import validate
 
@@ -83,6 +84,11 @@ def main() -> None:
         pub = sum(r["meta"]["kind"] == "publish" for r in sub)
         return round(pub / len(sub), 3) if sub else None
 
+    def unsupported_words(r):
+        p = json.loads(r["output"])["propuesta"]
+        return len(unsupported_in_proposal(r["input"], p)) if p else None
+
+    pub_counts = [n for n in map(unsupported_words, kept) if n is not None]
     areas = sorted({r["meta"]["area"] for r in kept})
     stats = {
         "archivo": clean.name,
@@ -98,6 +104,8 @@ def main() -> None:
         "por_tipo_proyecto": count(lambda r: r["meta"]["tipo_proyecto"] or "-"),
         "tasa_publicacion_por_area": {a: rate(a) for a in areas},
         "errores_detectados": dict(errors_seen.most_common(20)),
+        # Screening aid, not a filter: content words of the post with no stem in the input.
+        "palabras_sin_respaldo_promedio": round(sum(pub_counts) / max(1, len(pub_counts)), 1),
         "chars_promedio_input": round(sum(len(r["input"]) for r in kept) / max(1, len(kept))),
         "chars_promedio_output": round(sum(len(r["output"]) for r in kept) / max(1, len(kept))),
     }

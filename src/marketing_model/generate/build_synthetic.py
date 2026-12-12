@@ -24,7 +24,7 @@ from marketing_model.generate.bank.context import (
 )
 from marketing_model.generate.bank.wip import WIP_DET
 
-VERSION = "0.2"
+VERSION = "0.3"
 OUT = ROOT / "data" / "synthetic" / f"synthetic_v{VERSION}.raw.jsonl"
 
 INSTRUCTION = (
@@ -32,7 +32,8 @@ INSTRUCTION = (
     "Evalúa cada tarea y decide si hay algo publicable. Si lo hay, elige la mejor idea y devuelve la "
     "propuesta en JSON con el copy por red, hashtags, guion de TikTok y brief de la pieza. Si no hay "
     "nada publicable, descarta y explica el motivo. Nunca incluyas información interna: rutas, issues, "
-    "PR, nombres de clientes o personas, riesgos, bloqueos ni horas."
+    "PR, nombres de clientes o personas, riesgos, bloqueos ni horas. Usa solo hechos y cifras que "
+    "estén en el reporte. En la pieza, el título lleva máximo 6 palabras y cada bullet máximo 4."
 )
 
 DONE = ["Terminado (desplegado)", "Terminado (en producción)", "Desplegado"]
@@ -97,6 +98,11 @@ PLACE_TAGS = ["#Trujillo", "#Perú", "#TecnologíaPeruana", "#LaLibertad"]
 CAROUSEL_PILARS = {"educativo": 0.6, "catalogo": 0.6, "hito": 0.3, "servicio_territorio": 0.3}
 
 
+# How a report names a client's kind with `{cliente+}`; a card may override it with `cdesc`.
+SECTOR_DESC = {"minería": "minera", "agroindustria": "agroexportadora", "cuero y calzado": "fábrica de calzado",
+               "logística y transporte": "empresa de transporte", "educación": "colegio"}
+
+
 class Namer:
     """Per-report names: anonymizer placeholders (60 %) or fictitious names that slipped through (40 %).
 
@@ -127,7 +133,11 @@ class Namer:
                 return name
         return self.rng.choice(pools[0])
 
-    def fill(self, text: str, sector: str | None = None) -> str:
+    def fill(self, text: str, sector: str | None = None, desc: str | None = None) -> str:
+        """`{cliente+}` adds the client's kind, so a post that names the sector has it in the report."""
+        while "{cliente+}" in text:
+            kind = desc or SECTOR_DESC[sector]
+            text = text.replace("{cliente+}", f"{self.next('CLIENTE', sector)} ({kind})", 1)
         while "{cliente}" in text:
             text = text.replace("{cliente}", self.next("CLIENTE", sector), 1)
         while "{persona}" in text:
@@ -150,7 +160,7 @@ def matrix_row(item: dict, estado: str, rng: random.Random, namer: Namer) -> str
     issue = f"#{rng.randint(12, 480)}"
     pr = f"#{rng.randint(5, 260)}" if rng.random() < 0.8 else "-"
     hours = rng.choice([0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6])
-    det = namer.fill(detail(item, estado), sector_of(item))
+    det = namer.fill(detail(item, estado), sector_of(item), item.get("cdesc"))
     return f"| {item['mod']} | {issue} | {pr} | {estado} | {hours} | {det} |"
 
 
@@ -169,7 +179,7 @@ def render_report(day: date, project: str, rows: list[tuple[dict, str]], rng: ra
         lines.append("Sin cambios de código hoy.")
     lines += ["", "## Anexado", ""]
     if annex:
-        lines += [f"- {fill(it['det'], sector_of(it))} ({st})" for it, st in annex]
+        lines += [f"- {fill(it['det'], sector_of(it), it.get('cdesc'))} ({st})" for it, st in annex]
     else:
         lines.append("- Revisión de correos y coordinación del equipo.")
     lines += ["", "## Pendientes", ""]
@@ -279,9 +289,11 @@ def discard_reason(items: list[dict], has_wip: bool) -> str:
     return "No hay contenido publicable hoy: " + "; ".join(dict.fromkeys(phrases)) + "."
 
 
-def companions(area: str, k: int, rng: random.Random, exclude: set[str]) -> list[dict]:
-    same = [n for n in NONPUB if n["area"] == area and n["id"] not in exclude]
-    other = [n for n in NONPUB if n["area"] != area and n["id"] not in exclude]
+def companions(area: str, k: int, rng: random.Random, exclude: set[str], split: str) -> list[dict]:
+    """Distractors from the row's own pool: train rows never see the ones held out for val/test."""
+    pool = [n for n in NONPUB if distractor_pool(n["id"]) == ("train" if split == "train" else "heldout")]
+    same = [n for n in pool if n["area"] == area and n["id"] not in exclude]
+    other = [n for n in pool if n["area"] != area and n["id"] not in exclude]
     out = []
     for _ in range(k):
         pool = same if (same and rng.random() < 0.7) else other
@@ -317,11 +329,13 @@ def project_of(card: dict | None, area: str, rng: random.Random) -> str:
 
 
 def build_row(kind: str, card: dict | None, area: str, rng: random.Random, day: date, brand: dict,
-              idx: int) -> dict:
+              idx: int, split: str | None = None) -> dict:
     rows: list[tuple[dict, str]] = []
     ideas: list[dict] = []
     k = rng.choices([0, 1, 2, 3], [2, 4, 3, 1])[0] if kind == "publish" else rng.choices([1, 2, 3], [3, 4, 3])[0]
-    distractors = companions(area, k, rng, set())
+    group = card["id"] if card else f"d{idx:03d}"
+    split = split or split_of(group)
+    distractors = companions(area, k, rng, set(), split)
     if kind in {"publish", "wip"}:
         done = kind == "publish"
         rows.append((card, card_state(card, done, rng)))
@@ -340,11 +354,10 @@ def build_row(kind: str, card: dict | None, area: str, rng: random.Random, day: 
     else:
         output = {"decision": "descartar", "motivo_descarte": discard_reason(distractors, kind == "wip"),
                   "ideas_evaluadas": ideas, "propuesta": None}
-    group = card["id"] if card else f"d{idx:03d}"
     return {
         "id": f"syn-{idx:04d}",
         "group_id": group,
-        "split": split_of(group),
+        "split": split,
         "meta": {"area": area, "pilar": card["pilar"] if card else None,
                  "tipo_proyecto": card["tipo"] if card else None, "kind": kind,
                  "cats": [d["cat"] for d in distractors]},
@@ -354,9 +367,34 @@ def build_row(kind: str, card: dict | None, area: str, rng: random.Random, day: 
     }
 
 
+def _hash(key: str) -> int:
+    return int(hashlib.sha256(key.encode()).hexdigest(), 16)
+
+
+def _stratified(items: list[dict], every: int, picks: dict[int, str], default: str) -> dict[str, str]:
+    """Per area, order items by hash and send position i to picks[i % every]: a stable split that
+    keeps every area represented in each part."""
+    out = {}
+    for area in sorted({it["area"] for it in items}):
+        ranked = sorted((it for it in items if it["area"] == area), key=lambda it: _hash(it["id"]))
+        for i, it in enumerate(ranked):
+            out[it["id"]] = picks.get(i % every, default)
+    return out
+
+
+CARD_SPLIT = _stratified(CARDS, 10, {0: "val", 5: "test"}, "train")
+# About a fifth of the distractors are held out for val and test, so the discard decision is
+# measured on tasks the model never saw in training.
+DISTRACTOR_POOL = _stratified(NONPUB, 5, {2: "heldout"}, "train")
+
+
 def split_of(group: str) -> str:
-    """Stable split per group: every variant of a report lands in the same split."""
-    return "val" if int(hashlib.sha256(group.encode()).hexdigest(), 16) % 10 == 0 else "train"
+    """Stable split per card: every variant of a report lands in the same split (80/10/10)."""
+    return CARD_SPLIT[group]
+
+
+def distractor_pool(item_id: str) -> str:
+    return DISTRACTOR_POOL[item_id]
 
 
 AREAS = ["software", "hardware", "ia", "innovacion"]
@@ -405,9 +443,15 @@ def main() -> None:
     brand = load_brand()
     start = date(2026, 9, 1)
     rows = []
+    n_discard = 0
     for i, (kind, card, area) in enumerate(plan(args.n, rng), 1):
         day = start + timedelta(days=rng.randint(0, 75))
-        rows.append(build_row(kind, card, area, rng, day, brand, i))
+        split = None
+        if card is None:
+            # Discard-only reports have no card to inherit a split from: deal them 80/10/10 in turn.
+            split = {0: "val", 5: "test"}.get(n_discard % 10, "train")
+            n_discard += 1
+        rows.append(build_row(kind, card, area, rng, day, brand, i, split))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open("w", encoding="utf-8", newline="\n") as f:
         for r in rows:

@@ -9,7 +9,7 @@ CARDS = [
         razon="Servicio terminado con autorización; muestra la metodología sin datos del cliente.",
         li="""Antes de invertir en tecnología, conviene saber por dónde empezar.
 
-Terminamos un diagnóstico de madurez digital en una curtiembre de la región. Evaluamos 6 áreas de la empresa, desde compras hasta despacho, y entregamos una hoja de ruta con 3 proyectos priorizados según su impacto y su costo.
+Terminamos un diagnóstico de madurez digital en una curtiembre. Evaluamos 6 áreas de la empresa, desde compras hasta despacho, y entregamos una hoja de ruta con 3 proyectos priorizados según su impacto y su costo.
 
 Un diagnóstico evita gastar en lo que no urge y ayuda a dar el primer paso con seguridad.
 
@@ -47,7 +47,7 @@ Industria 4.0 aplicada a una industria tradicional. ¿Tu línea necesita visibil
         tt=[("Fibras de lana en movimiento", "Así se procesa la lana."),
             ("Sensores en la máquina", "Instalamos 4 puntos de medición en la línea."),
             ("Tablero con producción por turno", "Y la producción por turno ahora se ve en tiempo real.")],
-        tit="Lana 4.0", bul=[("4 puntos de medición", "En la línea."),
+        tit="Lana 4.0", bul=[("4 puntos medidos", "En la línea."),
                              ("Producción por turno", "En tiempo real."),
                              ("Reacción a tiempo", "Del jefe de planta.")],
         dato="4 puntos de medición en línea", cta="Conversemos",
@@ -76,7 +76,7 @@ Martes 8 de diciembre, 15:00 a 18:00, sede de CorAll en Trujillo. Solo 30 cupos.
         tt=[("Notas adhesivas en una pared", "¿Y si la solución a tu problema viene de fuera?"),
             ("Mesa de trabajo colaborativo (sin rostros)", "Ven al taller de innovación abierta para mypes."),
             ("Fecha en pantalla", "Martes 8 de diciembre, 15:00. 30 cupos.")],
-        tit="Innovación abierta para mypes", bul=[("Martes 8 de diciembre", "De 15:00 a 18:00."),
+        tit="Innovación abierta para mypes", bul=[("8 de diciembre", "De 15:00 a 18:00."),
                                                   ("Sede de CorAll", "Trujillo."),
                                                   ("30 cupos", "Inscripción en el enlace.")],
         dato="Martes 8 de diciembre, 15:00", cta="Inscríbete",
@@ -323,7 +323,7 @@ Así nos gusta trabajar: demostrar en campo antes de escalar. ¿Tienes un reto q
         tt=[("Calendario de 3 meses", "3 meses de piloto en una unidad minera."),
             ("Datos ambientales en pantalla", "Medimos, ajustamos y revisamos con su equipo."),
             ("Mapa de la unidad completa iluminándose", "Y la decisión fue escalar a toda la unidad.")],
-        tit="Del piloto a toda la unidad", bul=[("3 meses de piloto", "En campo."),
+        tit="Del piloto a toda la unidad", bul=[("Piloto: 3 meses", "En campo."),
                                                 ("Datos revisados", "Con el cliente."),
                                                 ("Decisión: escalar", "A toda la unidad.")],
         dato="3 meses de piloto", cta="Conversemos",
@@ -334,7 +334,7 @@ Así nos gusta trabajar: demostrar en campo antes de escalar. ¿Tienes un reto q
     dict(
         id="in13", area="innovacion", sector="educación", tipo="interno", pilar="evento",
         sec="anexado", mod="-",
-        det="Se realizó el desayuno de innovación con 18 empresarios de la región en la sede de CorAll; se conversó sobre retos de digitalización. Los asistentes aceptaron que se publiquen fotos generales sin identificarlos",
+        det="Se realizó el desayuno de innovación con 18 empresarios de la región en la sede de CorAll; se conversó sobre retos de digitalización: procesos en papel, información dispersa y miedo a invertir en tecnología que no funcione. Los asistentes aceptaron que se publiquen fotos generales sin identificarlos",
         fuente="Desayuno de innovación con empresarios", valor=4,
         razon="Evento realizado con autorización de fotos generales.",
         li="""18 empresarios, un desayuno y una conversación honesta sobre digitalización.
@@ -539,7 +539,7 @@ Sábado 12 de diciembre, 10:00 a 13:00. Conoce nuestro laboratorio de hardware e
         tt=[("Puerta del laboratorio abriéndose", "Abrimos las puertas de nuestro laboratorio."),
             ("Prototipos y demos de IA", "Conoce nuestros prototipos y demos de inteligencia artificial."),
             ("Fecha en pantalla", "Sábado 12 de diciembre, 10:00. Ingreso libre con inscripción.")],
-        tit="Conoce nuestro laboratorio", bul=[("Sábado 12 de diciembre", "De 10:00 a 13:00."),
+        tit="Conoce nuestro laboratorio", bul=[("12 de diciembre", "De 10:00 a 13:00."),
                                                ("Hardware e IA", "Demos en vivo."),
                                                ("Ingreso libre", "Con inscripción.")],
         dato="Sábado 12 de diciembre, 10:00", cta="Inscríbete",
@@ -681,7 +681,7 @@ Un buen proveedor responde las tres con claridad, incluida la tercera. ¿Qué ot
             ("Pregunta final resaltada", "Y pregunta qué no puede hacer su solución.")],
         tit="Antes de contratar tecnología", bul=[("Caso real", "Parecido al tuyo."),
                                                   ("Piloto primero", "Antes del contrato."),
-                                                  ("Qué no puede hacer", "Con claridad.")],
+                                                  ("Sus límites", "Con claridad.")],
         dato=None, cta="Cuéntanos",
         tags=["#TransformaciónDigital", "#Pymes", "#Innovación", "#BuenasPrácticas"],
         vis="3D illustration of three speech bubbles with question marks over a meeting table",

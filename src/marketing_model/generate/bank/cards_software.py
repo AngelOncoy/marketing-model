@@ -47,41 +47,13 @@ Solicitas desde el celular, tu jefe aprueba y el saldo se actualiza solo. 18 col
         tt=[("Formato impreso de vacaciones arrugado", "¿Todavía pides vacaciones con un formato impreso?"),
             ("Celular enviando la solicitud", "Ahora se solicita desde el celular."),
             ("Notificación de aprobación", "El jefe aprueba con un clic y el saldo se actualiza solo.")],
-        tit="Vacaciones en un clic", bul=[("Solicita desde el celular", "Sin formatos impresos."),
-                                          ("Aprobación en un clic", "El jefe responde al instante."),
+        tit="Vacaciones en un clic", bul=[("Solicitud por celular", "Sin formatos impresos."),
+                                          ("Aprobación inmediata", "El jefe responde al instante."),
                                           ("Saldo automático", "Siempre al día.")],
         dato="18 colaboradores en la primera semana", cta="Conversemos",
         tags=["#RecursosHumanos", "#ERP", "#TransformaciónDigital", "#SoftwareAMedida"],
         vis="Smartphone mockup with a vacation request approval screen, beach icon accent, office desk background",
         vis_es="mockup de interfaz",
-    ),
-    dict(
-        id="sw03", area="software", sector="educación", tipo="interno", pilar="educativo",
-        sec="matriz", mod="corall-app/api",
-        det="Se completó la revisión de permisos en /api/v1/tickets y /api/v1/pedidos: validación del propietario en el servidor, pruebas automáticas por rol y registro de accesos denegados.",
-        fuente="Revisión de permisos por rol", valor=3, riesgo=3,
-        razon="Se publica solo como consejo general de buenas prácticas, sin rutas ni detalles del trabajo interno.",
-        li="""¿Cada usuario ve solo lo que le corresponde? Tres claves para lograrlo.
-
-Cuando un sistema atiende a varias empresas o áreas, la seguridad no se resuelve solo con una pantalla de inicio de sesión. Estas son prácticas que aplicamos en nuestros desarrollos:
-
-1. Validar en el servidor quién es el dueño de cada dato, no solo en la pantalla.
-2. Probar automáticamente qué puede hacer cada rol.
-3. Registrar los accesos denegados para detectar comportamientos extraños.
-
-¿Tu sistema ya cumple con estas tres? Si tienes dudas, conversemos.""",
-        fb="3 claves para que cada usuario vea solo lo suyo: validar en el servidor, probar cada rol automáticamente y registrar los accesos denegados. ¿Tu sistema las cumple?",
-        ig="""🔐 3 claves para que cada usuario vea solo lo suyo.
-Valida en el servidor, prueba cada rol y registra los accesos denegados. Seguridad que no depende de la pantalla.""",
-        tt=[("Pantalla de inicio de sesión", "Un login no basta para proteger tus datos."),
-            ("Diagrama simple de roles", "Valida en el servidor y prueba qué puede hacer cada rol."),
-            ("Registro con accesos denegados", "Y registra los accesos denegados para detectar algo raro.")],
-        tit="Que cada usuario vea lo suyo", bul=[("Valida en el servidor", "No solo en la pantalla."),
-                                                 ("Prueba cada rol", "Con pruebas automáticas."),
-                                                 ("Registra los rechazos", "Para detectar anomalías.")],
-        dato=None, cta="Conversemos",
-        tags=["#Ciberseguridad", "#BuenasPrácticas", "#DesarrolloDeSoftware", "#ProtecciónDeDatos"],
-        vis="3D illustration of a shield with user profile icons separated into individual secure compartments",
     ),
     dict(
         id="sw04", area="software", sector="logística y transporte", tipo="interno", pilar="producto",
@@ -113,7 +85,7 @@ Así bajó el tiempo promedio de primera respuesta con nuestro nuevo tablero de 
     dict(
         id="sw05", area="software", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="landing-exportador",
-        det="Entrega de la versión en inglés y español de la landing de {cliente}, con autorización para mostrarla sin nombre: formulario de cotización y carga 40 % más rápida tras optimizar imágenes.",
+        det="Entrega de la versión en inglés y español de la landing de {cliente+}, con autorización para mostrarla sin nombre: formulario de cotización y carga 40 % más rápida tras optimizar imágenes.",
         fuente="Landing bilingüe para un exportador", valor=4,
         razon="Entrega terminada con autorización para mostrarla sin nombre; resultado medible.",
         li="""Si exportas, tu web también tiene que hablar el idioma de tu comprador.
@@ -185,7 +157,7 @@ Una rama por tarea, commits pequeños y revisión antes de integrar.""",
         tt=[("Pantalla con un historial desordenado", "¿Tu historial de código es un caos?"),
             ("Diagrama de ramas limpio", "Usa una rama por tarea y commits pequeños."),
             ("Dos personas revisando código (sin rostros)", "Y revisa antes de integrar.")],
-        tit="Un historial que se entiende", bul=[("Una rama por tarea", "Trabajo ordenado."),
+        tit="Un historial que se entiende", bul=[("Rama por tarea", "Trabajo ordenado."),
                                                  ("Commits pequeños", "Cambios fáciles de revisar."),
                                                  ("Revisión de código", "Antes de integrar.")],
         dato=None, cta="Cuéntanos",
@@ -195,7 +167,7 @@ Una rama por tarea, commits pequeños y revisión antes de integrar.""",
     dict(
         id="sw08", area="software", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="portal-clientes",
-        det="Se desplegó el seguimiento de pedidos en el portal de {cliente}: el comprador ve en qué etapa está su pedido (corte, aparado, armado, despacho) sin llamar a la fábrica.",
+        det="Se desplegó el seguimiento de pedidos en el portal de {cliente+}: el comprador ve en qué etapa está su pedido (corte, aparado, armado, despacho) sin llamar a la fábrica.",
         fuente="Seguimiento de pedidos por etapa", valor=4,
         razon="Funcionalidad terminada y visible para el cliente final; se cuenta sin nombrar a la fábrica.",
         li=""""¿En qué va mi pedido?" Ahora la respuesta está en la pantalla.
@@ -240,7 +212,7 @@ Jueves 26 de noviembre, 16:00 a 18:00, sede de CorAll en Trujillo. Ingreso libre
         tt=[("Hojas de cálculo desordenadas", "¿Tu negocio vive en hojas de cálculo?"),
             ("Pantalla del ERP ordenada", "Ven a conocer nuestro ERP para mypes."),
             ("Sala preparada para el taller", "Jueves 26 de noviembre, 16:00. Ingreso libre con registro.")],
-        tit="Taller ERP para mypes", bul=[("Jueves 26 de noviembre", "De 16:00 a 18:00."),
+        tit="Taller ERP para mypes", bul=[("26 de noviembre", "De 16:00 a 18:00."),
                                           ("Sede de CorAll", "Trujillo."),
                                           ("Ingreso libre", "Con registro previo.")],
         dato="Jueves 26 de noviembre, 16:00", cta="Regístrate",
@@ -297,7 +269,7 @@ Activa el doble factor de autenticación y usa una aplicación autenticadora. Tu
         tt=[("Pantalla de contraseña", "¿Solo una contraseña protege tus sistemas?"),
             ("Celular mostrando un código", "Con el doble factor, también necesitas un código del celular."),
             ("Candado cerrándose en pantalla", "Actívalo en todas las cuentas.")],
-        tit="Una contraseña ya no basta", bul=[("Activa el doble factor", "En todas las cuentas."),
+        tit="Una contraseña ya no basta", bul=[("Activa doble factor", "En todas las cuentas."),
                                                ("Usa una app", "Mejor que SMS."),
                                                ("Explica al equipo", "La seguridad es de todos.")],
         dato=None, cta="Conversemos",
@@ -350,7 +322,7 @@ Entregamos una libreta de notas digital: 320 familias activaron su cuenta en la 
         tt=[("Libreta de notas de papel", "¿Te enteras de las notas recién al final del bimestre?"),
             ("Celular con notas y asistencia", "Con la libreta digital, las ves cuando quieras."),
             ("Contador llegando a 320", "320 familias la activaron en la primera semana.")],
-        tit="Las notas, siempre a la mano", bul=[("Notas en el celular", "Cuando las necesites."),
+        tit="Las notas, siempre a la mano", bul=[("Notas en celular", "Cuando las necesites."),
                                                  ("Asistencia diaria", "Información a tiempo."),
                                                  ("Fácil de activar", "Para cada familia.")],
         dato="320 familias en la primera semana", cta="Conversemos",
@@ -549,7 +521,7 @@ Cada propuesta de marketing se aprueba, se edita o se rechaza con motivo antes d
     dict(
         id="sw21", area="software", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="app-cosecha",
-        det="Entrega de la app de registro de cosecha para {cliente}: cada cuadrilla registra jabas por lote desde el celular y el ingeniero ve el avance del día en un tablero. Usada por 8 cuadrillas en la primera campaña.",
+        det="Entrega de la app de registro de cosecha para {cliente+}: cada cuadrilla registra jabas por lote desde el celular y el ingeniero ve el avance del día en un tablero. Usada por 8 cuadrillas en la primera campaña.", cdesc="fundo agrícola",
         fuente="App de registro de cosecha por lote", valor=4,
         razon="Producto entregado y en uso con cifras de adopción; sin datos del cliente.",
         li="""¿Cuántas jabas se cosecharon hoy en cada lote? El ingeniero ya no espera al final del día para saberlo.
@@ -594,7 +566,7 @@ Define el problema, prioriza lo mínimo y empieza con un piloto pequeño.""",
             ("Pequeño piloto funcionando", "Y empieza con un piloto pequeño.")],
         tit="Antes de pedir tu software", bul=[("Define el problema", "No la solución."),
                                                ("Prioriza lo mínimo", "Lo demás puede esperar."),
-                                               ("Empieza con un piloto", "Pequeño y medible.")],
+                                               ("Empieza con piloto", "Pequeño y medible.")],
         dato=None, cta="Cuéntanos",
         tags=["#SoftwareAMedida", "#Pymes", "#TransformaciónDigital", "#BuenasPrácticas"],
         vis="3D illustration of a compass over a simple project roadmap with three milestones",
