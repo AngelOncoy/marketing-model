@@ -30,7 +30,7 @@ Nuestro sensor de pulpa reconoce 3 rangos de madurez y lee cada 2 segundos. En p
     dict(
         id="hw02", area="hardware", sector="logística y transporte", tipo="cliente", pilar="producto",
         sec="matriz", mod="telemetria-flota",
-        det="Despliegue del tablero de telemetría para la flota de {cliente}: 24 unidades reportando posición, velocidad y temperatura del motor cada 30 segundos, con alertas por exceso de velocidad.",
+        det="Despliegue del tablero de telemetría para la flota de {cliente+}: 24 unidades reportando posición, velocidad y temperatura del motor cada 30 segundos, con alertas por exceso de velocidad.",
         fuente="Tablero de telemetría de flota", valor=5,
         razon="Solución desplegada con alcance concreto; se describe la capacidad sin identificar a la empresa.",
         li="""24 camiones, un solo tablero y alertas antes de que el problema llegue al taller.
@@ -84,7 +84,7 @@ Instalamos 6 estaciones de monitoreo de polvo en una unidad minera. Ya transmite
     dict(
         id="hw04", area="hardware", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="contador-pares",
-        det="Entrega del contador de pares para la línea de aparado de {cliente}: lector óptico en la salida de la faja y pantalla en el puesto del supervisor. En 2 turnos de prueba contó 1460 pares con 4 diferencias frente al conteo manual.",
+        det="Entrega del contador de pares para la línea de aparado de {cliente+}: lector óptico en la salida de la faja y pantalla en el puesto del supervisor. En 2 turnos de prueba contó 1460 pares con 4 diferencias frente al conteo manual.",
         fuente="Contador de pares para calzado", valor=4,
         razon="Equipo entregado con resultado de prueba verificable; útil para el sector calzado.",
         li="""¿Cuántos pares salieron hoy de la línea? Ya no hay que esperar al cierre del turno para saberlo.
@@ -141,7 +141,7 @@ Sensor de pulpa, estación de clima, tracker GPS, contador óptico y gateway LoR
     dict(
         id="hw06", area="hardware", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="estacion-clima",
-        det="Estación de clima instalada en el fundo de {cliente}: mide temperatura, humedad, radiación y lluvia y envía datos cada 10 minutos por LoRa a 2 km del gateway. Funcionó 7 días sin interrupciones.",
+        det="Estación de clima instalada en el fundo de {cliente+}: mide temperatura, humedad, radiación y lluvia y envía datos cada 10 minutos por LoRa a 2 km del gateway. Funcionó 7 días sin interrupciones.", cdesc="empresa agrícola",
         fuente="Estación de clima en un fundo", valor=4,
         razon="Equipo terminado y probado en campo; resultado concreto sin datos sensibles.",
         li="""¿Riegas por calendario o por lo que realmente pasa en tu campo?
@@ -226,7 +226,7 @@ Nuestro tracker GPS: reporte cada 5 minutos = 21 días de batería. Cada minuto 
     dict(
         id="hw09", area="hardware", sector="agroindustria", tipo="cliente", pilar="hito",
         sec="matriz", mod="gateway-lora",
-        det="Se completó la red LoRa del fundo de {cliente}: 3 gateways cubren 180 hectáreas y ya conectan 40 sensores de humedad de suelo.",
+        det="Se completó la red LoRa del fundo de {cliente+}: 3 gateways cubren 180 hectáreas y ya conectan 40 sensores de humedad de suelo.", cdesc="empresa agrícola",
         fuente="Red LoRa para sensores de suelo", valor=5,
         razon="Hito de proyecto terminado con cifras de alcance; se cuenta sin nombrar al cliente.",
         li="""180 hectáreas conectadas con solo 3 gateways.
@@ -334,7 +334,7 @@ IP65, altura correcta, panel solar orientado y prueba de señal antes de retirar
     dict(
         id="hw13", area="hardware", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="detector-gases",
-        det="Entrega del detector portátil de gases para {cliente}: mide CO y H2S, vibra y suena al superar el umbral configurado y guarda el historial del turno. Se entregaron 15 unidades.",
+        det="Entrega del detector portátil de gases para {cliente+}: mide CO y H2S, vibra y suena al superar el umbral configurado y guarda el historial del turno. Se entregaron 15 unidades.",
         fuente="Detector portátil de gases", valor=4,
         razon="Producto entregado con funciones claras; aporta valor de seguridad sin datos del cliente.",
         li="""En interior mina, una alerta a tiempo es la diferencia.
@@ -388,7 +388,7 @@ Mide humedad y temperatura, evita la luz solar directa y deja circular el aire e
     dict(
         id="hw15", area="hardware", sector="logística y transporte", tipo="cliente", pilar="hito",
         sec="matriz", mod="telemetria-flota",
-        det="La plataforma de telemetría de {cliente} alcanzó 50 unidades conectadas; desde el inicio del piloto con 8 unidades se mantuvieron los reportes en línea.",
+        det="La plataforma de telemetría de {cliente+} alcanzó 50 unidades conectadas; desde el inicio del piloto con 8 unidades se mantuvieron los reportes en línea.",
         fuente="Telemetría: de piloto a 50 unidades", valor=5,
         razon="Hito de crecimiento real que respalda el enfoque de piloto antes de escalar.",
         li="""Empezamos con 8 unidades. Hoy son 50.
@@ -604,7 +604,7 @@ Creemos en el talento de la región y en abrir espacios para que crezca cerca de
     dict(
         id="hw23", area="hardware", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="nivel-tanques",
-        det="Sensores ultrasónicos de nivel instalados en 6 tanques de agua de proceso de {cliente}; la plataforma muestra el nivel en tiempo real y avisa al bajar del 20 %.",
+        det="Sensores ultrasónicos de nivel instalados en 6 tanques de agua de proceso de {cliente+}; la plataforma muestra el nivel en tiempo real y avisa al bajar del 20 %.",
         fuente="Monitoreo de nivel de tanques", valor=4,
         razon="Solución instalada con beneficio claro; no se identifica al cliente.",
         li="""Que un tanque se quede vacío no debería ser una sorpresa.

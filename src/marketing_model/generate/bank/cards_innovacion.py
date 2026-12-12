@@ -9,7 +9,7 @@ CARDS = [
         razon="Servicio terminado con autorización; muestra la metodología sin datos del cliente.",
         li="""Antes de invertir en tecnología, conviene saber por dónde empezar.
 
-Terminamos un diagnóstico de madurez digital en una curtiembre de la región. Evaluamos 6 áreas de la empresa, desde compras hasta despacho, y entregamos una hoja de ruta con 3 proyectos priorizados según su impacto y su costo.
+Terminamos un diagnóstico de madurez digital en una curtiembre. Evaluamos 6 áreas de la empresa, desde compras hasta despacho, y entregamos una hoja de ruta con 3 proyectos priorizados según su impacto y su costo.
 
 Un diagnóstico evita gastar en lo que no urge y ayuda a dar el primer paso con seguridad.
 
@@ -334,7 +334,7 @@ Así nos gusta trabajar: demostrar en campo antes de escalar. ¿Tienes un reto q
     dict(
         id="in13", area="innovacion", sector="educación", tipo="interno", pilar="evento",
         sec="anexado", mod="-",
-        det="Se realizó el desayuno de innovación con 18 empresarios de la región en la sede de CorAll; se conversó sobre retos de digitalización. Los asistentes aceptaron que se publiquen fotos generales sin identificarlos",
+        det="Se realizó el desayuno de innovación con 18 empresarios de la región en la sede de CorAll; se conversó sobre retos de digitalización: procesos en papel, información dispersa y miedo a invertir en tecnología que no funcione. Los asistentes aceptaron que se publiquen fotos generales sin identificarlos",
         fuente="Desayuno de innovación con empresarios", valor=4,
         razon="Evento realizado con autorización de fotos generales.",
         li="""18 empresarios, un desayuno y una conversación honesta sobre digitalización.

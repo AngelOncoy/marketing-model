@@ -85,7 +85,7 @@ Así bajó el tiempo promedio de primera respuesta con nuestro nuevo tablero de 
     dict(
         id="sw05", area="software", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="landing-exportador",
-        det="Entrega de la versión en inglés y español de la landing de {cliente}, con autorización para mostrarla sin nombre: formulario de cotización y carga 40 % más rápida tras optimizar imágenes.",
+        det="Entrega de la versión en inglés y español de la landing de {cliente+}, con autorización para mostrarla sin nombre: formulario de cotización y carga 40 % más rápida tras optimizar imágenes.",
         fuente="Landing bilingüe para un exportador", valor=4,
         razon="Entrega terminada con autorización para mostrarla sin nombre; resultado medible.",
         li="""Si exportas, tu web también tiene que hablar el idioma de tu comprador.
@@ -167,7 +167,7 @@ Una rama por tarea, commits pequeños y revisión antes de integrar.""",
     dict(
         id="sw08", area="software", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="portal-clientes",
-        det="Se desplegó el seguimiento de pedidos en el portal de {cliente}: el comprador ve en qué etapa está su pedido (corte, aparado, armado, despacho) sin llamar a la fábrica.",
+        det="Se desplegó el seguimiento de pedidos en el portal de {cliente+}: el comprador ve en qué etapa está su pedido (corte, aparado, armado, despacho) sin llamar a la fábrica.",
         fuente="Seguimiento de pedidos por etapa", valor=4,
         razon="Funcionalidad terminada y visible para el cliente final; se cuenta sin nombrar a la fábrica.",
         li=""""¿En qué va mi pedido?" Ahora la respuesta está en la pantalla.
@@ -521,7 +521,7 @@ Cada propuesta de marketing se aprueba, se edita o se rechaza con motivo antes d
     dict(
         id="sw21", area="software", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="app-cosecha",
-        det="Entrega de la app de registro de cosecha para {cliente}: cada cuadrilla registra jabas por lote desde el celular y el ingeniero ve el avance del día en un tablero. Usada por 8 cuadrillas en la primera campaña.",
+        det="Entrega de la app de registro de cosecha para {cliente+}: cada cuadrilla registra jabas por lote desde el celular y el ingeniero ve el avance del día en un tablero. Usada por 8 cuadrillas en la primera campaña.", cdesc="fundo agrícola",
         fuente="App de registro de cosecha por lote", valor=4,
         razon="Producto entregado y en uso con cifras de adopción; sin datos del cliente.",
         li="""¿Cuántas jabas se cosecharon hoy en cada lote? El ingeniero ya no espera al final del día para saberlo.

@@ -5,7 +5,7 @@ CARDS = [
     dict(
         id="hw26", area="hardware", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="caudal-agua",
-        det="Entrega de 4 caudalímetros conectados para el circuito de agua de proceso de {cliente}: miden caudal y presión cada minuto y envían el dato por radio a la sala de control a 1,5 km. En 10 días de prueba no se perdió ningún reporte.",
+        det="Entrega de 4 caudalímetros conectados para el circuito de agua de proceso de {cliente+}: miden caudal y presión cada minuto y envían el dato por radio a la sala de control a 1,5 km. En 10 días de prueba no se perdió ningún reporte.",
         fuente="Caudalímetros conectados para agua de proceso", valor=5,
         razon="Equipos entregados con un resultado de prueba concreto; se cuenta sin nombrar al cliente.",
         li="""¿Cuánta agua está pasando ahora mismo por tu circuito de proceso?
@@ -31,7 +31,7 @@ Caudal y presión enviados por radio a la sala de control, a 1,5 km. 10 días de
     dict(
         id="hw27", area="hardware", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="hornos-vulcanizado",
-        det="Control de temperatura de los hornos de vulcanizado de {cliente}: 3 hornos con sensores y alarma en el celular del jefe de planta si la temperatura sale del rango. Funcionando en los 2 turnos desde el lunes.",
+        det="Control de temperatura de los hornos de vulcanizado de {cliente+}: 3 hornos con sensores y alarma en el celular del jefe de planta si la temperatura sale del rango. Funcionando en los 2 turnos desde el lunes.",
         fuente="Control de temperatura de hornos de vulcanizado", valor=4,
         razon="Solución en operación con un beneficio claro para el sector; no expone datos del cliente.",
         li="""Un horno fuera de temperatura puede arruinar un lote entero de suelas.
@@ -114,12 +114,12 @@ Empezamos con un lote de 12 a inicios de año. Diseño, soldadura y pruebas en n
         razon="Trabajo en campo autorizado; muestra acompañamiento sin identificar al cliente.",
         li="""Cuando cambia el riego, los sensores también tienen que moverse.
 
-Esta semana estuvimos en un fundo de la región reubicando 12 sensores de humedad de suelo según el nuevo trazado de riego.
+Esta semana estuvimos en un fundo reubicando 12 sensores de humedad de suelo según el nuevo trazado de riego.
 
 Un sensor mal ubicado mide bien, pero mide el lugar equivocado. Por eso el trabajo no termina con la instalación.
 
 Acompañamos a nuestros clientes en campo durante toda la vida del equipo.""",
-        fb="En campo reubicando 12 sensores de humedad de suelo según el nuevo trazado de riego de un fundo de la región.",
+        fb="En campo reubicando 12 sensores de humedad de suelo según el nuevo trazado de riego de un fundo.",
         ig="""🌱 Medir bien también es medir en el lugar correcto.
 Reubicamos 12 sensores de humedad de suelo según el nuevo trazado de riego.""",
         tt=[("Técnico caminando entre surcos", "¿Qué pasa cuando cambia el trazado de riego?"),
@@ -225,7 +225,7 @@ Así aprendemos: entre nosotros y con las manos en la mesa.""",
 🔥 Control de temperatura de hornos: alarma al celular si el horno sale del rango.
 💧 Sensor de humedad para almacenes de cuero: avisa antes de que el cuero se dañe.
 
-Todos diseñados y armados en Trujillo, con soporte local. ¿Cuál necesita tu taller? Escríbenos.""",
+Todos diseñados y armados en Trujillo. ¿Cuál necesita tu taller? Escríbenos.""",
         fb="Equipos para talleres de calzado: contador de pares, control de temperatura de hornos y sensor de humedad para almacenes de cuero. Hechos en Trujillo.",
         ig="""👟 Tecnología para tu taller de calzado.
 Contador de pares, control de hornos y sensor de humedad para el almacén de cuero.""",
@@ -269,7 +269,7 @@ Riega entre dos límites: la capacidad de campo y el punto de marchitez.""",
     dict(
         id="hw36", area="hardware", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="horometros",
-        det="Entrega del tablero de horómetros para 18 equipos pesados de {cliente}: cada equipo envía sus horas de motor y el sistema avisa 50 horas antes del mantenimiento programado.",
+        det="Entrega del tablero de horómetros para 18 equipos pesados de {cliente+}: cada equipo envía sus horas de motor y el sistema avisa 50 horas antes del mantenimiento programado.",
         fuente="Tablero de horómetros para equipos pesados", valor=5,
         razon="Solución entregada con alcance concreto; se describe sin nombrar al cliente.",
         li="""El mantenimiento llega a tiempo cuando el equipo avisa solo.
@@ -295,7 +295,7 @@ Sin planillas ni lecturas a mano: el área de mantenimiento planifica con datos.
     dict(
         id="hw37", area="hardware", sector="logística y transporte", tipo="cliente", pilar="hito",
         sec="anexado", mod="-",
-        det="Se cumplió un año de los sensores de temperatura en la flota refrigerada de {cliente}; el cliente autorizó compartir sin su nombre que en ese tiempo se registraron más de 3 millones de lecturas",
+        det="Se cumplió un año de los sensores de temperatura en la flota refrigerada de {cliente+}; el cliente autorizó compartir sin su nombre que en ese tiempo se registraron más de 3 millones de lecturas",
         fuente="Un año de monitoreo en una flota refrigerada", valor=4,
         razon="Hito con un cliente que autorizó la difusión sin nombre.",
         li="""Un año cuidando la cadena de frío, lectura por lectura.
@@ -321,7 +321,7 @@ Más de 3 millones de lecturas de temperatura en una flota refrigerada.""",
     dict(
         id="hw38", area="hardware", sector="educación", tipo="cliente", pilar="producto",
         sec="matriz", mod="kits-ambientales",
-        det="Entrega de 20 kits de medición ambiental para los laboratorios de {cliente}: miden temperatura, humedad y calidad del aire, y los alumnos ven los datos en una página web.",
+        det="Entrega de 20 kits de medición ambiental para los laboratorios de {cliente+}: miden temperatura, humedad y calidad del aire, y los alumnos ven los datos en una página web.",
         fuente="Kits de medición ambiental para laboratorios escolares", valor=4,
         razon="Producto entregado a una institución educativa; se describe sin nombrarla.",
         li="""¿Cómo está el aire de tu salón de clase? Ahora los alumnos lo pueden medir.
@@ -347,7 +347,7 @@ Ciencia con datos reales del propio colegio, no solo del libro.
     dict(
         id="hw39", area="hardware", sector="logística y transporte", tipo="cliente", pilar="servicio_territorio",
         sec="anexado", mod="-",
-        det="Revisión en sitio de 30 equipos GPS de la flota de {cliente}: se cambiaron 4 antenas y se ajustó la frecuencia de reporte; el cliente autorizó publicar el trabajo sin su nombre",
+        det="Revisión en sitio de 30 equipos GPS de la flota de {cliente+}: se cambiaron 4 antenas y se ajustó la frecuencia de reporte; el cliente autorizó publicar el trabajo sin su nombre",
         fuente="Revisión en sitio de equipos GPS", valor=3,
         razon="Servicio en sitio autorizado; muestra soporte sin identificar al cliente.",
         li="""Un GPS instalado no es un trabajo terminado.
@@ -401,12 +401,12 @@ Frecuencia de reporte, batería de respaldo, alertas y soporte local.""",
     dict(
         id="sw26", area="software", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="asistencia-cuadrillas",
-        det="App de asistencia para las cuadrillas de {cliente}: el capataz escanea el QR del fotocheck al ingreso y a la salida, y funciona sin señal. Registró 240 asistencias en el primer día.",
+        det="App de asistencia para las cuadrillas de {cliente+}: el capataz escanea el QR del fotocheck al ingreso y a la salida, y funciona sin señal. Registró 240 asistencias en el primer día.", cdesc="fundo agrícola",
         fuente="App de asistencia de cuadrillas con QR", valor=5,
         razon="App entregada con uso real desde el primer día; no expone datos del cliente.",
         li="""Pasar lista a una cuadrilla no debería tomar media mañana.
 
-Entregamos una app de asistencia para un fundo de la región: el capataz escanea el QR del fotocheck al ingreso y a la salida, incluso sin señal en el campo.
+Entregamos una app de asistencia para un fundo: el capataz escanea el QR del fotocheck al ingreso y a la salida, incluso sin señal en el campo.
 
 El primer día registró 240 asistencias, listas para planilla sin cuadernos ni digitación.
 
@@ -428,7 +428,7 @@ Escaneo de QR al ingreso y salida, sin señal. 240 asistencias el primer día.""
     dict(
         id="sw27", area="software", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="permisos-trabajo",
-        det="Sistema de permisos de trabajo digital para {cliente}: el supervisor aprueba desde la tablet con lista de verificación y firma, y reemplaza los formatos en papel en 3 frentes de trabajo.",
+        det="Sistema de permisos de trabajo digital para {cliente+}: el supervisor aprueba desde la tablet con lista de verificación y firma, y reemplaza los formatos en papel en 3 frentes de trabajo.",
         fuente="Permisos de trabajo digitales", valor=5,
         razon="Sistema entregado con impacto claro en seguridad y orden; sin datos del cliente.",
         li="""Un permiso de trabajo en papel se moja, se pierde o llega tarde.
@@ -455,7 +455,7 @@ Lista de verificación y firma desde la tablet, en el mismo frente de trabajo.""
     dict(
         id="sw28", area="software", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="ordenes-produccion",
-        det="Sistema de órdenes de producción para {cliente}: cada orden indica modelo, tallas y etapa, y el taller pasó de la pizarra a una pantalla por área. Se cargaron 85 órdenes en la primera semana.",
+        det="Sistema de órdenes de producción para {cliente+}: cada orden indica modelo, tallas y etapa, y el taller pasó de la pizarra a una pantalla por área. Se cargaron 85 órdenes en la primera semana.",
         fuente="Sistema de órdenes de producción para calzado", valor=5,
         razon="Sistema entregado con uso real; se cuenta sin nombrar al taller.",
         li="""De la pizarra a la pantalla: así se organiza ahora un taller de calzado.
@@ -618,7 +618,7 @@ Así crece el equipo de CorAll.""",
     dict(
         id="sw34", area="software", sector="logística y transporte", tipo="cliente", pilar="servicio_territorio",
         sec="anexado", mod="-",
-        det="Capacitación presencial en el uso de la app de despachos a 14 conductores de {cliente} en su base; el cliente autorizó publicar el trabajo sin su nombre",
+        det="Capacitación presencial en el uso de la app de despachos a 14 conductores de {cliente+} en su base: registro de entregas con foto y firma y qué hacer cuando no hay señal, practicando con sus propios celulares; el cliente autorizó publicar el trabajo sin su nombre",
         fuente="Capacitación de conductores en la app de despachos", valor=4,
         razon="Servicio en sitio autorizado por el cliente, sin identificarlo.",
         li="""Una app solo funciona si quien la usa se siente cómodo con ella.
@@ -708,7 +708,7 @@ Estos son nuestros planes de soporte:
 🟡 Estándar: primera respuesta en 8 horas hábiles.
 🔴 Prioritario: primera respuesta en 4 horas hábiles.
 
-Todos con atención desde Trujillo y seguimiento por ticket. ¿Cuál se ajusta a tu operación? Escríbenos.""",
+¿Cuál se ajusta a tu operación? Escríbenos.""",
         fb="Planes de soporte CorAll: básico (24 horas hábiles), estándar (8 horas hábiles) y prioritario (4 horas hábiles) de primera respuesta.",
         ig="""🛟 Soporte a tu medida.
 Básico, estándar o prioritario: primera respuesta en 24, 8 o 4 horas hábiles.""",
@@ -726,7 +726,7 @@ Básico, estándar o prioritario: primera respuesta en 24, 8 o 4 horas hábiles.
     dict(
         id="sw38", area="software", sector="logística y transporte", tipo="cliente", pilar="producto",
         sec="matriz", mod="seguimiento-envios",
-        det="Portal de seguimiento de envíos para {cliente}: el destinatario ingresa su número de guía y ve el estado y la foto de entrega. Tuvo 1500 consultas en la primera semana.",
+        det="Portal de seguimiento de envíos para {cliente+}: el destinatario ingresa su número de guía y ve el estado y la foto de entrega. Tuvo 1500 consultas en la primera semana.",
         fuente="Portal de seguimiento de envíos", valor=5,
         razon="Producto entregado con uso medible; no identifica al cliente.",
         li=""""¿Dónde está mi envío?" es la pregunta que más llamadas genera.
@@ -753,12 +753,12 @@ Con el número de guía se ve el estado y la foto de entrega. 1500 consultas en 
     dict(
         id="sw39", area="software", sector="agroindustria", tipo="cliente", pilar="hito",
         sec="anexado", mod="-",
-        det="Cierre de la primera campaña completa con la app de cosecha de {cliente}: el cliente autorizó compartir sin su nombre que se registraron 52 000 jabas sin planillas de papel",
+        det="Cierre de la primera campaña completa con la app de cosecha de {cliente+}: el cliente autorizó compartir sin su nombre que se registraron 52 000 jabas sin planillas de papel", cdesc="fundo agrícola",
         fuente="Primera campaña completa con la app de cosecha", valor=5,
         razon="Hito autorizado por el cliente con una cifra clara.",
         li="""Una campaña completa sin planillas de papel.
 
-Cerramos la primera campaña de cosecha con nuestra app en un fundo de la región: se registraron 52 000 jabas por lote, desde el celular de cada cuadrilla.
+Cerramos la primera campaña de cosecha con nuestra app en un fundo: se registraron 52 000 jabas por lote, desde el celular de cada cuadrilla.
 
 Los datos del día llegaban al ingeniero el mismo día, no a fin de semana.
 

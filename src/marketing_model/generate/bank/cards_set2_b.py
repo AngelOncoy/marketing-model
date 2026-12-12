@@ -5,7 +5,7 @@ CARDS = [
     dict(
         id="ia26", area="ia", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="vision-grado-cuero",
-        det="Entrega del modelo de clasificación de cuero por calidad para {cliente}: separa 3 grados a partir de una foto de la pieza; en 250 piezas coincidió con el clasificador experto en 87 % de los casos.",
+        det="Entrega del modelo de clasificación de cuero por calidad para {cliente+}: separa 3 grados a partir de una foto de la pieza; en 250 piezas coincidió con el clasificador experto en 87 % de los casos.", cdesc="curtiembre",
         fuente="Clasificación de cuero por calidad con visión artificial", valor=5,
         razon="Modelo entregado con validación medible; se cuenta sin nombrar al cliente.",
         li="""Clasificar cuero por calidad depende del ojo de un experto. Ahora también de una cámara.
@@ -31,7 +31,7 @@ El experto sigue decidiendo; el modelo le ahorra la primera revisión. ¿Tu plan
     dict(
         id="ia27", area="ia", sector="minería", tipo="cliente", pilar="producto",
         sec="matriz", mod="prediccion-combustible",
-        det="Modelo de predicción de consumo de combustible para la flota de {cliente}: estima el consumo por ruta y carga; con 2 meses de datos, el error promedio fue de 6 %.",
+        det="Modelo de predicción de consumo de combustible para la flota de {cliente+}: estima el consumo por ruta y carga; con 2 meses de datos, el error promedio fue de 6 %.",
         fuente="Predicción de consumo de combustible", valor=4,
         razon="Modelo con resultado medible; útil para el sector sin datos del cliente.",
         li="""¿Cuánto combustible debería gastar un camión en esta ruta, con esta carga?
@@ -57,7 +57,7 @@ Un modelo que predice el consumo por ruta y carga, con 6 % de error promedio."""
     dict(
         id="ia28", area="ia", sector="logística y transporte", tipo="cliente", pilar="producto",
         sec="matriz", mod="lectura-placas",
-        det="Lectura automática de placas en la garita de {cliente}: registra el ingreso y la salida de los camiones sin digitación y no guarda imágenes de personas; en la prueba de 1 semana leyó bien el 96 % de las placas.",
+        det="Lectura automática de placas en la garita de {cliente+}: registra el ingreso y la salida de los camiones sin digitación y no guarda imágenes de personas; en la prueba de 1 semana leyó bien el 96 % de las placas.",
         fuente="Lectura automática de placas en garita", valor=5,
         razon="Solución entregada con resultado medible y cuidado de la privacidad.",
         li="""En la garita, cada camión que entra se anotaba a mano. Ya no.
@@ -167,7 +167,7 @@ Modelos pequeños que corren en el celular o en equipos de campo, sin internet."
         razon="Hito autorizado por el cliente con una cifra clara.",
         li="""Más de 4 millones de paltas contadas por una cámara.
 
-Cerramos una campaña completa de nuestro sistema de conteo por visión artificial en una planta de empaque de la región.
+Cerramos una campaña completa de nuestro sistema de conteo por visión artificial en una planta de empaque.
 
 Fruta por fruta, sin detener la faja y con un registro para cada lote.
 
@@ -242,7 +242,7 @@ Cada mes, el equipo de IA muestra lo que construyó y lo que aprendió.""",
     dict(
         id="ia35", area="ia", sector="minería", tipo="cliente", pilar="servicio_territorio",
         sec="anexado", mod="-",
-        det="Instalación en sitio de las cámaras del detector de casco y chaleco en 2 accesos de {cliente}; el cliente autorizó publicar fotos de los equipos, sin rostros y sin su nombre",
+        det="Instalación en sitio de las cámaras del detector de casco y chaleco en 2 accesos de {cliente+}; el cliente autorizó publicar fotos de los equipos, sin rostros y sin su nombre",
         fuente="Instalación en sitio del detector de equipo de protección", valor=4,
         razon="Trabajo en sitio autorizado; las fotos no muestran personas.",
         li="""La IA también se instala con casco y chaleco.
@@ -296,7 +296,7 @@ Sugiere mejoras de claridad y ortografía. 180 alumnos en el primer mes.""",
     dict(
         id="ia37", area="ia", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="pronostico-cosecha",
-        det="Modelo de pronóstico de cosecha semanal para {cliente}: estima los kilos por lote con 3 semanas de anticipación; en la campaña pasada el error fue de 9 %.",
+        det="Modelo de pronóstico de cosecha semanal para {cliente+}: estima los kilos por lote con 3 semanas de anticipación; en la campaña pasada el error fue de 9 %.",
         fuente="Pronóstico semanal de cosecha", valor=5,
         razon="Modelo entregado con validación sobre una campaña real; sin datos del cliente.",
         li="""¿Cuántos kilos vas a cosechar dentro de 3 semanas?
@@ -382,7 +382,7 @@ Preguntas frecuentes, búsqueda en documentos y clasificación de correos.""",
         razon="Trabajo de campo autorizado; muestra cómo se construye un modelo.",
         li="""Antes de entrenar un modelo, hay que salir a tomar fotos. Muchas fotos.
 
-Esta semana estuvimos en una planta de cuero de la región y tomamos 900 fotos de cortes, con distinta luz, ángulo y tipo de defecto.
+Esta semana estuvimos en una planta de cuero y tomamos 900 fotos de cortes, con distinta luz, ángulo y tipo de defecto.
 
 Un modelo solo aprende lo que ve. Por eso el trabajo empieza en la planta, no en la computadora.
 
@@ -404,7 +404,7 @@ Tomamos 900 fotos de cortes de cuero en planta para entrenar un modelo de defect
     dict(
         id="in26", area="innovacion", sector="minería", tipo="cliente", pilar="servicio_territorio",
         sec="anexado", mod="-",
-        det="Taller de identificación de oportunidades digitales con 12 supervisores de {cliente}; se priorizaron 4 proyectos y el cliente autorizó compartir el trabajo sin su nombre",
+        det="Taller de identificación de oportunidades digitales con 12 supervisores de {cliente+}; se priorizaron 4 proyectos y el cliente autorizó compartir el trabajo sin su nombre",
         fuente="Taller de oportunidades digitales con supervisores", valor=4,
         razon="Servicio autorizado por el cliente; no expone su información.",
         li="""Las mejores ideas para digitalizar una operación las tiene quien la vive todos los días.
@@ -510,7 +510,7 @@ Conversatorio: jueves 3 de diciembre, 17:00, en nuestras oficinas de Trujillo.""
     dict(
         id="in30", area="innovacion", sector="cuero y calzado", tipo="cliente", pilar="servicio_territorio",
         sec="anexado", mod="-",
-        det="Mapeo del proceso de producción en la fábrica de {cliente}: se identificaron 3 cuellos de botella entre corte y aparado; el cliente autorizó compartir el trabajo sin su nombre",
+        det="Mapeo del proceso de producción en la fábrica de {cliente+}: se identificaron 3 cuellos de botella entre corte y aparado; el cliente autorizó compartir el trabajo sin su nombre",
         fuente="Mapeo de procesos en una fábrica de calzado", valor=4,
         razon="Servicio autorizado por el cliente, sin datos que lo identifiquen.",
         li="""Antes de digitalizar un proceso, hay que verlo completo.
@@ -588,12 +588,12 @@ Cada practicante tiene un mentor durante su primer semestre en CorAll.""",
     dict(
         id="in33", area="innovacion", sector="agroindustria", tipo="cliente", pilar="hito",
         sec="anexado", mod="-",
-        det="Se entregó la hoja de ruta digital a {cliente}; el cliente autorizó compartir sin su nombre que 2 de los 5 proyectos propuestos ya fueron aprobados para el próximo año",
+        det="Se entregó la hoja de ruta digital a {cliente+}; el cliente autorizó compartir sin su nombre que 2 de los 5 proyectos propuestos ya fueron aprobados para el próximo año", cdesc="empresa agroindustrial",
         fuente="Hoja de ruta digital aprobada por un cliente", valor=4,
         razon="Hito autorizado por el cliente con un resultado concreto.",
         li="""Una hoja de ruta sirve cuando se convierte en proyectos aprobados.
 
-Entregamos a una empresa agroindustrial de la región su hoja de ruta de transformación digital, con 5 proyectos priorizados.
+Entregamos a una empresa agroindustrial su hoja de ruta de transformación digital, con 5 proyectos priorizados.
 
 2 de ellos ya fueron aprobados para el próximo año.
 
@@ -697,12 +697,12 @@ En la primera convocatoria se registraron 46 proyectos.
     dict(
         id="in37", area="innovacion", sector="agroindustria", tipo="cliente", pilar="servicio_territorio",
         sec="anexado", mod="-",
-        det="Jornada de validación del prototipo de alerta de heladas con los socios de {cliente} en campo; el cliente autorizó fotos del campo, sin rostros y sin su nombre",
+        det="Jornada de validación del prototipo de alerta de heladas con los socios de {cliente+} en campo; el cliente autorizó fotos del campo, sin rostros y sin su nombre", cdesc="cooperativa agraria",
         fuente="Validación en campo de la alerta de heladas", valor=4,
         razon="Trabajo de campo autorizado; las fotos no identifican a personas.",
         li="""Un prototipo se valida donde se va a usar.
 
-Esta semana llevamos nuestro prototipo de alerta de heladas a campo, con los socios de una cooperativa agraria de la región.
+Esta semana llevamos nuestro prototipo de alerta de heladas a campo, con los socios de una cooperativa agraria.
 
 Probamos el aviso por SMS en sus propios celulares y anotamos cada comentario: horario del mensaje, palabras más claras y qué hacer al recibirlo.
 

@@ -57,7 +57,7 @@ Nuestro ERP entiende lenguaje natural: escribes lo que buscas y te responde con 
     dict(
         id="ia03", area="ia", sector="cuero y calzado", tipo="cliente", pilar="producto",
         sec="matriz", mod="vision-calzado",
-        det="Se cerró el piloto de inspección visual de costuras en la línea de {cliente}: el modelo marca costuras irregulares para revisión; en 600 piezas detectó 47 de las 52 fallas marcadas por el supervisor.",
+        det="Se cerró el piloto de inspección visual de costuras en la línea de {cliente+}: el modelo marca costuras irregulares para revisión; en 600 piezas detectó 47 de las 52 fallas marcadas por el supervisor.",
         fuente="Inspección visual de costuras en calzado", valor=5,
         razon="Piloto terminado con resultado verificable; se cuenta sin identificar a la fábrica.",
         li="""Un ojo extra en la línea de costura, que no se cansa al final del turno.
@@ -137,7 +137,7 @@ Pruébala con datos nuevos, compárala con una línea base y revisa sus errores 
     dict(
         id="ia06", area="ia", sector="agroindustria", tipo="cliente", pilar="producto",
         sec="matriz", mod="prediccion-riego",
-        det="Se entregó el modelo de recomendación de riego para {cliente}: combina humedad de suelo y pronóstico de clima para sugerir el riego del día siguiente por sector. En el piloto de 4 semanas el consumo de agua bajó 15 % sin afectar el rendimiento.",
+        det="Se entregó el modelo de recomendación de riego para {cliente+}: combina humedad de suelo y pronóstico de clima para sugerir el riego del día siguiente por sector. En el piloto de 4 semanas el consumo de agua bajó 15 % sin afectar el rendimiento.", cdesc="fundo agrícola",
         fuente="Recomendación de riego con IA", valor=5,
         razon="Resultado medible de piloto terminado; se presenta sin identificar el fundo.",
         li="""Regar lo justo es ahorrar agua sin arriesgar la cosecha.
@@ -544,7 +544,7 @@ Predice el texto más probable, no busca la verdad. Dale la fuente, verifica cif
     dict(
         id="ia21", area="ia", sector="agroindustria", tipo="cliente", pilar="hito",
         sec="matriz", mod="vision-plagas",
-        det="Primer modelo de detección de plaga en hojas de arándano entregado a {cliente}: entrenado con 1200 fotos de campo; en el conjunto de prueba identificó correctamente 86 % de las hojas afectadas.",
+        det="Primer modelo de detección de plaga en hojas de arándano entregado a {cliente+}: entrenado con 1200 fotos de campo; en el conjunto de prueba identificó correctamente 86 % de las hojas afectadas.", cdesc="empresa agrícola",
         fuente="Detección de plaga en hojas de arándano", valor=5,
         razon="Hito entregado con métrica de prueba; sin identificar al cliente.",
         li="""De 1200 fotos de campo a un modelo que ayuda a detectar plaga a tiempo.
