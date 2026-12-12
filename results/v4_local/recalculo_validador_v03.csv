@@ -1,0 +1,5 @@
+modelo,etiquetas,validadores_antes,n,aciertos,bacc,rec_publicar,rec_descartar,esquema,validadores,todas,sin_respaldo
+v4 greedy,originales,0.7812,32,29,0.9423,0.8846,1.0,0.9375,0.8125,0.7188,13.1905
+v4 greedy,corregidas,0.7812,32,31,0.9792,0.9583,1.0,0.9375,0.8125,0.7812,13.1905
+v4 best-of-3,originales,0.9062,32,29,0.9423,0.8846,1.0,0.9375,0.9062,0.8125,13.381
+v4 best-of-3,corregidas,0.9062,32,31,0.9792,0.9583,1.0,0.9375,0.9062,0.875,13.381
