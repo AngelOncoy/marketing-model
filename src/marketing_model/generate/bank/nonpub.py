@@ -99,6 +99,10 @@ NONPUB = [
       "Daily con el equipo y revisión de PR pendientes de {persona}",
       "Daily y revisión de PR", "cultura", 1, 1,
       "Es rutina interna del equipo."),
+    N("ns33", "software", "seguridad", "matriz", "corall-app/api",
+      "Se completó la revisión de permisos en /api/v1/tickets y /api/v1/pedidos: validación del propietario en el servidor, pruebas automáticas por rol y registro de accesos denegados.",
+      "Revisión de permisos en la API", "educativo", 2, 4,
+      "Agregar la validación del propietario implica que antes faltaba; contarlo revelaría una vulnerabilidad y rutas internas."),
     # ---------------- hardware ----------------
     N("nh01", "hardware", "bug", "matriz", "firmware-telemetria",
       "El GPS perdía la señal tras 6 horas por un desbordamiento del buffer UART; se corrigió y se reflasheó la flota de prueba.",

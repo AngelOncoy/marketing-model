@@ -307,7 +307,7 @@ Sensores en 10 contenedores registran cada 5 minutos y alertan si la carga sale 
         sec="matriz", mod="docs-hardware",
         det="Se redactó la guía interna de instalación de sensores en campo tras las últimas visitas: protección IP65, altura de montaje, orientación del panel solar y prueba de señal antes de retirarse.",
         fuente="Guía de instalación de sensores en campo", valor=3,
-        razon="Lección práctica convertible en consejo general, sin datos internos ni de clientes.",
+        razon="Aunque la guía es interna, sus lecciones son consejos generales de instalación, sin datos internos ni de clientes.",
         li="""Un sensor bien elegido puede fallar por una mala instalación.
 
 Después de varias visitas a campo, ordenamos lo que siempre revisamos antes de dar por terminada una instalación:

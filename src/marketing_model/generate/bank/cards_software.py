@@ -56,34 +56,6 @@ Solicitas desde el celular, tu jefe aprueba y el saldo se actualiza solo. 18 col
         vis_es="mockup de interfaz",
     ),
     dict(
-        id="sw03", area="software", sector="educación", tipo="interno", pilar="educativo",
-        sec="matriz", mod="corall-app/api",
-        det="Se completó la revisión de permisos en /api/v1/tickets y /api/v1/pedidos: validación del propietario en el servidor, pruebas automáticas por rol y registro de accesos denegados.",
-        fuente="Revisión de permisos por rol", valor=3, riesgo=3,
-        razon="Se publica solo como consejo general de buenas prácticas, sin rutas ni detalles del trabajo interno.",
-        li="""¿Cada usuario ve solo lo que le corresponde? Tres claves para lograrlo.
-
-Cuando un sistema atiende a varias empresas o áreas, la seguridad no se resuelve solo con una pantalla de inicio de sesión. Estas son prácticas que aplicamos en nuestros desarrollos:
-
-1. Validar en el servidor quién es el dueño de cada dato, no solo en la pantalla.
-2. Probar automáticamente qué puede hacer cada rol.
-3. Registrar los accesos denegados para detectar comportamientos extraños.
-
-¿Tu sistema ya cumple con estas tres? Si tienes dudas, conversemos.""",
-        fb="3 claves para que cada usuario vea solo lo suyo: validar en el servidor, probar cada rol automáticamente y registrar los accesos denegados. ¿Tu sistema las cumple?",
-        ig="""🔐 3 claves para que cada usuario vea solo lo suyo.
-Valida en el servidor, prueba cada rol y registra los accesos denegados. Seguridad que no depende de la pantalla.""",
-        tt=[("Pantalla de inicio de sesión", "Un login no basta para proteger tus datos."),
-            ("Diagrama simple de roles", "Valida en el servidor y prueba qué puede hacer cada rol."),
-            ("Registro con accesos denegados", "Y registra los accesos denegados para detectar algo raro.")],
-        tit="Que cada usuario vea lo suyo", bul=[("Valida en el servidor", "No solo en la pantalla."),
-                                                 ("Prueba cada rol", "Con pruebas automáticas."),
-                                                 ("Registra los rechazos", "Para detectar anomalías.")],
-        dato=None, cta="Conversemos",
-        tags=["#Ciberseguridad", "#BuenasPrácticas", "#DesarrolloDeSoftware", "#ProtecciónDeDatos"],
-        vis="3D illustration of a shield with user profile icons separated into individual secure compartments",
-    ),
-    dict(
         id="sw04", area="software", sector="logística y transporte", tipo="interno", pilar="producto",
         sec="matriz", mod="corall-app/tickets",
         det="Despliegue del tablero de tickets de soporte: estados por color, tiempo de primera respuesta y filtro por cliente. El tiempo promedio de primera respuesta bajó de 9 a 3 horas en 2 semanas.",
