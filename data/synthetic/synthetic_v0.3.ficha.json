@@ -1,0 +1,52 @@
+{
+  "archivo": "synthetic_v0.3.jsonl",
+  "filas_generadas": 500,
+  "filas_limpias": 500,
+  "eliminadas_por_motivo": {},
+  "grupos": 279,
+  "por_split": {
+    "train": 403,
+    "val": 49,
+    "test": 48
+  },
+  "por_decision": {
+    "publicar": 360,
+    "descartar": 140
+  },
+  "por_tipo_de_fila": {
+    "publish": 360,
+    "discard": 95,
+    "wip": 45
+  },
+  "por_area": {
+    "hardware": 127,
+    "ia": 126,
+    "innovacion": 126,
+    "software": 121
+  },
+  "por_pilar": {
+    "producto": 137,
+    "-": 95,
+    "educativo": 74,
+    "hito": 50,
+    "servicio_territorio": 47,
+    "evento": 37,
+    "cultura": 34,
+    "catalogo": 26
+  },
+  "por_tipo_proyecto": {
+    "interno": 231,
+    "cliente": 174,
+    "-": 95
+  },
+  "tasa_publicacion_por_area": {
+    "hardware": 0.717,
+    "ia": 0.722,
+    "innovacion": 0.722,
+    "software": 0.719
+  },
+  "errores_detectados": {},
+  "palabras_sin_respaldo_promedio": 16.2,
+  "chars_promedio_input": 1790,
+  "chars_promedio_output": 2473
+}
