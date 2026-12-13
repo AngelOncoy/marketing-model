@@ -8,6 +8,7 @@ from unittest.mock import patch
 from zipfile import ZipFile
 
 from marketing_model.api import model
+from marketing_model.api.live import LiveParser
 from marketing_model.api.service import ROOT, analyze, load_demo_inputs
 
 
@@ -68,6 +69,28 @@ class DemoServiceTests(unittest.TestCase):
         self.assertIsNone(data["result"])
         self.assertTrue(data["traces"][-1]["blocked"])
         self.assertNotIn("prueba@example.org", json.dumps(data))
+
+    def test_live_events_follow_the_generation(self):
+        raw = json.dumps(json.loads(self.outputs["syn-0041"]), ensure_ascii=False)
+        order = ("ideas_evaluadas", "decision", "motivo_descarte", "propuesta")
+        raw = json.dumps({key: json.loads(raw)[key] for key in order}, ensure_ascii=False)
+        events = []
+        parser = LiveParser(self.examples[0]["report"], events.append, 1)
+        for size in range(1, len(raw) + 1, 7):
+            parser.feed(raw[:size], size)
+        ideas = [event for event in events if event["type"] == "idea"]
+        self.assertEqual([idea["fuente"] for idea in ideas], [idea["fuente"] for idea in json.loads(raw)["ideas_evaluadas"]])
+        self.assertEqual([event["decision"] for event in events if event["type"] == "decision"], ["publicar"])
+        sections = list(dict.fromkeys(event["section"] for event in events if event["type"] == "progress"))
+        self.assertEqual(sections[-8:], ["ideas", "decision", "linkedin", "facebook", "instagram", "hashtags", "tiktok", "pieza"])
+        self.assertNotIn(json.loads(raw)["propuesta"]["copys"]["facebook"], json.dumps(events, ensure_ascii=False))
+
+    def test_live_idea_hides_internal_tokens(self):
+        events = []
+        idea = {"fuente": "Cambio #240", "valor": 1, "riesgo": 5, "publicable": False, "razon": "Es una tarea interna."}
+        LiveParser("Se cerró #240", events.append, 1).feed(json.dumps({"ideas_evaluadas": [idea]}), 9)
+        self.assertEqual(events[0]["type"], "idea")
+        self.assertNotIn("#240", json.dumps(events))
 
     def test_download_checks_digest_and_extracts_expected_files(self):
         buffer = io.BytesIO()

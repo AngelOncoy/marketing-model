@@ -1,20 +1,25 @@
 """FastAPI endpoints and the same-origin web demo."""
 
+import asyncio
 import json
+import logging
 import os
 from contextlib import asynccontextmanager
 from secrets import compare_digest
-from threading import Lock
+from threading import Event, Lock, Thread
 from uuid import uuid4
 
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
+from .live import Cancelled
 from .model import BASE, RELEASE, CudaModel, PromptTooLong
 from .service import ROOT, analyze, load_demo_inputs
+
+logger = logging.getLogger("uvicorn.error")
 
 
 class ReportRequest(BaseModel):
@@ -72,6 +77,54 @@ def create_app(model_factory=CudaModel):
         finally:
             gpu.release()
         return {"request_id": str(uuid4()), "model": BASE, "adapter": RELEASE, **result}
+
+    @app.post("/api/generate/stream", dependencies=[Depends(authorize)])
+    async def generate_stream(body: ReportRequest, request: Request):
+        """Same analysis as /api/generate, as NDJSON events. Closing the connection stops the GPU."""
+        if not gpu.acquire(blocking=False):
+            raise HTTPException(429, "La GPU está ocupada. Intenta nuevamente.")
+        loop, events, stopped = asyncio.get_running_loop(), asyncio.Queue(), Event()
+
+        def emit(event):
+            if stopped.is_set():
+                raise Cancelled
+            loop.call_soon_threadsafe(events.put_nowait, event)
+
+        def work():
+            last = {"type": "error", "detail": "No se pudo analizar el reporte. Intenta nuevamente."}
+            try:
+                result = analyze(app.state.model, app.state.instruction, app.state.kit, body.report, emit)
+                last = {"type": "result", "data": {
+                    "request_id": str(uuid4()), "model": BASE, "adapter": RELEASE, **result,
+                }}
+            except PromptTooLong as error:
+                last = {"type": "error", "detail": str(error)}
+            except Cancelled:
+                last = None
+            except Exception:
+                logger.exception("Streaming generation failed")
+            finally:
+                gpu.release()
+                loop.call_soon_threadsafe(events.put_nowait, last)
+                loop.call_soon_threadsafe(events.put_nowait, None)
+
+        async def stream():
+            try:
+                while True:
+                    try:
+                        event = await asyncio.wait_for(events.get(), timeout=0.5)
+                    except asyncio.TimeoutError:
+                        if await request.is_disconnected():
+                            return
+                        continue
+                    if event is None:
+                        return
+                    yield json.dumps(event, ensure_ascii=False) + "\n"
+            finally:
+                stopped.set()
+
+        Thread(target=work, daemon=True).start()
+        return StreamingResponse(stream(), media_type="application/x-ndjson", headers={"Cache-Control": "no-store"})
 
     return app
 

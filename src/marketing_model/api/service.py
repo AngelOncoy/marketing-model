@@ -6,6 +6,7 @@ from time import perf_counter
 
 from pydantic import ValidationError
 
+from marketing_model.api.live import LiveParser
 from marketing_model.schema import Output
 from marketing_model.validators import validate
 
@@ -28,22 +29,26 @@ def load_demo_inputs():
     ]
 
 
-def analyze(engine, instruction, kit, report):
+def analyze(engine, instruction, kit, report, emit=None):
+    """Best-of-3 selection. `emit`, if given, receives progress events while the model writes."""
     start = perf_counter()
     traces = []
 
     def trace(stage, since, **data):
         traces.append({"stage": stage, "ms": round((perf_counter() - since) * 1000), **data})
+        if emit:
+            emit({"type": "trace", **traces[-1]})
 
     encoded, input_tokens = engine.encode(instruction + "\n\n" + kit + REPORT_MARKER + report)
-    trace("tokenización", start)
+    trace("tokenización", start, input_tokens=input_tokens)
     best_rank = (False, False, False)
     best = None
     original_decision = None
     generated = []
     for attempt in range(1, 5):
         step = perf_counter()
-        raw, tokens, truncated = engine.generate(encoded, sample=attempt > 1)
+        live = {"on_text": LiveParser(report, emit, attempt).feed} if emit else {}
+        raw, tokens, truncated = engine.generate(encoded, sample=attempt > 1, **live)
         generated.append(tokens)
         trace("inferencia", step, attempt=attempt, output_tokens=tokens, token_limit=truncated)
         step = perf_counter()

@@ -40,6 +40,29 @@ class PromptTooLong(ValueError):
     pass
 
 
+class TextProgress:
+    """`generate` streamer that reports the text so far; an exception in the callback stops it."""
+
+    def __init__(self, tokenizer, on_text, every=3):
+        self.tokenizer, self.on_text, self.every = tokenizer, on_text, every
+        self.tokens = None
+
+    def put(self, value):
+        if self.tokens is None:  # the first call carries the prompt
+            self.tokens = []
+            return
+        self.tokens.extend(value.flatten().tolist())
+        if len(self.tokens) % self.every == 0:
+            self._report()
+
+    def end(self):
+        self._report()
+
+    def _report(self):
+        if self.tokens:
+            self.on_text(self.tokenizer.decode(self.tokens, skip_special_tokens=True), len(self.tokens))
+
+
 class CudaModel:
     def __init__(self):
         import torch
@@ -72,10 +95,12 @@ class CudaModel:
             raise PromptTooLong("El reporte excede el límite de tokens. Acórtalo y vuelve a intentar.")
         return ids.to("cuda:0"), ids.shape[1]
 
-    def generate(self, ids, *, sample):
+    def generate(self, ids, *, sample, on_text=None):
         torch = self.torch
         eos = self.tokenizer.eos_token_id
         settings = {"temperature": 0.7, "top_p": 0.9} if sample else {}
+        if on_text:
+            settings["streamer"] = TextProgress(self.tokenizer, on_text)
         with torch.inference_mode():
             output = self.model.generate(
                 input_ids=ids, attention_mask=torch.ones_like(ids), pad_token_id=eos,
