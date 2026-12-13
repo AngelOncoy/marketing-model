@@ -8,6 +8,7 @@ from unittest.mock import patch
 from zipfile import ZipFile
 
 from marketing_model.api import model
+from marketing_model.api.image import illustrate, scene
 from marketing_model.api.live import LiveParser
 from marketing_model.api.service import ROOT, analyze, load_demo_inputs
 
@@ -91,6 +92,22 @@ class DemoServiceTests(unittest.TestCase):
         LiveParser("Se cerró #240", events.append, 1).feed(json.dumps({"ideas_evaluadas": [idea]}), 9)
         self.assertEqual(events[0]["type"], "idea")
         self.assertNotIn("#240", json.dumps(events))
+
+    def test_image_prompt_keeps_only_the_scene(self):
+        prompt = ("Use the attached campo photo as the main subject without altering it; build around it: Fruit packing "
+                  "plant interior. photographic background with a translucent red overlay. Brand palette: deep red #BF1820. "
+                  "Clean, professional composition with empty space. No text, no letters, no logos.")
+        self.assertEqual(scene(prompt), "Fruit packing plant interior.")
+
+    def test_image_failure_keeps_the_proposal(self):
+        class Broken:
+            def draw(self, *_args):
+                raise RuntimeError("out of memory")
+        piece = json.loads(self.outputs["syn-0041"])["propuesta"]["pieza"]
+        with self.assertLogs("uvicorn.error"):
+            image, trace = illustrate(Broken(), piece)
+        self.assertIsNone(image)
+        self.assertFalse(trace["image_ok"])
 
     def test_download_checks_digest_and_extracts_expected_files(self):
         buffer = io.BytesIO()

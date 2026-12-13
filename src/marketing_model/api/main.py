@@ -15,6 +15,9 @@ from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
+from marketing_model.schema import Pieza
+
+from .image import IMAGE_MODEL, illustrate, load_images
 from .live import Cancelled
 from .model import BASE, RELEASE, CudaModel, PromptTooLong
 from .service import ROOT, analyze, load_demo_inputs
@@ -27,15 +30,21 @@ class ReportRequest(BaseModel):
     report: str = Field(min_length=1, max_length=8000)
 
 
-def create_app(model_factory=CudaModel):
+class PieceRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    piece: Pieza
+
+
+def create_app(model_factory=CudaModel, image_factory=load_images):
     @asynccontextmanager
     async def lifespan(app):
         app.state.instruction, app.state.kit, app.state.examples = load_demo_inputs()
         app.state.brand_color = json.loads((ROOT / "brand/brand.json").read_text(encoding="utf-8"))["paleta"]["rojo"]
         app.state.model = model_factory()
+        app.state.images = image_factory()
         app.state.token = os.getenv("DEMO_API_TOKEN", "")
         yield
-        del app.state.model
+        del app.state.model, app.state.images
 
     app = FastAPI(title="CorAll · Marketing v5", lifespan=lifespan)
     gpu = Lock()
@@ -59,6 +68,7 @@ def create_app(model_factory=CudaModel):
     def health():
         return {
             "status": "ready", "model": BASE, "adapter": RELEASE,
+            "image_model": IMAGE_MODEL if app.state.images else None,
             "requires_token": bool(app.state.token), "brand_color": app.state.brand_color,
         }
 
@@ -94,8 +104,12 @@ def create_app(model_factory=CudaModel):
             last = {"type": "error", "detail": "No se pudo analizar el reporte. Intenta nuevamente."}
             try:
                 result = analyze(app.state.model, app.state.instruction, app.state.kit, body.report, emit)
+                image = None
+                if app.state.images and result["result"] and result["result"]["propuesta"]:
+                    image, trace = illustrate(app.state.images, result["result"]["propuesta"]["pieza"], emit)
+                    result["traces"].append(trace)
                 last = {"type": "result", "data": {
-                    "request_id": str(uuid4()), "model": BASE, "adapter": RELEASE, **result,
+                    "request_id": str(uuid4()), "model": BASE, "adapter": RELEASE, "image": image, **result,
                 }}
             except PromptTooLong as error:
                 last = {"type": "error", "detail": str(error)}
@@ -125,6 +139,21 @@ def create_app(model_factory=CudaModel):
 
         Thread(target=work, daemon=True).start()
         return StreamingResponse(stream(), media_type="application/x-ndjson", headers={"Cache-Control": "no-store"})
+
+    @app.post("/api/image", dependencies=[Depends(authorize)])
+    def another_image(body: PieceRequest):
+        """Draw a different picture for a proposal that is already on screen."""
+        if not app.state.images:
+            raise HTTPException(503, "El modelo de imágenes no está disponible.")
+        if not gpu.acquire(blocking=False):
+            raise HTTPException(429, "La GPU está ocupada. Intenta nuevamente.")
+        try:
+            image, _ = illustrate(app.state.images, body.piece.model_dump())
+        finally:
+            gpu.release()
+        if not image:
+            raise HTTPException(500, "No se pudo generar la imagen. Intenta nuevamente.")
+        return image
 
     return app
 

@@ -1,0 +1,3 @@
+# Opcional: genera el fondo de la pieza con SD-Turbo (2,6 GB la primera vez).
+-r requirements-api.txt
+diffusers==0.34.0  # 0.35 exige peft>=0.17
