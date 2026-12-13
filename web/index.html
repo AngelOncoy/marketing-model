@@ -3,34 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>CorAll · Marketing Studio</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="/static/styles.css">
-  <script src="/static/app.js" defer></script>
+  <script type="module" src="/static/app.js"></script>
 </head>
-<body>
+<body class="is-empty">
   <header>
-    <div><span class="mark">C</span> <strong>CorAll</strong> <span class="studio">/ Marketing Studio</span></div>
-    <span id="connection" class="badge" role="status">Conectando…</span>
+    <p class="brand"><strong>CorAll</strong> Marketing Studio</p>
+    <p id="connection" role="status">Conectando…</p>
+    <button id="restart" class="quiet" type="button" hidden>Nueva conversación</button>
   </header>
+
   <main>
-    <section class="intro">
-      <div class="eyebrow">ASISTENTE DE MARKETING · QLoRA v5</div>
-      <h1>Del reporte a la propuesta</h1>
-      <p>Pega un reporte de desarrollo. CorAll evalúa qué se puede compartir y propone contenido para redes.</p>
-      <div id="examples" class="actions" aria-label="Ejemplos de reportes"></div>
+    <section id="welcome">
+      <h1>¿Qué avanzó hoy tu equipo?</h1>
+      <p>Pega el reporte diario. Reviso qué se puede contar, qué debe quedarse en casa y preparo la propuesta para redes.</p>
+      <ul id="examples" aria-label="Reportes de ejemplo"></ul>
     </section>
-    <section id="conversation" role="log" aria-label="Conversación"></section>
-    <form id="composer">
-      <label for="key" id="access" hidden>Clave de acceso
-        <input id="key" type="password" autocomplete="off" disabled>
-      </label>
-      <label for="report">Reporte diario</label>
-      <textarea id="report" rows="4" maxlength="8000" required placeholder="Pega tu reporte aquí…"></textarea>
-      <div class="compose-footer">
-        <small>Usa reportes sintéticos o anonimizados. Revisa toda propuesta antes de publicarla.</small>
-        <button id="send" type="submit" disabled>Analizar ↑</button>
-      </div>
-    </form>
+    <section id="conversation" aria-label="Conversación"></section>
+    <p id="announcer" class="sr-only" role="status"></p>
   </main>
+
+  <form id="composer">
+    <div class="field" id="access" hidden>
+      <label for="key">Clave de acceso</label>
+      <input id="key" type="password" autocomplete="off" disabled>
+    </div>
+    <div class="box">
+      <label for="report" class="sr-only">Reporte diario</label>
+      <textarea id="report" rows="1" maxlength="8000" placeholder="Pega aquí el reporte del día"></textarea>
+      <div class="bar">
+        <span id="hint">Ctrl + Enter para analizar</span>
+        <button id="send" type="submit" disabled>Analizar</button>
+      </div>
+    </div>
+    <p class="note">Usa solo reportes sintéticos o anonimizados. Cada reporte se analiza por separado.</p>
+  </form>
 </body>
 </html>
