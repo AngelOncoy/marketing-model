@@ -39,7 +39,7 @@ def create_app(model_factory=CudaModel, image_factory=load_images):
     @asynccontextmanager
     async def lifespan(app):
         app.state.instruction, app.state.kit, app.state.examples = load_demo_inputs()
-        app.state.brand_color = json.loads((ROOT / "brand/brand.json").read_text(encoding="utf-8"))["paleta"]["rojo"]
+        app.state.palette = json.loads((ROOT / "brand/brand.json").read_text(encoding="utf-8"))["paleta"]
         app.state.model = model_factory()
         app.state.images = image_factory()
         app.state.token = os.getenv("DEMO_API_TOKEN", "")
@@ -69,7 +69,7 @@ def create_app(model_factory=CudaModel, image_factory=load_images):
         return {
             "status": "ready", "model": BASE, "adapter": RELEASE,
             "image_model": IMAGE_MODEL if app.state.images else None,
-            "requires_token": bool(app.state.token), "brand_color": app.state.brand_color,
+            "requires_token": bool(app.state.token), "brand_color": app.state.palette["rojo"], "palette": app.state.palette,
         }
 
     @app.get("/api/examples")
