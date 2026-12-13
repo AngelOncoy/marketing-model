@@ -10,8 +10,8 @@ usa (humano en el bucle).
 
 Arquitectura híbrida:
 - un LLM ajustado con QLoRA genera la propuesta en JSON;
-- un modelo de difusión (FLUX.1-schnell) genera solo el visual;
-- un compositor HTML coloca el texto y el logo exactos.
+- un modelo de difusión genera solo el visual (la demo usa SD-Turbo; el plan original proponía FLUX.1-schnell);
+- un compositor coloca los textos exactos y los colores de marca (el logo oficial está pendiente).
 
 ## Estado
 
@@ -26,6 +26,25 @@ python -m venv .venv
 PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.build_synthetic --n 500 --seed 42
 PYTHONPATH=src .venv/Scripts/python.exe -m marketing_model.generate.check_dataset data/synthetic/synthetic_v0.3.raw.jsonl
 ```
+
+## Demo
+
+Necesita una GPU NVIDIA con unos 7 GB de VRAM libres (probada en una RTX 4070 de 12 GB) e internet al
+arrancar, para descargar el adaptador v5 de la Release.
+
+```bash
+.venv/Scripts/python.exe -m pip install -r requirements-api.txt
+.venv/Scripts/python.exe -m pip install -r requirements-image.txt  # opcional: imagen con SD-Turbo
+.venv/Scripts/python.exe -m uvicorn --app-dir src marketing_model.api.main:app --host 127.0.0.1 --port 8000
+```
+
+Después, abrir http://127.0.0.1:8000. Una propuesta tarda unos 2 o 3 minutos en la RTX 4070; un descarte, menos de 1.
+
+- Las trazas se ven en tiempo real. El texto para redes solo aparece después de pasar los validadores.
+- `DEMO_IMAGES=0` desactiva la generación de imágenes; sin `diffusers`, la demo funciona solo con texto.
+- Usar solo reportes sintéticos o anonimizados. El modelo puede añadir detalles que no están en el
+  reporte, así que toda propuesta necesita revisión humana.
+- El uso comercial de SD-Turbo depende de la [licencia de Stability AI](https://stability.ai/license).
 
 ## Documentos
 
@@ -45,6 +64,8 @@ data/synthetic/                  dataset sintético y su ficha
 src/marketing_model/schema.py    esquema de la propuesta (Pydantic)
 src/marketing_model/validators.py validadores usados como filtro y como métricas
 src/marketing_model/generate/    generador del dataset y banco de tareas
+src/marketing_model/api/         API de la demo: inferencia, trazas en vivo e imagen
+web/                             interfaz de la demo y compositor de la pieza
 ```
 
 ## Equipo (Grupo 6)
